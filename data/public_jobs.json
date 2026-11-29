@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T10:46:55Z",
+ "generated_at": "2026-11-29T10:53:05Z",
  "regions": [
   "India",
   "UK",
@@ -17146,28 +17146,6 @@
    "first_seen": "2026-10-14"
   },
   {
-   "id": "46e4227f49eb",
-   "title": "Senior Algorithm Engineer",
-   "company": "Nexer Telescope AB",
-   "location": "Lund, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "C++"
-   ],
-   "years": null,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31568689",
-   "posted": "2026-10-08",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-10-14"
-  },
-  {
    "id": "09fc63caaba5",
    "title": "Senior Cloud Engineer",
    "company": "Devoteam G Cloud AB",
@@ -18674,29 +18652,6 @@
    "visa_basis": "Employer-led permit country; no wording in posting",
    "url": "https://arbetsformedlingen.se/platsbanken/annonser/31577287",
    "posted": "2026-10-09",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-10-14"
-  },
-  {
-   "id": "84eda42da8fc",
-   "title": "Senior Model-Based Embedded Software Engineer",
-   "company": "Nexer Telescope AB",
-   "location": "Lund, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Agile",
-    "C++",
-    "C"
-   ],
-   "years": 4,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31530828",
-   "posted": "2026-09-29",
    "source": "Platsbanken (Sweden)",
    "first_seen": "2026-10-14"
   },
@@ -24652,30 +24607,6 @@
    "visa": 55,
    "visa_basis": "Employer-led permit country; no wording in posting",
    "url": "https://arbetsformedlingen.se/platsbanken/annonser/31662191",
-   "posted": "2026-10-29",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-10-30"
-  },
-  {
-   "id": "4072ed11cc40",
-   "title": "Software Developer  C++, Python, Linux & Radar Systems",
-   "company": "Hykmann Global Business Solutions AB",
-   "location": "Göteborg, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "CI/CD",
-    "Linux",
-    "C++"
-   ],
-   "years": null,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31663638",
    "posted": "2026-10-29",
    "source": "Platsbanken (Sweden)",
    "first_seen": "2026-10-30"
@@ -34402,33 +34333,64 @@
    "first_seen": "2026-11-17"
   },
   {
-   "id": "31ab5a7c5972",
-   "title": "Data Engineer",
-   "company": "Cognizant Technology Solutions Sweden AB",
-   "location": "Stockholm, Sweden",
+   "id": "373a905f3b31",
+   "title": "Validation Engineer",
+   "company": "Ericsson AB",
+   "location": "Lund, Sweden",
    "region": "Sweden",
    "roles": [
-    "Data Engineer"
+    "Software Engineer"
    ],
    "level": "Mid",
    "terms": [
     "Python",
-    "Bash",
-    "SQL",
-    "ETL",
-    "Snowflake",
-    "PostgreSQL",
-    "AWS",
-    "CI/CD",
-    "Databricks",
-    "dbt",
-    "Oracle"
+    "Git",
+    "C++"
    ],
-   "years": null,
+   "years": 6,
    "visa": 55,
    "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31736636",
-   "posted": "2026-11-16",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31741031",
+   "posted": "2026-11-17",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-11-17"
+  },
+  {
+   "id": "71081ea81a3e",
+   "title": "Cloud Developer ",
+   "company": "Integro Consulting AB",
+   "location": "Göteborg, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "DevOps / Platform / SRE"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "REST APIs",
+    "Java",
+    "Spring Boot",
+    "Bash",
+    "Kafka",
+    "PostgreSQL",
+    "MySQL",
+    "Redis",
+    "AWS",
+    "Azure",
+    "Docker",
+    "Kubernetes",
+    "Terraform",
+    "Prometheus",
+    "Grafana",
+    "ArgoCD",
+    "Oracle",
+    "Agile"
+   ],
+   "years": 5,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31740729",
+   "posted": "2026-11-17",
    "source": "Platsbanken (Sweden)",
    "first_seen": "2026-11-17"
   },
@@ -34466,6 +34428,37 @@
    "first_seen": "2026-11-17"
   },
   {
+   "id": "31ab5a7c5972",
+   "title": "Data Engineer",
+   "company": "Cognizant Technology Solutions Sweden AB",
+   "location": "Stockholm, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "Data Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "Bash",
+    "SQL",
+    "ETL",
+    "Snowflake",
+    "PostgreSQL",
+    "AWS",
+    "CI/CD",
+    "Databricks",
+    "dbt",
+    "Oracle"
+   ],
+   "years": null,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31736636",
+   "posted": "2026-11-16",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-11-17"
+  },
+  {
    "id": "73c0fa0272ec",
    "title": "Data engineer - Careium",
    "company": "A Hub AB",
@@ -34493,29 +34486,6 @@
    "visa_basis": "Employer-led permit country; no wording in posting",
    "url": "https://arbetsformedlingen.se/platsbanken/annonser/31735199",
    "posted": "2026-11-16",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "373a905f3b31",
-   "title": "Validation Engineer",
-   "company": "Ericsson AB",
-   "location": "Lund, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "Git",
-    "C++"
-   ],
-   "years": 6,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31741031",
-   "posted": "2026-11-17",
    "source": "Platsbanken (Sweden)",
    "first_seen": "2026-11-17"
   },
@@ -38665,35 +38635,6 @@
    "first_seen": "2026-11-21"
   },
   {
-   "id": "e92370fc8de4",
-   "title": "Full-Stack Software Engineer, Reinforcement Learning",
-   "company": "Clera",
-   "location": "United States",
-   "region": "US",
-   "roles": [
-    "Software Engineer",
-    "Full Stack Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "REST APIs",
-    "TypeScript",
-    "React",
-    "Docker",
-    "CI/CD",
-    "Observability",
-    "Next.js"
-   ],
-   "years": 3,
-   "visa": 20,
-   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
-   "url": "https://jobs.ashbyhq.com/Clera/ed1e6391-c329-4859-a2b4-d9fe9b26c057",
-   "posted": "2026-11-20",
-   "source": "Ashby",
-   "first_seen": "2026-11-21"
-  },
-  {
    "id": "79ee0f56cf82",
    "title": "Lead Engineer- Backend",
    "company": "Dunnhumby",
@@ -39335,172 +39276,6 @@
    "first_seen": "2026-11-21"
   },
   {
-   "id": "f25d3bfec509",
-   "title": "Forward Deployed Engineer",
-   "company": "Clera",
-   "location": "San Francisco",
-   "region": "US",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "REST APIs",
-    "TypeScript",
-    "React",
-    "PostgreSQL",
-    "AWS",
-    "Kubernetes"
-   ],
-   "years": 3,
-   "visa": 20,
-   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
-   "url": "https://jobs.ashbyhq.com/Clera/8306f1a0-fcf6-4194-8a85-77ba4d8a49ed",
-   "posted": "2026-11-22",
-   "source": "Ashby",
-   "first_seen": "2026-11-22"
-  },
-  {
-   "id": "4bf4e468f4b1",
-   "title": "Founding Engineer, Recommendation Systems",
-   "company": "Clera",
-   "location": "San Francisco",
-   "region": "US",
-   "roles": [
-    "MLOps / ML Engineer",
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "REST APIs",
-    "TypeScript",
-    "React",
-    "TensorFlow",
-    "LLMs",
-    "Vector Databases",
-    "PyTorch"
-   ],
-   "years": null,
-   "visa": 20,
-   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
-   "url": "https://jobs.ashbyhq.com/Clera/38d5482b-c420-4804-b98a-6b28e2f76526",
-   "posted": "2026-11-22",
-   "source": "Ashby",
-   "first_seen": "2026-11-22"
-  },
-  {
-   "id": "cb6f8220d537",
-   "title": "Software Engineer, Voice AI / Backend",
-   "company": "Clera",
-   "location": "Berlin",
-   "region": "Europe",
-   "roles": [
-    "Software Engineer",
-    "Backend Engineer",
-    "AI / GenAI Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "FastAPI",
-    "TypeScript",
-    "React",
-    "PostgreSQL",
-    "Redis",
-    "AWS",
-    "Azure",
-    "GCP",
-    "LLMs",
-    "RAG",
-    "OpenTelemetry",
-    "Observability",
-    "AI Agents"
-   ],
-   "years": null,
-   "visa": 85,
-   "visa_basis": "Posting mentions visa sponsorship or relocation help",
-   "url": "https://jobs.ashbyhq.com/Clera/0c902f05-1d23-4cfd-b0d4-1dde4b3bd01a",
-   "posted": "2026-11-21",
-   "source": "Ashby",
-   "first_seen": "2026-11-22"
-  },
-  {
-   "id": "f2ecbe0094c2",
-   "title": "Senior Member of Technical Staff",
-   "company": "Clera",
-   "location": "Remote · New York",
-   "region": "US",
-   "roles": [
-    "Software Engineer",
-    "AI / GenAI Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "React",
-    "LLMs",
-    "RAG",
-    "AI Agents"
-   ],
-   "years": 6,
-   "visa": 10,
-   "visa_basis": "Remote role tied to US residence",
-   "url": "https://jobs.ashbyhq.com/Clera/33672054-7a29-458b-a0a4-048bd873f626",
-   "posted": "2026-11-21",
-   "source": "Ashby",
-   "first_seen": "2026-11-22"
-  },
-  {
-   "id": "c0a6c3eebc02",
-   "title": "Member of Technical Staff, Agents",
-   "company": "Clera",
-   "location": "Remote · Palo Alto",
-   "region": "US",
-   "roles": [
-    "Software Engineer",
-    "Backend Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "TypeScript",
-    "React",
-    "SQL",
-    "Fine-Tuning",
-    "Django"
-   ],
-   "years": 11,
-   "visa": 10,
-   "visa_basis": "Remote role tied to US residence",
-   "url": "https://jobs.ashbyhq.com/Clera/e4d36f79-d932-42af-baba-498afe766efe",
-   "posted": "2026-11-21",
-   "source": "Ashby",
-   "first_seen": "2026-11-22"
-  },
-  {
-   "id": "f6a8d69678c3",
-   "title": "Senior Front-end Engineer",
-   "company": "Clera",
-   "location": "Bucharest",
-   "region": "Europe",
-   "roles": [
-    "Frontend Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "TypeScript",
-    "React"
-   ],
-   "years": 10,
-   "visa": 85,
-   "visa_basis": "Company states visa sponsorship",
-   "url": "https://jobs.ashbyhq.com/Clera/19c8f138-aa0f-4c19-8b11-3adf516d8b57",
-   "posted": "2026-11-21",
-   "source": "Ashby",
-   "first_seen": "2026-11-22"
-  },
-  {
    "id": "a9e4fdab79f8",
    "title": "Mechanical Engineer",
    "company": "Surely Sci & Tech AB",
@@ -39832,151 +39607,6 @@
    "first_seen": "2026-11-24"
   },
   {
-   "id": "3bfb59f8007b",
-   "title": "Senior Data Engineer",
-   "company": "Clera",
-   "location": "remote",
-   "region": "Europe",
-   "roles": [
-    "Data Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "REST APIs",
-    "async",
-    "SQL",
-    "PostgreSQL",
-    "GCP",
-    "Airflow",
-    "LLMs",
-    "dbt"
-   ],
-   "years": 5,
-   "visa": 10,
-   "visa_basis": "Remote role tied to Europe residence",
-   "url": "https://jobs.ashbyhq.com/Clera/045880a4-82bc-409e-a201-bf763806f487",
-   "posted": "2026-11-22",
-   "source": "Ashby",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "id": "ee6410785315",
-   "title": "Founding Applied AI Engineer",
-   "company": "Clera",
-   "location": "United States",
-   "region": "US",
-   "roles": [
-    "AI / GenAI Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "TypeScript",
-    "LLMs",
-    "AI Agents",
-    "Next.js"
-   ],
-   "years": 3,
-   "visa": 20,
-   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
-   "url": "https://jobs.ashbyhq.com/Clera/2d1cadd3-9212-46cf-be7d-bb220dad8710",
-   "posted": "2026-11-22",
-   "source": "Ashby",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "id": "2b023054e1f3",
-   "title": "Applied AI Researcher",
-   "company": "Clera",
-   "location": "Remote · New York",
-   "region": "US",
-   "roles": [
-    "AI / GenAI Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "PyTorch"
-   ],
-   "years": 3,
-   "visa": 10,
-   "visa_basis": "Remote role tied to US residence",
-   "url": "https://jobs.ashbyhq.com/Clera/a3d89de4-55c4-47f2-89d8-2daadfc4cb65",
-   "posted": "2026-11-22",
-   "source": "Ashby",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "id": "a591c9f7a328",
-   "title": "Founding Full Stack Engineer, AI",
-   "company": "Clera",
-   "location": "Berlin",
-   "region": "Europe",
-   "roles": [
-    "Full Stack Engineer",
-    "AI / GenAI Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "REST APIs",
-    "TypeScript",
-    "React",
-    "SQL",
-    "LLMs",
-    "Node.js",
-    "NestJS"
-   ],
-   "years": null,
-   "visa": 85,
-   "visa_basis": "Posting mentions visa sponsorship or relocation help",
-   "url": "https://jobs.ashbyhq.com/Clera/06480666-49ec-427f-8865-c1845121c47e",
-   "posted": "2026-11-22",
-   "source": "Ashby",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "id": "fc1d3eb015ac",
-   "title": "Founding Harness Engineer",
-   "company": "Clera",
-   "location": "San Francisco",
-   "region": "US",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "LLMs"
-   ],
-   "years": 4,
-   "visa": 20,
-   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
-   "url": "https://jobs.ashbyhq.com/Clera/4d5a1419-91ab-4496-905d-43a6aef4e6c9",
-   "posted": "2026-11-22",
-   "source": "Ashby",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "id": "0c2e0751885b",
-   "title": "Founding Harness Engineer",
-   "company": "Clera",
-   "location": "remote",
-   "region": "Europe",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "LLMs"
-   ],
-   "years": 4,
-   "visa": 10,
-   "visa_basis": "Remote role tied to Europe residence",
-   "url": "https://jobs.ashbyhq.com/Clera/c8d60ba9-d094-4a83-8d0e-857aaf092848",
-   "posted": "2026-11-22",
-   "source": "Ashby",
-   "first_seen": "2026-11-24"
-  },
-  {
    "id": "811d57ab0fba",
    "title": "Member of Technical Staff",
    "company": "Clera",
@@ -40092,30 +39722,6 @@
    "visa": 85,
    "visa_basis": "Posting mentions visa sponsorship or relocation help",
    "url": "https://jobs.ashbyhq.com/Clera/babe7410-c239-49ea-a1e7-2e8a6d3a8c3e",
-   "posted": "2026-11-22",
-   "source": "Ashby",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "id": "97a891e12309",
-   "title": "Founding Engineering Lead",
-   "company": "Clera",
-   "location": "Remote · New York",
-   "region": "US",
-   "roles": [
-    "AI / GenAI Engineer",
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "REST APIs",
-    "LLMs",
-    "AI Agents"
-   ],
-   "years": 5,
-   "visa": 10,
-   "visa_basis": "Remote role tied to US residence",
-   "url": "https://jobs.ashbyhq.com/Clera/3768a39e-2b8c-4dab-aecd-e6638a7d303e",
    "posted": "2026-11-22",
    "source": "Ashby",
    "first_seen": "2026-11-24"
@@ -46118,25 +45724,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "eac168ce481a",
-   "title": "Senior Optical Engineer, R&D",
-   "company": "Clera",
-   "location": "San Francisco",
-   "region": "US",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [],
-   "years": null,
-   "visa": 20,
-   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
-   "url": "https://jobs.ashbyhq.com/Clera/9f909ecf-12e9-47b9-9ad9-e01d5e8ea9bc",
-   "posted": "2026-11-26",
-   "source": "Ashby",
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "dc6bcbc4e6bc",
    "title": "Principal Robotics Software Engineer",
    "company": "Clera",
@@ -46891,6 +46478,37 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "801118fe3812",
+   "title": "Cyber Defense Engineer",
+   "company": "H & M Hennes & Mauritz GBC AB",
+   "location": "Stockholm, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "DevOps / Platform / SRE",
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "REST APIs",
+    "Azure",
+    "Docker",
+    "Kubernetes",
+    "Terraform",
+    "CI/CD",
+    "Linux",
+    "Observability",
+    "Git"
+   ],
+   "years": null,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31782592",
+   "posted": "2026-11-26",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-11-27"
+  },
+  {
    "id": "1aac7db4ce73",
    "title": "Senior Platform Engineer",
    "company": "Stakater AB",
@@ -46980,37 +46598,6 @@
    "visa": 55,
    "visa_basis": "Employer-led permit country; no wording in posting",
    "url": "https://arbetsformedlingen.se/platsbanken/annonser/31783904",
-   "posted": "2026-11-26",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "801118fe3812",
-   "title": "Cyber Defense Engineer",
-   "company": "H & M Hennes & Mauritz GBC AB",
-   "location": "Stockholm, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "DevOps / Platform / SRE",
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "REST APIs",
-    "Azure",
-    "Docker",
-    "Kubernetes",
-    "Terraform",
-    "CI/CD",
-    "Linux",
-    "Observability",
-    "Git"
-   ],
-   "years": null,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31782592",
    "posted": "2026-11-26",
    "source": "Platsbanken (Sweden)",
    "first_seen": "2026-11-27"
@@ -48322,6 +47909,464 @@
    "first_seen": "2026-11-28"
   },
   {
+   "id": "dce0a5da8d81",
+   "title": "Senior Research Software Engineer, Model Evaluations",
+   "company": "Clera",
+   "location": "remote",
+   "region": "Europe",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Fine-Tuning"
+   ],
+   "years": 3,
+   "visa": 10,
+   "visa_basis": "Remote role tied to Europe residence",
+   "url": "https://jobs.ashbyhq.com/Clera/f0be290a-311c-4cdd-9f04-4a6fca73d6a6",
+   "posted": "2026-11-28",
+   "source": "Ashby",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "bfacc87a429f",
+   "title": "Founding Backend Engineer",
+   "company": "Clera",
+   "location": "San Francisco",
+   "region": "US",
+   "roles": [
+    "Backend Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "TypeScript",
+    "PostgreSQL",
+    "Observability"
+   ],
+   "years": 4,
+   "visa": 5,
+   "visa_basis": "US: H-1B lottery from India; target EU/UK roles instead",
+   "url": "https://jobs.ashbyhq.com/Clera/08f6edf4-3314-4cb8-855f-f08b32fab0c8",
+   "posted": "2026-11-28",
+   "source": "Ashby",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "b67e09d68cc9",
+   "title": "Founding Engineer, Infrastructure",
+   "company": "Clera",
+   "location": "San Francisco",
+   "region": "US",
+   "roles": [
+    "DevOps / Platform / SRE"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Kubernetes",
+    "Observability"
+   ],
+   "years": null,
+   "visa": 20,
+   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
+   "url": "https://jobs.ashbyhq.com/Clera/f0b87974-07a5-4e48-9868-cc52e99183a7",
+   "posted": "2026-11-28",
+   "source": "Ashby",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "2d6ef216c1d0",
+   "title": "Machine Learning Engineer (Mid-Level)",
+   "company": "Clera",
+   "location": "San Francisco",
+   "region": "US",
+   "roles": [
+    "MLOps / ML Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "AWS",
+    "GCP",
+    "Docker",
+    "Kubernetes",
+    "TensorFlow",
+    "PyTorch",
+    "SageMaker",
+    "scikit-learn",
+    "Vertex AI"
+   ],
+   "years": 3,
+   "visa": 20,
+   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
+   "url": "https://jobs.ashbyhq.com/Clera/e1643c90-3582-4f2d-b33a-8f62137d659b",
+   "posted": "2026-11-28",
+   "source": "Ashby",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "d4316db841d7",
+   "title": "Platform Engineer, Kubernetes",
+   "company": "Clera",
+   "location": "San Francisco",
+   "region": "US",
+   "roles": [
+    "DevOps / Platform / SRE"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Go",
+    "Docker",
+    "Kubernetes",
+    "Helm",
+    "Terraform",
+    "CI/CD",
+    "Prometheus",
+    "Grafana",
+    "Observability",
+    "ArgoCD"
+   ],
+   "years": 5,
+   "visa": 20,
+   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
+   "url": "https://jobs.ashbyhq.com/Clera/8370e5f3-185a-44ef-8900-d9e063b6b7d9",
+   "posted": "2026-11-28",
+   "source": "Ashby",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "61b53ef4e3de",
+   "title": "Senior Aerothermal Engineer - Vehicle",
+   "company": "Clera",
+   "location": "Remote · Los Angeles",
+   "region": "US",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [],
+   "years": 7,
+   "visa": 10,
+   "visa_basis": "Remote role tied to US residence",
+   "url": "https://jobs.ashbyhq.com/Clera/14aaec6b-e576-403e-84a1-cfc772a63a8d",
+   "posted": "2026-11-28",
+   "source": "Ashby",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "663c5e147ceb",
+   "title": "Senior Robotics Software Engineer",
+   "company": "Clera",
+   "location": "San Francisco",
+   "region": "US",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Python",
+    "CI/CD",
+    "C++"
+   ],
+   "years": 4,
+   "visa": 20,
+   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
+   "url": "https://jobs.ashbyhq.com/Clera/65bd0178-2849-4057-9691-8b074aa6e674",
+   "posted": "2026-11-28",
+   "source": "Ashby",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "0c7d57c12519",
+   "title": "Founding Forward Deployed Engineer",
+   "company": "Clera",
+   "location": "Remote · New York",
+   "region": "US",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [],
+   "years": 3,
+   "visa": 10,
+   "visa_basis": "Remote role tied to US residence",
+   "url": "https://jobs.ashbyhq.com/Clera/d85752f4-94d1-43af-acfa-562bd201cd77",
+   "posted": "2026-11-28",
+   "source": "Ashby",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "f09f5c955cbf",
+   "title": "Founding Engineer",
+   "company": "Clera",
+   "location": "Munich",
+   "region": "Europe",
+   "roles": [
+    "Frontend Engineer",
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "TypeScript",
+    "React",
+    "AWS",
+    "Azure",
+    "GCP",
+    "Tailwind",
+    "CSS"
+   ],
+   "years": null,
+   "visa": 85,
+   "visa_basis": "Posting mentions visa sponsorship or relocation help",
+   "url": "https://jobs.ashbyhq.com/Clera/577c1b60-9dd4-4abe-be95-53348ed3500a",
+   "posted": "2026-11-28",
+   "source": "Ashby",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "472f2e94cd61",
+   "title": "Product Engineer, Consumer Products",
+   "company": "Clera",
+   "location": "Remote · Palo Alto",
+   "region": "US",
+   "roles": [
+    "Software Engineer",
+    "Frontend Engineer",
+    "Backend Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "REST APIs",
+    "TypeScript",
+    "React",
+    "SQL",
+    "Node.js",
+    "Next.js"
+   ],
+   "years": 3,
+   "visa": 10,
+   "visa_basis": "Remote role tied to US residence",
+   "url": "https://jobs.ashbyhq.com/Clera/b7708850-9f56-44c7-b127-3a60a1b277a9",
+   "posted": "2026-11-28",
+   "source": "Ashby",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "7d36e04030e4",
+   "title": "Software Engineer, Video Pipeline",
+   "company": "Clera",
+   "location": "San Francisco",
+   "region": "US",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [],
+   "years": null,
+   "visa": 20,
+   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
+   "url": "https://jobs.ashbyhq.com/Clera/5a972000-6f75-4e8b-9513-3e13aac3c83a",
+   "posted": "2026-11-28",
+   "source": "Ashby",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "63f09b63f9ea",
+   "title": "Senior Power Electronics Engineer",
+   "company": "Clera",
+   "location": "San Francisco",
+   "region": "US",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [],
+   "years": null,
+   "visa": 20,
+   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
+   "url": "https://jobs.ashbyhq.com/Clera/89ff0f16-68aa-4e70-9ef2-827f23e12c62",
+   "posted": "2026-11-29",
+   "source": "Ashby",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "8c55f485faaa",
+   "title": "Automation Engineer, Dealership Integrations (Software Engineer)",
+   "company": "Clera",
+   "location": "San Francisco",
+   "region": "US",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "REST APIs"
+   ],
+   "years": null,
+   "visa": 5,
+   "visa_basis": "US: H-1B lottery from India; target EU/UK roles instead",
+   "url": "https://jobs.ashbyhq.com/Clera/153c509a-3507-412f-bbe8-6c8649354905",
+   "posted": "2026-11-28",
+   "source": "Ashby",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "8491eb9a620b",
+   "title": "Lead AI Engineer",
+   "company": "Clera",
+   "location": "Düsseldorf",
+   "region": "Europe",
+   "roles": [
+    "AI / GenAI Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "REST APIs",
+    "TypeScript",
+    "CI/CD",
+    "LLMs",
+    "AI Agents"
+   ],
+   "years": 3,
+   "visa": 85,
+   "visa_basis": "Posting mentions visa sponsorship or relocation help",
+   "url": "https://jobs.ashbyhq.com/Clera/0ca341af-073e-4d43-9ce5-57e3ac2dd4c9",
+   "posted": "2026-11-28",
+   "source": "Ashby",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "fc689ec66c8f",
+   "title": "Product Engineer",
+   "company": "Clera",
+   "location": "Berlin",
+   "region": "Europe",
+   "roles": [
+    "Software Engineer",
+    "AI / GenAI Engineer",
+    "Backend Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "TypeScript",
+    "React",
+    "MongoDB",
+    "LLMs",
+    "Observability",
+    "Vector Databases",
+    "AI Agents",
+    "Prompt Engineering",
+    "Node.js",
+    "Lambda"
+   ],
+   "years": 3,
+   "visa": 85,
+   "visa_basis": "Company states visa sponsorship",
+   "url": "https://jobs.ashbyhq.com/Clera/36f5d2fe-fa43-41f4-9b24-5c5254456bda",
+   "posted": "2026-11-28",
+   "source": "Ashby",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "f8ac9139ee40",
+   "title": "Forward Deployed Engineer",
+   "company": "Clera",
+   "location": "Remote · New York",
+   "region": "US",
+   "roles": [
+    "AI / GenAI Engineer",
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "SQL",
+    "ETL",
+    "LLMs",
+    "AI Agents"
+   ],
+   "years": 5,
+   "visa": 10,
+   "visa_basis": "Remote role tied to US residence",
+   "url": "https://jobs.ashbyhq.com/Clera/bc8e6c82-050c-45b4-a92e-e25c7773d51d",
+   "posted": "2026-11-28",
+   "source": "Ashby",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "87be40a35280",
+   "title": "Senior Software Engineer  C++ & Embedded Linux - 20438 - Stockholms län",
+   "company": "Veritaz AB",
+   "location": "Stockholm, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Linux",
+    "C++"
+   ],
+   "years": 5,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31664924",
+   "posted": "2026-10-30",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "46e4227f49eb",
+   "title": "Senior Algorithm Engineer",
+   "company": "Nexer Telescope AB",
+   "location": "Lund, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Python",
+    "C++"
+   ],
+   "years": null,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31568689",
+   "posted": "2026-10-08",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-10-14",
+   "closed_on": "2026-11-29",
+   "closed": true
+  },
+  {
+   "id": "84eda42da8fc",
+   "title": "Senior Model-Based Embedded Software Engineer",
+   "company": "Nexer Telescope AB",
+   "location": "Lund, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Agile",
+    "C++",
+    "C"
+   ],
+   "years": 4,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31530828",
+   "posted": "2026-09-29",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-10-14",
+   "closed_on": "2026-11-29",
+   "closed": true
+  },
+  {
    "id": "e5cc5aa69a2a",
    "title": "GTM Engineer",
    "company": "Adyen",
@@ -48991,412 +49036,6 @@
    "closed": true
   },
   {
-   "id": "a136097e3fd3",
-   "title": "Senior Java Distributed Systems Engineer  - Fintech - Barcelona",
-   "company": "Adaptive Financial Consulting",
-   "location": "Barcelona",
-   "region": "Europe",
-   "roles": [
-    "Software Engineer",
-    "Backend Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Java"
-   ],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/adaptivefinancialconsulting/jobs/8249124",
-   "posted": "2026-10-02",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "f5473c532f84",
-   "title": "Senior Java Distributed Systems Engineer - Fintech - London ",
-   "company": "Adaptive Financial Consulting",
-   "location": "London",
-   "region": "UK",
-   "roles": [
-    "Software Engineer",
-    "Backend Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Java"
-   ],
-   "years": null,
-   "visa": 65,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/adaptivefinancialconsulting/jobs/8249123",
-   "posted": "2026-10-02",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "f059c231cc3e",
-   "title": "Senior Java Distributed Systems Engineer  - Fintech- NYC - Salary up to 300K depending on experience + Benefits",
-   "company": "Adaptive Financial Consulting",
-   "location": "New York",
-   "region": "US",
-   "roles": [
-    "Software Engineer",
-    "Backend Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Java"
-   ],
-   "years": null,
-   "visa": 5,
-   "visa_basis": "US: H-1B lottery from India; target EU/UK roles instead",
-   "url": "https://job-boards.greenhouse.io/adaptivefinancialconsulting/jobs/8249125",
-   "posted": "2026-10-02",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "e0ffac8ecefd",
-   "title": "Credit Analyst",
-   "company": "Capco",
-   "location": "India",
-   "region": "India",
-   "roles": [],
-   "level": "Mid",
-   "terms": [],
-   "years": 2,
-   "visa": -1,
-   "visa_basis": "India: no visa needed",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/7756668",
-   "posted": "2026-03-31",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "463c521def29",
-   "title": "Software Engineer",
-   "company": "Deliveroo",
-   "location": "London, United Kingdom - Deliveroo",
-   "region": "UK",
-   "roles": [
-    "Software Engineer",
-    "Backend Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Go",
-    "SQL",
-    "AWS",
-    "GCP",
-    "Cassandra",
-    "Node.js"
-   ],
-   "years": 3,
-   "visa": 65,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8206351",
-   "posted": "2026-09-18",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "c195a127ca5a",
-   "title": "Senior Engineer - (Fincore)",
-   "company": "Ebury",
-   "location": "Madrid",
-   "region": "Europe",
-   "roles": [
-    "Backend Engineer",
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "REST APIs",
-    "Java",
-    "Terraform",
-    "Jenkins",
-    "CI/CD",
-    "Observability",
-    "C#"
-   ],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/4945120101",
-   "posted": "2026-09-07",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "1a918185546e",
-   "title": "Solution Engineer II",
-   "company": "GoCardless",
-   "location": "Lisbon, Portugal",
-   "region": "Europe",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "REST APIs"
-   ],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8258283",
-   "posted": "2026-10-06",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "96505379be56",
-   "title": "Solution Engineer II",
-   "company": "GoCardless",
-   "location": "Leeds, UK",
-   "region": "UK",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "REST APIs"
-   ],
-   "years": null,
-   "visa": 65,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8258303",
-   "posted": "2026-10-06",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "75d4ec04a657",
-   "title": "Senior Machine Learning Engineer, Voice Agents - EMEA Remote",
-   "company": "Hugging Face",
-   "location": "Remote · Paris, France",
-   "region": "Europe",
-   "roles": [
-    "MLOps / ML Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "REST APIs",
-    "async",
-    "LLMs",
-    "Observability",
-    "Hugging Face"
-   ],
-   "years": null,
-   "visa": 10,
-   "visa_basis": "Remote role tied to Europe residence",
-   "url": "https://apply.workable.com/j/9E2A4C02C7",
-   "posted": "2026-09-02",
-   "source": "Workable",
-   "first_seen": "2026-10-14",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "9d90837a66ed",
-   "title": "Senior Software Engineer",
-   "company": "Monzo Bank",
-   "location": "Barcelona",
-   "region": "Europe",
-   "roles": [
-    "Software Engineer",
-    "Backend Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Java",
-    "Go",
-    "React",
-    "Kafka",
-    "AWS",
-    "GCP",
-    "Docker",
-    "Kubernetes",
-    "Cassandra",
-    "Scala"
-   ],
-   "years": 10,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/monzo/jobs/6656737",
-   "posted": "2025-02-25",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "29e23686f3ab",
-   "title": "Solution Engineer  - Public Sector  - UK ",
-   "company": "Quantexa",
-   "location": "Remote · London",
-   "region": "UK",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Docker",
-    "Kubernetes",
-    "ELK",
-    "Spark",
-    "Elasticsearch"
-   ],
-   "years": null,
-   "visa": 10,
-   "visa_basis": "Remote role tied to UK residence",
-   "url": "https://jobs.ashbyhq.com/quantexa/323d5662-e3ea-4b6e-8b3c-5d81a850f86f",
-   "posted": "2026-09-07",
-   "source": "Ashby",
-   "first_seen": "2026-10-14",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "a0622f55c2db",
-   "title": "Senior Security Operations Engineer",
-   "company": "Tines",
-   "location": "Ireland",
-   "region": "Europe",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "AWS",
-    "Docker",
-    "Kubernetes",
-    "Linux",
-    "AI Agents",
-    "SAP"
-   ],
-   "years": 6,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://job-boards.greenhouse.io/tines/jobs/6223362004",
-   "posted": "2026-10-13",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "1c5d3e5f87b5",
-   "title": "Lead Site Reliability Engineer",
-   "company": "Zego",
-   "location": "Remote · London",
-   "region": "UK",
-   "roles": [
-    "DevOps / Platform / SRE"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "AWS",
-    "Kubernetes",
-    "Datadog",
-    "OpenTelemetry",
-    "Observability",
-    "ArgoCD"
-   ],
-   "years": null,
-   "visa": 10,
-   "visa_basis": "Remote role tied to UK residence",
-   "url": "https://jobs.ashbyhq.com/zego/75d01fd0-cf80-4e11-8275-4953ef3f0717",
-   "posted": "2026-09-30",
-   "source": "Ashby",
-   "first_seen": "2026-10-14",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "c6b951c70264",
-   "title": "Full Stack Engineer",
-   "company": "Univrses AB",
-   "location": "Stockholm, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Full Stack Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "REST APIs",
-    "TypeScript",
-    "React",
-    "AWS",
-    "Docker",
-    "Node.js",
-    "CloudFormation",
-    "GraphQL",
-    "Playwright",
-    "Lambda"
-   ],
-   "years": 3,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31521420",
-   "posted": "2026-09-25",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-10-14",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "e1332be6170e",
-   "title": "Java Python Full Stack Developer - Pune/ Bengaluru",
-   "company": "Capco",
-   "location": "India - Bengaluru; India - Pune",
-   "region": "India",
-   "roles": [
-    "Full Stack Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "REST APIs",
-    "Microservices",
-    "Java",
-    "React",
-    "LLMs",
-    "RAG",
-    "Prompt Engineering",
-    "Angular"
-   ],
-   "years": 5,
-   "visa": -1,
-   "visa_basis": "India: no visa needed",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8074245",
-   "posted": "2026-07-20",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-15",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
    "id": "80b98496f42b",
    "title": "CDD Risk Analyst, Customer Onboarding",
    "company": "Adyen",
@@ -49413,66 +49052,6 @@
    "source": "Greenhouse",
    "first_seen": "2026-10-16",
    "closed_on": "2026-11-27",
-   "closed": true
-  },
-  {
-   "id": "401aa5161af2",
-   "title": "Agentic Architect",
-   "company": "Capco",
-   "location": "India",
-   "region": "India",
-   "roles": [
-    "AI / GenAI Engineer",
-    "Backend Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "REST APIs",
-    "Microservices",
-    "LLMs",
-    "RAG",
-    "Observability",
-    "Vector Databases",
-    "AI Agents",
-    "LangGraph"
-   ],
-   "years": null,
-   "visa": -1,
-   "visa_basis": "India: no visa needed",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8284414",
-   "posted": "2026-10-15",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-16",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "9a0141c702a7",
-   "title": "Application Support Analyst ",
-   "company": "Zilch",
-   "location": "Remote · Zilch Lithuania ",
-   "region": "Europe",
-   "roles": [],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "REST APIs",
-    "SQL",
-    "Redis",
-    "AWS",
-    "LLMs",
-    "Datadog",
-    "Agile",
-    "Jira"
-   ],
-   "years": null,
-   "visa": 10,
-   "visa_basis": "Remote role tied to Europe residence",
-   "url": "https://jobs.ashbyhq.com/zilch/bfd97643-fce6-4042-b00e-77311e2b028b",
-   "posted": "2026-10-15",
-   "source": "Ashby",
-   "first_seen": "2026-10-16",
-   "closed_on": "2026-11-26",
    "closed": true
   },
   {
@@ -49562,41 +49141,6 @@
    "closed": true
   },
   {
-   "id": "a2bc0014b574",
-   "title": "Senior Data Engineer",
-   "company": "Sinch Sweden AB",
-   "location": "Stockholm, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Data Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "SQL",
-    "ETL",
-    "AWS",
-    "GCP",
-    "Docker",
-    "CI/CD",
-    "Airflow",
-    "LLMs",
-    "Git",
-    "AI Agents",
-    "Spark",
-    "Databricks"
-   ],
-   "years": null,
-   "visa": 3,
-   "visa_basis": "Posting says it cannot sponsor or needs existing work rights",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31640313",
-   "posted": "2026-10-23",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-10-24",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
    "id": "b9682766384a",
    "title": "Automation QA Engineer | Senior | Apps Team",
    "company": "Nord Security",
@@ -49636,200 +49180,6 @@
    "source": "Ashby",
    "first_seen": "2026-10-27",
    "closed_on": "2026-11-27",
-   "closed": true
-  },
-  {
-   "id": "68a53d6aced1",
-   "title": "Golang Backend Engineer, Financial Product Fraud",
-   "company": "Deliveroo",
-   "location": "London, England",
-   "region": "UK",
-   "roles": [
-    "Backend Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "Java",
-    "Go",
-    "SQL",
-    "Kafka",
-    "AWS",
-    "GCP",
-    "Node.js",
-    "Ruby",
-    "Kotlin"
-   ],
-   "years": 3,
-   "visa": 65,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8206659",
-   "posted": "2026-09-29",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-27",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "f00cb8e11a60",
-   "title": "Senior Data Engineer - 20394",
-   "company": "Veritaz AB",
-   "location": "Stockholm, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Data Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "SQL",
-    "Snowflake",
-    "Azure",
-    "CI/CD",
-    "dbt",
-    "Agile"
-   ],
-   "years": 6,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31646539",
-   "posted": "2026-10-26",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-10-27",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "3f6bfdc1d9fa",
-   "title": "AI Software Engineer  Semantic Data & LLM - 20384",
-   "company": "Veritaz AB",
-   "location": "Stockholm, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Software Engineer",
-    "AI / GenAI Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "TypeScript",
-    "SQL",
-    "Snowflake",
-    "GCP",
-    "LLMs",
-    "RAG",
-    "dbt"
-   ],
-   "years": 5,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31645075",
-   "posted": "2026-10-26",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-10-27",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "009908ce1a33",
-   "title": "Data Engineer  SQL/dbt - 20420",
-   "company": "Veritaz AB",
-   "location": "Stockholm, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Data Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "SQL",
-    "Kafka",
-    "GCP",
-    "Terraform",
-    "CI/CD",
-    "BigQuery",
-    "dbt"
-   ],
-   "years": null,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31646553",
-   "posted": "2026-10-26",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-10-27",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "527b7df63ea9",
-   "title": "Senior Data Engineer  Databricks, Azure & People Analytics - 20184",
-   "company": "Veritaz AB",
-   "location": "Stockholm, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Data Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "SQL",
-    "ETL",
-    "Azure",
-    "CI/CD",
-    "Spark",
-    "Databricks",
-    "Power BI"
-   ],
-   "years": null,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31644725",
-   "posted": "2026-10-26",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-10-27",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "a5eeabc6c9cd",
-   "title": "Senior Software Engineer",
-   "company": "DataJob Sweden AB",
-   "location": "Stockholm, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [],
-   "years": null,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31643663",
-   "posted": "2026-10-26",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-10-27",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "b3b2f70bbee1",
-   "title": "Senior Software Engineer",
-   "company": "DataJob Sweden AB",
-   "location": "Stockholm, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [],
-   "years": null,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31643565",
-   "posted": "2026-10-26",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-10-27",
-   "closed_on": "2026-11-26",
    "closed": true
   },
   {
@@ -49918,6 +49268,32 @@
    "closed": true
   },
   {
+   "id": "4072ed11cc40",
+   "title": "Software Developer  C++, Python, Linux & Radar Systems",
+   "company": "Hykmann Global Business Solutions AB",
+   "location": "Göteborg, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "CI/CD",
+    "Linux",
+    "C++"
+   ],
+   "years": null,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31663638",
+   "posted": "2026-10-29",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-10-30",
+   "closed_on": "2026-11-29",
+   "closed": true
+  },
+  {
    "id": "d097861fdcf9",
    "title": "Senior Software Engineer (Fullstack) - Merchant EMEA",
    "company": "Deliveroo",
@@ -49952,135 +49328,6 @@
    "source": "Greenhouse",
    "first_seen": "2026-10-30",
    "closed_on": "2026-11-27",
-   "closed": true
-  },
-  {
-   "id": "bf8c40bdd7a7",
-   "title": "Data Analyst - Fincrime Reporting",
-   "company": "Ebury",
-   "location": "Madrid",
-   "region": "Europe",
-   "roles": [
-    "Data Scientist / Analyst"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "SQL",
-    "GCP",
-    "Git",
-    "BigQuery",
-    "dbt"
-   ],
-   "years": 2,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5020380101",
-   "posted": "2026-10-29",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-30",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "6a584c3e6d1f",
-   "title": "Engineering Manager - Lending",
-   "company": "Ebury",
-   "location": "Madrid",
-   "region": "Europe",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "REST APIs",
-    "AWS",
-    "CI/CD",
-    "Linux",
-    "Observability",
-    "BigQuery"
-   ],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5018843101",
-   "posted": "2026-10-29",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-30",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "2ad89c7ec800",
-   "title": "Data Engineer III",
-   "company": "Sinch Sweden AB",
-   "location": "Stockholm, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Data Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "SQL",
-    "ETL",
-    "AWS",
-    "GCP",
-    "Docker",
-    "CI/CD",
-    "Airflow",
-    "LLMs",
-    "Git",
-    "AI Agents",
-    "Spark",
-    "Databricks"
-   ],
-   "years": null,
-   "visa": 3,
-   "visa_basis": "Posting says it cannot sponsor or needs existing work rights",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31668228",
-   "posted": "2026-10-30",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-10-31",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "9699fa75a23f",
-   "title": "Big Data Engineer- Scala",
-   "company": "Capco",
-   "location": "India - Pune",
-   "region": "India",
-   "roles": [
-    "Data Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "SQL",
-    "ETL",
-    "Kafka",
-    "AWS",
-    "Azure",
-    "GCP",
-    "Docker",
-    "Kubernetes",
-    "CI/CD",
-    "Airflow",
-    "Git",
-    "Spark",
-    "Databricks",
-    "Scala",
-    "Hadoop",
-    "Agile"
-   ],
-   "years": null,
-   "visa": -1,
-   "visa_basis": "India: no visa needed",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8348883",
-   "posted": "2026-11-03",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-03",
-   "closed_on": "2026-11-26",
    "closed": true
   },
   {
@@ -50569,63 +49816,6 @@
    "closed": true
   },
   {
-   "id": "22ab5c7b39d9",
-   "title": "Full-Stack Engineer - Productions",
-   "company": "ElevenLabs",
-   "location": "Remote · Remote",
-   "region": "UK",
-   "roles": [
-    "Full Stack Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Rust"
-   ],
-   "years": null,
-   "visa": 10,
-   "visa_basis": "Remote role tied to UK residence",
-   "url": "https://jobs.ashbyhq.com/ElevenLabs/10e6475e-67ef-4621-8718-7b087c354651",
-   "posted": "2026-11-02",
-   "source": "Ashby",
-   "first_seen": "2026-11-07",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "2eb48967f879",
-   "title": "Site Reliability Engineer (US - Pacific time)",
-   "company": "PostHog",
-   "location": "Remote · Remote (US)",
-   "region": "US",
-   "roles": [
-    "DevOps / Platform / SRE"
-   ],
-   "level": "Mid",
-   "terms": [
-    "async",
-    "SQL",
-    "AWS",
-    "Kubernetes",
-    "Terraform",
-    "GitHub Actions",
-    "CI/CD",
-    "Linux",
-    "Observability",
-    "AI Agents",
-    "ArgoCD",
-    "HTML"
-   ],
-   "years": null,
-   "visa": 10,
-   "visa_basis": "Remote role tied to US residence",
-   "url": "https://jobs.ashbyhq.com/PostHog/1464036f-94d5-4dbd-aef8-fe99246a26d4",
-   "posted": "2026-11-16",
-   "source": "Ashby",
-   "first_seen": "2026-11-07",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
    "id": "405a546a4b23",
    "title": "Full Stack Software Engineer ",
    "company": "Faculty",
@@ -50689,37 +49879,6 @@
    "closed": true
   },
   {
-   "id": "b8b7e259ca81",
-   "title": "Software Engineer (C#/.Net)",
-   "company": "Riverty Group Sweden AB",
-   "location": "Stockholm, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Software Engineer",
-    "Backend Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "REST APIs",
-    "SQL",
-    "Azure",
-    "Docker",
-    "Kubernetes",
-    ".NET",
-    "Agile",
-    "C#"
-   ],
-   "years": 5,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31707702",
-   "posted": "2026-11-10",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-11-10",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
    "id": "3710a8f7d46b",
    "title": "Senior Java Engineer in Java Application Core Components team",
    "company": "Adyen",
@@ -50774,27 +49933,6 @@
    "source": "Platsbanken (Sweden)",
    "first_seen": "2026-11-12",
    "closed_on": "2026-11-27",
-   "closed": true
-  },
-  {
-   "id": "e82f17a67d7f",
-   "title": "Automation Engineer",
-   "company": "Aktiebolaget Tetra Pak",
-   "location": "Lund, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [],
-   "years": 3,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31716553",
-   "posted": "2026-11-11",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-11-12",
-   "closed_on": "2026-11-26",
    "closed": true
   },
   {
@@ -51213,32 +50351,6 @@
    "closed": true
   },
   {
-   "id": "48484e28615e",
-   "title": "Backend Engineer (Java) ",
-   "company": "Adyen",
-   "location": "Bengaluru",
-   "region": "India",
-   "roles": [
-    "Backend Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "REST APIs",
-    "Java",
-    "SQL",
-    "PostgreSQL"
-   ],
-   "years": 3,
-   "visa": -1,
-   "visa_basis": "India: no visa needed",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8041307",
-   "posted": "2026-07-15",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-13",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
    "id": "59a25b70c5fd",
    "title": "Junior Developer: Data Center Automation",
    "company": "Ericsson AB",
@@ -51329,31 +50441,6 @@
    "closed": true
   },
   {
-   "id": "9be124fd6c74",
-   "title": "FPGA Developer",
-   "company": "Ericsson AB",
-   "location": "Stockholm, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "Bash",
-    "Agile"
-   ],
-   "years": 3,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31730391",
-   "posted": "2026-11-13",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-11-14",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
    "id": "a5d6b6d9a30b",
    "title": "Engineering Manager | Mid-Senior | AI Enablement",
    "company": "Nord Security",
@@ -51387,47 +50474,6 @@
    "url": "https://jobs.ashbyhq.com/nord-security/0addcf15-4138-4450-ac5a-f2fce65a8f22",
    "posted": "2026-11-16",
    "source": "Ashby",
-   "first_seen": "2026-11-17",
-   "closed_on": "2026-11-28",
-   "closed": true
-  },
-  {
-   "id": "71081ea81a3e",
-   "title": "Cloud Developer ",
-   "company": "Integro Consulting AB",
-   "location": "Göteborg, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "DevOps / Platform / SRE"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "REST APIs",
-    "Java",
-    "Spring Boot",
-    "Bash",
-    "Kafka",
-    "PostgreSQL",
-    "MySQL",
-    "Redis",
-    "AWS",
-    "Azure",
-    "Docker",
-    "Kubernetes",
-    "Terraform",
-    "Prometheus",
-    "Grafana",
-    "ArgoCD",
-    "Oracle",
-    "Agile"
-   ],
-   "years": 5,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31740729",
-   "posted": "2026-11-17",
-   "source": "Platsbanken (Sweden)",
    "first_seen": "2026-11-17",
    "closed_on": "2026-11-28",
    "closed": true
@@ -51482,105 +50528,6 @@
    "source": "Platsbanken (Sweden)",
    "first_seen": "2026-11-17",
    "closed_on": "2026-11-27",
-   "closed": true
-  },
-  {
-   "id": "8c501d78629a",
-   "title": "Senior Platform Engineer - GenAI ",
-   "company": "Adyen",
-   "location": "Amsterdam; Madrid",
-   "region": "Europe",
-   "roles": [
-    "DevOps / Platform / SRE",
-    "AI / GenAI Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "REST APIs",
-    "Kubernetes",
-    "Helm",
-    "Linux",
-    "LLMs",
-    "RAG",
-    "OpenAI API",
-    "Prometheus",
-    "Grafana",
-    "ELK",
-    "Observability",
-    "AI Agents",
-    "ArgoCD"
-   ],
-   "years": 4,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8163866",
-   "posted": "2026-09-22",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-17",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "fb07a7dc6477",
-   "title": "Founding Full-Stack Engineer",
-   "company": "Clera",
-   "location": "Remote · New York",
-   "region": "US",
-   "roles": [
-    "Full Stack Engineer"
-   ],
-   "level": "Mid",
-   "terms": [],
-   "years": null,
-   "visa": 10,
-   "visa_basis": "Remote role tied to US residence",
-   "url": "https://jobs.ashbyhq.com/Clera/ea5b2346-51f4-4fd9-800b-5cda50702070",
-   "posted": "2026-11-17",
-   "source": "Ashby",
-   "first_seen": "2026-11-17",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "e1b3c20af654",
-   "title": "Full-Stack Software Engineering Intern",
-   "company": "Clera",
-   "location": "Remote · New York",
-   "region": "US",
-   "roles": [
-    "Software Engineer",
-    "Full Stack Engineer"
-   ],
-   "level": "Intern / Graduate",
-   "terms": [],
-   "years": null,
-   "visa": 10,
-   "visa_basis": "Remote role tied to US residence",
-   "url": "https://jobs.ashbyhq.com/Clera/42992916-9ca1-48ca-9378-f4a13ea3733d",
-   "posted": "2026-11-17",
-   "source": "Ashby",
-   "first_seen": "2026-11-17",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "9b563bd70423",
-   "title": "FCC Analyst - Escalations",
-   "company": "Ebury",
-   "location": "Brussels",
-   "region": "Europe",
-   "roles": [],
-   "level": "Mid",
-   "terms": [],
-   "years": 4,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5040906101",
-   "posted": "2026-11-18",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-18",
-   "closed_on": "2026-11-26",
    "closed": true
   },
   {
@@ -51665,35 +50612,6 @@
    "source": "Ashby",
    "first_seen": "2026-11-19",
    "closed_on": "2026-11-27",
-   "closed": true
-  },
-  {
-   "id": "f1f2a04c8cf3",
-   "title": "Founding Member of Technical Staff",
-   "company": "Clera",
-   "location": "San Francisco",
-   "region": "US",
-   "roles": [
-    "Software Engineer",
-    "AI / GenAI Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "TypeScript",
-    "AWS",
-    "LLMs",
-    "AI Agents",
-    "LangGraph"
-   ],
-   "years": null,
-   "visa": 20,
-   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
-   "url": "https://jobs.ashbyhq.com/Clera/36be6f85-2b5f-4568-af9f-645c20aaba2e",
-   "posted": "2026-11-18",
-   "source": "Ashby",
-   "first_seen": "2026-11-19",
-   "closed_on": "2026-11-26",
    "closed": true
   },
   {
@@ -51986,418 +50904,34 @@
    "closed": true
   },
   {
-   "id": "db9ec843a82f",
-   "title": "Principal Product Manager, Internal AI Products",
-   "company": "Adyen",
-   "location": "San Francisco",
-   "region": "US",
-   "roles": [
-    "AI / GenAI Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "REST APIs",
-    "LLMs",
-    "AI Agents"
-   ],
-   "years": 10,
-   "visa": 5,
-   "visa_basis": "US: H-1B lottery from India; target EU/UK roles instead",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8359357",
-   "posted": "2026-11-19",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-20",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "438f8c408053",
-   "title": "Founding Engineer (Full-Stack/AI)",
-   "company": "Clera",
-   "location": "Munich",
-   "region": "Europe",
-   "roles": [
-    "Full Stack Engineer",
-    "AI / GenAI Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "LLMs",
-    "Fine-Tuning"
-   ],
-   "years": 2,
-   "visa": 85,
-   "visa_basis": "Posting mentions visa sponsorship or relocation help",
-   "url": "https://jobs.ashbyhq.com/Clera/4104adb8-aeec-48c5-b548-1424ecaceed6",
-   "posted": "2026-11-19",
-   "source": "Ashby",
-   "first_seen": "2026-11-20",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "8f6c940d66e1",
-   "title": "Principal AI Architect",
-   "company": "Clera",
-   "location": "Remote · New York",
-   "region": "US",
-   "roles": [
-    "AI / GenAI Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "AI Agents"
-   ],
-   "years": 12,
-   "visa": 10,
-   "visa_basis": "Remote role tied to US residence",
-   "url": "https://jobs.ashbyhq.com/Clera/bfeb766b-b1d0-4562-a9fe-881f738adba6",
-   "posted": "2026-11-19",
-   "source": "Ashby",
-   "first_seen": "2026-11-20",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "57a3621431eb",
-   "title": "Lead Research Engineer, Data Quality",
+   "id": "e92370fc8de4",
+   "title": "Full-Stack Software Engineer, Reinforcement Learning",
    "company": "Clera",
    "location": "United States",
    "region": "US",
    "roles": [
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "Docker",
-    "Linux"
-   ],
-   "years": 5,
-   "visa": 20,
-   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
-   "url": "https://jobs.ashbyhq.com/Clera/e02a34aa-eae5-4d94-b081-7e207d5c0baf",
-   "posted": "2026-11-19",
-   "source": "Ashby",
-   "first_seen": "2026-11-20",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "b3565bba69d3",
-   "title": "Senior Android Software Engineer",
-   "company": "Clera",
-   "location": "San Francisco",
-   "region": "US",
-   "roles": [
     "Software Engineer",
-    "Mobile Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "REST APIs",
-    "CI/CD",
-    "Kotlin"
-   ],
-   "years": null,
-   "visa": 20,
-   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
-   "url": "https://jobs.ashbyhq.com/Clera/d7c2bcad-5315-4b83-b45a-e3cd66c3d465",
-   "posted": "2026-11-19",
-   "source": "Ashby",
-   "first_seen": "2026-11-20",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "d5d94e595280",
-   "title": "Founding Engineer",
-   "company": "Clera",
-   "location": "San Francisco",
-   "region": "US",
-   "roles": [
-    "AI / GenAI Engineer",
-    "Frontend Engineer",
-    "Mobile Engineer",
-    "Backend Engineer",
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Spring Boot",
-    "React",
-    "PostgreSQL",
-    "GCP",
-    "LLMs",
-    "AI Agents",
-    "Next.js",
-    "Kotlin"
-   ],
-   "years": 4,
-   "visa": 20,
-   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
-   "url": "https://jobs.ashbyhq.com/Clera/ed04a014-cd55-44d2-a9fe-6604920f20f9",
-   "posted": "2026-11-19",
-   "source": "Ashby",
-   "first_seen": "2026-11-20",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "2d67a7919803",
-   "title": "Research Engineer, Privacy and Anonymization",
-   "company": "Clera",
-   "location": "San Francisco",
-   "region": "US",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "LLMs"
-   ],
-   "years": 2,
-   "visa": 20,
-   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
-   "url": "https://jobs.ashbyhq.com/Clera/60f23b98-6ec5-4edd-ab16-6938e4eb5baa",
-   "posted": "2026-11-19",
-   "source": "Ashby",
-   "first_seen": "2026-11-20",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "6cefb13d1866",
-   "title": "Founding Engineer",
-   "company": "Clera",
-   "location": "San Francisco",
-   "region": "US",
-   "roles": [
-    "Backend Engineer",
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "Go",
-    "Rust"
-   ],
-   "years": null,
-   "visa": 20,
-   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
-   "url": "https://jobs.ashbyhq.com/Clera/9e25827b-7e7b-465e-b7a4-52db80db5df1",
-   "posted": "2026-11-19",
-   "source": "Ashby",
-   "first_seen": "2026-11-20",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "8600b58fe52c",
-   "title": "Senior Software Engineer",
-   "company": "Clera",
-   "location": "Munich",
-   "region": "Europe",
-   "roles": [
-    "Software Engineer",
-    "Backend Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "TypeScript",
-    "PostgreSQL",
-    "AWS",
-    "Docker",
-    "CI/CD",
-    "Observability",
-    "Node.js",
-    "Next.js",
-    "NestJS"
-   ],
-   "years": null,
-   "visa": 85,
-   "visa_basis": "Company states visa sponsorship",
-   "url": "https://jobs.ashbyhq.com/Clera/543fc125-f172-4bd0-ba68-0516600c891c",
-   "posted": "2026-11-19",
-   "source": "Ashby",
-   "first_seen": "2026-11-20",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "b6b8c46fc139",
-   "title": "Senior ML Engineer, Perception",
-   "company": "Clera",
-   "location": "San Francisco",
-   "region": "US",
-   "roles": [
-    "MLOps / ML Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "C++"
-   ],
-   "years": 5,
-   "visa": 20,
-   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
-   "url": "https://jobs.ashbyhq.com/Clera/528c14e4-a41b-4511-b254-26c2e6498628",
-   "posted": "2026-11-19",
-   "source": "Ashby",
-   "first_seen": "2026-11-20",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "b77a52d3e403",
-   "title": "Senior Optical Engineer, R&D",
-   "company": "Clera",
-   "location": "San Francisco",
-   "region": "US",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [],
-   "years": null,
-   "visa": 20,
-   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
-   "url": "https://jobs.ashbyhq.com/Clera/18d05e21-4b02-4eeb-bec2-36b6be3045a0",
-   "posted": "2026-11-19",
-   "source": "Ashby",
-   "first_seen": "2026-11-20",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "8f980d1a306a",
-   "title": "Senior Robotics Engineer, Controls",
-   "company": "Clera",
-   "location": "San Francisco",
-   "region": "US",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "C++"
-   ],
-   "years": 4,
-   "visa": 20,
-   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
-   "url": "https://jobs.ashbyhq.com/Clera/b66bca9b-6164-4b97-8565-d1a62e3873a9",
-   "posted": "2026-11-19",
-   "source": "Ashby",
-   "first_seen": "2026-11-20",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "9dff3bb4d5fe",
-   "title": "Principal Robotics Software Engineer",
-   "company": "Clera",
-   "location": "San Francisco",
-   "region": "US",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "CI/CD",
-    "C++"
-   ],
-   "years": 10,
-   "visa": 20,
-   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
-   "url": "https://jobs.ashbyhq.com/Clera/99fb324f-331b-4c0f-b0c1-504cd90d91a3",
-   "posted": "2026-11-19",
-   "source": "Ashby",
-   "first_seen": "2026-11-20",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "d4097cbb6baf",
-   "title": "Senior Backend/Full Stack Engineer",
-   "company": "Clera",
-   "location": "San Francisco",
-   "region": "US",
-   "roles": [
-    "Backend Engineer",
     "Full Stack Engineer"
    ],
-   "level": "Senior / Lead",
+   "level": "Mid",
    "terms": [
+    "Python",
     "REST APIs",
-    "Go",
     "TypeScript",
-    "PostgreSQL",
-    "Redis",
-    "AWS",
-    "Kubernetes",
+    "React",
+    "Docker",
+    "CI/CD",
     "Observability",
-    "AI Agents",
-    "Node.js",
-    "Rust",
-    "Swift"
+    "Next.js"
    ],
    "years": 3,
-   "visa": 5,
-   "visa_basis": "US: H-1B lottery from India; target EU/UK roles instead",
-   "url": "https://jobs.ashbyhq.com/Clera/95975cd0-c782-4d01-ba97-8b726ea98454",
-   "posted": "2026-11-19",
+   "visa": 20,
+   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
+   "url": "https://jobs.ashbyhq.com/Clera/ed1e6391-c329-4859-a2b4-d9fe9b26c057",
+   "posted": "2026-11-20",
    "source": "Ashby",
-   "first_seen": "2026-11-20",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "c43b8192462e",
-   "title": "Industrial Plant Reliability & Maintenance Expert, AI Evaluation",
-   "company": "Clera",
-   "location": "remote",
-   "region": "Europe",
-   "roles": [
-    "AI / GenAI Engineer"
-   ],
-   "level": "Mid",
-   "terms": [],
-   "years": null,
-   "visa": 10,
-   "visa_basis": "Remote role tied to Europe residence",
-   "url": "https://jobs.ashbyhq.com/Clera/90f9a989-6966-4e90-aeab-f4a1d7873edc",
-   "posted": "2026-11-19",
-   "source": "Ashby",
-   "first_seen": "2026-11-20",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "5d46b306df81",
-   "title": "Backend Engineer - Music",
-   "company": "Spotify",
-   "location": "New York, NY",
-   "region": "US",
-   "roles": [
-    "Backend Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "REST APIs",
-    "Java",
-    "GCP"
-   ],
-   "years": null,
-   "visa": 5,
-   "visa_basis": "US: H-1B lottery from India; target EU/UK roles instead",
-   "url": "https://jobs.lever.co/spotify/65d6caca-6d7c-4049-8256-a128e0e7249e",
-   "posted": "2026-09-29",
-   "source": "Lever",
-   "first_seen": "2026-11-20",
-   "closed_on": "2026-11-26",
+   "first_seen": "2026-11-21",
+   "closed_on": "2026-11-29",
    "closed": true
   },
   {
@@ -52991,79 +51525,181 @@
    "closed": true
   },
   {
-   "id": "f09b8f98d2de",
-   "title": "Senior Product Manager - Developer Experience",
-   "company": "Adyen",
-   "location": "Amsterdam",
-   "region": "Europe",
+   "id": "f25d3bfec509",
+   "title": "Forward Deployed Engineer",
+   "company": "Clera",
+   "location": "San Francisco",
+   "region": "US",
    "roles": [
     "Software Engineer"
    ],
-   "level": "Senior / Lead",
+   "level": "Mid",
    "terms": [
-    "CI/CD",
-    "RAG",
-    "Jira"
+    "REST APIs",
+    "TypeScript",
+    "React",
+    "PostgreSQL",
+    "AWS",
+    "Kubernetes"
    ],
-   "years": 10,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/7941728",
-   "posted": "2026-06-19",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-21",
-   "closed_on": "2026-11-26",
+   "years": 3,
+   "visa": 20,
+   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
+   "url": "https://jobs.ashbyhq.com/Clera/8306f1a0-fcf6-4194-8a85-77ba4d8a49ed",
+   "posted": "2026-11-22",
+   "source": "Ashby",
+   "first_seen": "2026-11-22",
+   "closed_on": "2026-11-29",
    "closed": true
   },
   {
-   "id": "5fc3b14e42f3",
-   "title": "LLM Data Researcher",
+   "id": "4bf4e468f4b1",
+   "title": "Founding Engineer, Recommendation Systems",
    "company": "Clera",
-   "location": "Barcelona",
-   "region": "Europe",
+   "location": "San Francisco",
+   "region": "US",
    "roles": [
-    "AI / GenAI Engineer"
+    "MLOps / ML Engineer",
+    "Software Engineer"
    ],
    "level": "Mid",
    "terms": [
+    "Python",
+    "REST APIs",
+    "TypeScript",
+    "React",
+    "TensorFlow",
     "LLMs",
-    "Fine-Tuning"
+    "Vector Databases",
+    "PyTorch"
    ],
    "years": null,
-   "visa": 85,
-   "visa_basis": "Posting mentions visa sponsorship or relocation help",
-   "url": "https://jobs.ashbyhq.com/Clera/1ce61050-20ee-45fd-9760-8bb245d05f2e",
-   "posted": "2026-11-20",
+   "visa": 20,
+   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
+   "url": "https://jobs.ashbyhq.com/Clera/38d5482b-c420-4804-b98a-6b28e2f76526",
+   "posted": "2026-11-22",
    "source": "Ashby",
-   "first_seen": "2026-11-21",
-   "closed_on": "2026-11-26",
+   "first_seen": "2026-11-22",
+   "closed_on": "2026-11-29",
    "closed": true
   },
   {
-   "id": "bf2113bbf4da",
-   "title": "Open Application > AI / ML Engineer",
-   "company": "Black Sheep Recruitment AB",
-   "location": "Mölndal, Sweden",
-   "region": "Sweden",
+   "id": "cb6f8220d537",
+   "title": "Software Engineer, Voice AI / Backend",
+   "company": "Clera",
+   "location": "Berlin",
+   "region": "Europe",
    "roles": [
-    "MLOps / ML Engineer",
+    "Software Engineer",
+    "Backend Engineer",
     "AI / GenAI Engineer"
    ],
    "level": "Mid",
    "terms": [
     "Python",
-    "TensorFlow",
+    "FastAPI",
+    "TypeScript",
+    "React",
+    "PostgreSQL",
+    "Redis",
+    "AWS",
+    "Azure",
+    "GCP",
     "LLMs",
-    "PyTorch"
+    "RAG",
+    "OpenTelemetry",
+    "Observability",
+    "AI Agents"
    ],
    "years": null,
-   "visa": 40,
-   "visa_basis": "Recruitment agency: depends on the end client",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31760898",
-   "posted": "2026-11-20",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-11-21",
-   "closed_on": "2026-11-26",
+   "visa": 85,
+   "visa_basis": "Posting mentions visa sponsorship or relocation help",
+   "url": "https://jobs.ashbyhq.com/Clera/0c902f05-1d23-4cfd-b0d4-1dde4b3bd01a",
+   "posted": "2026-11-21",
+   "source": "Ashby",
+   "first_seen": "2026-11-22",
+   "closed_on": "2026-11-29",
+   "closed": true
+  },
+  {
+   "id": "f2ecbe0094c2",
+   "title": "Senior Member of Technical Staff",
+   "company": "Clera",
+   "location": "Remote · New York",
+   "region": "US",
+   "roles": [
+    "Software Engineer",
+    "AI / GenAI Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Python",
+    "React",
+    "LLMs",
+    "RAG",
+    "AI Agents"
+   ],
+   "years": 6,
+   "visa": 10,
+   "visa_basis": "Remote role tied to US residence",
+   "url": "https://jobs.ashbyhq.com/Clera/33672054-7a29-458b-a0a4-048bd873f626",
+   "posted": "2026-11-21",
+   "source": "Ashby",
+   "first_seen": "2026-11-22",
+   "closed_on": "2026-11-29",
+   "closed": true
+  },
+  {
+   "id": "c0a6c3eebc02",
+   "title": "Member of Technical Staff, Agents",
+   "company": "Clera",
+   "location": "Remote · Palo Alto",
+   "region": "US",
+   "roles": [
+    "Software Engineer",
+    "Backend Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Python",
+    "TypeScript",
+    "React",
+    "SQL",
+    "Fine-Tuning",
+    "Django"
+   ],
+   "years": 11,
+   "visa": 10,
+   "visa_basis": "Remote role tied to US residence",
+   "url": "https://jobs.ashbyhq.com/Clera/e4d36f79-d932-42af-baba-498afe766efe",
+   "posted": "2026-11-21",
+   "source": "Ashby",
+   "first_seen": "2026-11-22",
+   "closed_on": "2026-11-29",
+   "closed": true
+  },
+  {
+   "id": "f6a8d69678c3",
+   "title": "Senior Front-end Engineer",
+   "company": "Clera",
+   "location": "Bucharest",
+   "region": "Europe",
+   "roles": [
+    "Frontend Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "TypeScript",
+    "React"
+   ],
+   "years": 10,
+   "visa": 85,
+   "visa_basis": "Company states visa sponsorship",
+   "url": "https://jobs.ashbyhq.com/Clera/19c8f138-aa0f-4c19-8b11-3adf516d8b57",
+   "posted": "2026-11-21",
+   "source": "Ashby",
+   "first_seen": "2026-11-22",
+   "closed_on": "2026-11-29",
    "closed": true
   },
   {
@@ -53224,10 +51860,41 @@
    "closed": true
   },
   {
-   "id": "4a1369f63a65",
-   "title": "Mid-Level AI Engineer",
+   "id": "3bfb59f8007b",
+   "title": "Senior Data Engineer",
    "company": "Clera",
-   "location": "San Francisco",
+   "location": "remote",
+   "region": "Europe",
+   "roles": [
+    "Data Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Python",
+    "REST APIs",
+    "async",
+    "SQL",
+    "PostgreSQL",
+    "GCP",
+    "Airflow",
+    "LLMs",
+    "dbt"
+   ],
+   "years": 5,
+   "visa": 10,
+   "visa_basis": "Remote role tied to Europe residence",
+   "url": "https://jobs.ashbyhq.com/Clera/045880a4-82bc-409e-a201-bf763806f487",
+   "posted": "2026-11-22",
+   "source": "Ashby",
+   "first_seen": "2026-11-24",
+   "closed_on": "2026-11-29",
+   "closed": true
+  },
+  {
+   "id": "ee6410785315",
+   "title": "Founding Applied AI Engineer",
+   "company": "Clera",
+   "location": "United States",
    "region": "US",
    "roles": [
     "AI / GenAI Engineer"
@@ -53235,78 +51902,144 @@
    "level": "Mid",
    "terms": [
     "Python",
-    "REST APIs",
     "TypeScript",
-    "React",
-    "AWS",
-    "GCP",
-    "CI/CD",
     "LLMs",
-    "RAG",
-    "Fine-Tuning",
-    "Vector Databases",
-    "AI Agents"
+    "AI Agents",
+    "Next.js"
    ],
-   "years": null,
+   "years": 3,
    "visa": 20,
    "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
-   "url": "https://jobs.ashbyhq.com/Clera/5fdb38a1-7f61-4afb-80ed-481afc7938f4",
-   "posted": "2026-11-21",
+   "url": "https://jobs.ashbyhq.com/Clera/2d1cadd3-9212-46cf-be7d-bb220dad8710",
+   "posted": "2026-11-22",
    "source": "Ashby",
-   "first_seen": "2026-11-22",
-   "closed_on": "2026-11-26",
+   "first_seen": "2026-11-24",
+   "closed_on": "2026-11-29",
    "closed": true
   },
   {
-   "id": "0bca395233de",
-   "title": "AI-Native Founding GTM Lead",
+   "id": "2b023054e1f3",
+   "title": "Applied AI Researcher",
    "company": "Clera",
-   "location": "Munich",
-   "region": "Europe",
+   "location": "Remote · New York",
+   "region": "US",
    "roles": [
     "AI / GenAI Engineer"
    ],
-   "level": "Senior / Lead",
-   "terms": [],
-   "years": null,
-   "visa": 85,
-   "visa_basis": "Posting mentions visa sponsorship or relocation help",
-   "url": "https://jobs.ashbyhq.com/Clera/a1bd4c23-73cc-4d61-b42e-f1adcfebc063",
-   "posted": "2026-11-21",
+   "level": "Mid",
+   "terms": [
+    "PyTorch"
+   ],
+   "years": 3,
+   "visa": 10,
+   "visa_basis": "Remote role tied to US residence",
+   "url": "https://jobs.ashbyhq.com/Clera/a3d89de4-55c4-47f2-89d8-2daadfc4cb65",
+   "posted": "2026-11-22",
    "source": "Ashby",
-   "first_seen": "2026-11-22",
-   "closed_on": "2026-11-26",
+   "first_seen": "2026-11-24",
+   "closed_on": "2026-11-29",
    "closed": true
   },
   {
-   "id": "985063e2f9d9",
-   "title": "Senior Founding Product Engineer",
+   "id": "a591c9f7a328",
+   "title": "Founding Full Stack Engineer, AI",
    "company": "Clera",
-   "location": "Munich",
+   "location": "Berlin",
    "region": "Europe",
    "roles": [
-    "Software Engineer",
-    "Backend Engineer"
+    "Full Stack Engineer",
+    "AI / GenAI Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "REST APIs",
+    "TypeScript",
+    "React",
+    "SQL",
+    "LLMs",
+    "Node.js",
+    "NestJS"
+   ],
+   "years": null,
+   "visa": 85,
+   "visa_basis": "Posting mentions visa sponsorship or relocation help",
+   "url": "https://jobs.ashbyhq.com/Clera/06480666-49ec-427f-8865-c1845121c47e",
+   "posted": "2026-11-22",
+   "source": "Ashby",
+   "first_seen": "2026-11-24",
+   "closed_on": "2026-11-29",
+   "closed": true
+  },
+  {
+   "id": "fc1d3eb015ac",
+   "title": "Founding Harness Engineer",
+   "company": "Clera",
+   "location": "San Francisco",
+   "region": "US",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "LLMs"
+   ],
+   "years": 4,
+   "visa": 20,
+   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
+   "url": "https://jobs.ashbyhq.com/Clera/4d5a1419-91ab-4496-905d-43a6aef4e6c9",
+   "posted": "2026-11-22",
+   "source": "Ashby",
+   "first_seen": "2026-11-24",
+   "closed_on": "2026-11-29",
+   "closed": true
+  },
+  {
+   "id": "0c2e0751885b",
+   "title": "Founding Harness Engineer",
+   "company": "Clera",
+   "location": "remote",
+   "region": "Europe",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "LLMs"
+   ],
+   "years": 4,
+   "visa": 10,
+   "visa_basis": "Remote role tied to Europe residence",
+   "url": "https://jobs.ashbyhq.com/Clera/c8d60ba9-d094-4a83-8d0e-857aaf092848",
+   "posted": "2026-11-22",
+   "source": "Ashby",
+   "first_seen": "2026-11-24",
+   "closed_on": "2026-11-29",
+   "closed": true
+  },
+  {
+   "id": "97a891e12309",
+   "title": "Founding Engineering Lead",
+   "company": "Clera",
+   "location": "Remote · New York",
+   "region": "US",
+   "roles": [
+    "AI / GenAI Engineer",
+    "Software Engineer"
    ],
    "level": "Senior / Lead",
    "terms": [
-    "Python",
-    "FastAPI",
-    "TypeScript",
-    "React",
-    "PostgreSQL",
-    "Azure",
-    "GCP",
+    "REST APIs",
+    "LLMs",
     "AI Agents"
    ],
-   "years": 3,
-   "visa": 85,
-   "visa_basis": "Posting mentions visa sponsorship or relocation help",
-   "url": "https://jobs.ashbyhq.com/Clera/723e2bb2-4ee6-4e9d-bde1-84d6cb37e810",
-   "posted": "2026-11-21",
+   "years": 5,
+   "visa": 10,
+   "visa_basis": "Remote role tied to US residence",
+   "url": "https://jobs.ashbyhq.com/Clera/3768a39e-2b8c-4dab-aecd-e6638a7d303e",
+   "posted": "2026-11-22",
    "source": "Ashby",
-   "first_seen": "2026-11-22",
-   "closed_on": "2026-11-26",
+   "first_seen": "2026-11-24",
+   "closed_on": "2026-11-29",
    "closed": true
   },
   {
@@ -53342,134 +52075,6 @@
    "source": "Ashby",
    "first_seen": "2026-11-24",
    "closed_on": "2026-11-27",
-   "closed": true
-  },
-  {
-   "id": "3b492cbf653e",
-   "title": "Engineering Manager – Identity & Verification Services ",
-   "company": "Adyen",
-   "location": "Amsterdam",
-   "region": "Europe",
-   "roles": [
-    "Backend Engineer",
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Java"
-   ],
-   "years": 7,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8229821",
-   "posted": "2026-10-22",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-24",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "107f4b6b011c",
-   "title": "Business Analyst  (Banking App)",
-   "company": "Capco",
-   "location": "Poland - Cracow",
-   "region": "Europe",
-   "roles": [],
-   "level": "Mid",
-   "terms": [
-    "SQL",
-    "Spark",
-    "Power BI",
-    "Agile",
-    "Jira"
-   ],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8043091",
-   "posted": "2026-07-02",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-24",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "bb6fe5236e7d",
-   "title": "Founding Product Engineer (Customer-Facing)",
-   "company": "Clera",
-   "location": "Munich",
-   "region": "Europe",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [],
-   "years": 3,
-   "visa": 85,
-   "visa_basis": "Company states visa sponsorship",
-   "url": "https://jobs.ashbyhq.com/Clera/87f5d3c0-3ae0-4bdf-87f1-3d3ebe00cf51",
-   "posted": "2026-11-23",
-   "source": "Ashby",
-   "first_seen": "2026-11-24",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "2a9c00a12d8a",
-   "title": "Senior Application Security Engineer",
-   "company": "Matillion",
-   "location": "Hyderabad",
-   "region": "India",
-   "roles": [
-    "Security Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "AI Agents",
-    "Agile"
-   ],
-   "years": 15,
-   "visa": -1,
-   "visa_basis": "India: no visa needed",
-   "url": "https://jobs.lever.co/matillion/9b0c8d0a-e874-4ef0-b297-e5ebc8ba49ac",
-   "posted": "2026-07-24",
-   "source": "Lever",
-   "first_seen": "2026-11-24",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "1d190a55bc2c",
-   "title": "Software Engineer - Interfaces Backend",
-   "company": "Supabase",
-   "location": "Remote · Remote, Global",
-   "region": "Remote from India",
-   "roles": [
-    "Software Engineer",
-    "Backend Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "REST APIs",
-    "async",
-    "TypeScript",
-    "SQL",
-    "PostgreSQL",
-    "AWS",
-    "Kubernetes",
-    "Observability",
-    "Vector Databases",
-    "AI Agents",
-    "Node.js"
-   ],
-   "years": 5,
-   "visa": -1,
-   "visa_basis": "Remote worldwide: work from India, no visa involved",
-   "url": "https://jobs.ashbyhq.com/supabase/30cc053e-33dc-4924-a870-2cf41c296b01",
-   "posted": "2026-11-23",
-   "source": "Ashby",
-   "first_seen": "2026-11-24",
-   "closed_on": "2026-11-26",
    "closed": true
   },
   {
@@ -53614,120 +52219,6 @@
    "closed": true
   },
   {
-   "id": "8c9f5c0c3b40",
-   "title": "Senior AI Engineer (Forward Deployed Engineering) ",
-   "company": "Adyen",
-   "location": "Amsterdam",
-   "region": "Europe",
-   "roles": [
-    "AI / GenAI Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "PostgreSQL",
-    "Redis",
-    "GCP",
-    "Kubernetes",
-    "LLMs",
-    "LangChain",
-    "AI Agents",
-    "Prompt Engineering",
-    "Vertex AI"
-   ],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8414492",
-   "posted": "2026-11-24",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-25",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "dd5349842c46",
-   "title": "Software Engineer",
-   "company": "Adyen",
-   "location": "San Francisco",
-   "region": "US",
-   "roles": [
-    "Software Engineer",
-    "AI / GenAI Engineer",
-    "Backend Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "REST APIs",
-    "Java",
-    "Kafka",
-    "PostgreSQL",
-    "LLMs",
-    "RAG",
-    "ELK",
-    "AI Agents",
-    "Elasticsearch"
-   ],
-   "years": 5,
-   "visa": 5,
-   "visa_basis": "US: H-1B lottery from India; target EU/UK roles instead",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8378548",
-   "posted": "2026-11-20",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-25",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "ab411c215396",
-   "title": "Senior Full-Stack Developer (Backend Focus)",
-   "company": "Clera",
-   "location": "Munich",
-   "region": "Europe",
-   "roles": [
-    "Backend Engineer",
-    "Full Stack Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "REST APIs",
-    "TypeScript",
-    "Docker",
-    "Node.js"
-   ],
-   "years": null,
-   "visa": 85,
-   "visa_basis": "Posting mentions visa sponsorship or relocation help",
-   "url": "https://jobs.ashbyhq.com/Clera/18d0b8b7-e57f-4108-b0a3-1bfd7a301b4a",
-   "posted": "2026-11-24",
-   "source": "Ashby",
-   "first_seen": "2026-11-25",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
-   "id": "3ea0444d7709",
-   "title": "Credit & Commercial Senior Analyst",
-   "company": "Lendable",
-   "location": "Remote · London",
-   "region": "UK",
-   "roles": [],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "SQL"
-   ],
-   "years": null,
-   "visa": 10,
-   "visa_basis": "Remote role tied to UK residence",
-   "url": "https://jobs.ashbyhq.com/Zable/c5efb4e9-ef14-46dc-8176-21bbaab27073",
-   "posted": "2025-11-14",
-   "source": "Ashby",
-   "first_seen": "2026-11-25",
-   "closed_on": "2026-11-26",
-   "closed": true
-  },
-  {
    "id": "8455ff88c47e",
    "title": "Founding Product Engineer",
    "company": "Clera",
@@ -53848,6 +52339,27 @@
    "source": "Platsbanken (Sweden)",
    "first_seen": "2026-11-26",
    "closed_on": "2026-11-27",
+   "closed": true
+  },
+  {
+   "id": "eac168ce481a",
+   "title": "Senior Optical Engineer, R&D",
+   "company": "Clera",
+   "location": "San Francisco",
+   "region": "US",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [],
+   "years": null,
+   "visa": 20,
+   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
+   "url": "https://jobs.ashbyhq.com/Clera/9f909ecf-12e9-47b9-9ad9-e01d5e8ea9bc",
+   "posted": "2026-11-26",
+   "source": "Ashby",
+   "first_seen": "2026-11-27",
+   "closed_on": "2026-11-29",
    "closed": true
   },
   {
