@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:01:32Z",
+ "generated_at": "2026-12-16T13:42:32Z",
  "regions": [
   "India",
   "UK",
@@ -470,27 +470,6 @@
    "first_seen": "2026-10-14"
   },
   {
-   "id": "958c83ae0ed8",
-   "title": "Implementation Engineer",
-   "company": "Adyen",
-   "location": "San Francisco",
-   "region": "US",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "REST APIs"
-   ],
-   "years": 4,
-   "visa": 20,
-   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/7714607",
-   "posted": "2026-04-23",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14"
-  },
-  {
    "id": "abdc74427027",
    "title": "Implementation Engineer",
    "company": "Adyen",
@@ -508,6 +487,27 @@
    "visa_basis": "US: H-1B lottery from India; target EU/UK roles instead",
    "url": "https://job-boards.greenhouse.io/adyen/jobs/7532705",
    "posted": "2026-01-22",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-14"
+  },
+  {
+   "id": "958c83ae0ed8",
+   "title": "Implementation Engineer",
+   "company": "Adyen",
+   "location": "San Francisco",
+   "region": "US",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "REST APIs"
+   ],
+   "years": 4,
+   "visa": 20,
+   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/7714607",
+   "posted": "2026-04-23",
    "source": "Greenhouse",
    "first_seen": "2026-10-14"
   },
@@ -597,27 +597,6 @@
    "first_seen": "2026-10-14"
   },
   {
-   "id": "122905a8de19",
-   "title": "Senior Implementation Engineer",
-   "company": "Adyen",
-   "location": "London",
-   "region": "UK",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "REST APIs"
-   ],
-   "years": 12,
-   "visa": 65,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8152859",
-   "posted": "2026-09-11",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14"
-  },
-  {
    "id": "7635b1428e5e",
    "title": "Senior Implementation Engineer",
    "company": "Adyen",
@@ -635,6 +614,27 @@
    "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
    "url": "https://job-boards.greenhouse.io/adyen/jobs/7848094",
    "posted": "2026-04-23",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-14"
+  },
+  {
+   "id": "122905a8de19",
+   "title": "Senior Implementation Engineer",
+   "company": "Adyen",
+   "location": "London",
+   "region": "UK",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "REST APIs"
+   ],
+   "years": 12,
+   "visa": 65,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8152859",
+   "posted": "2026-09-11",
    "source": "Greenhouse",
    "first_seen": "2026-10-14"
   },
@@ -730,29 +730,6 @@
    "first_seen": "2026-10-14"
   },
   {
-   "id": "375add026d7b",
-   "title": "Staff Engineer - Financial Products",
-   "company": "Adyen",
-   "location": "Chicago",
-   "region": "US",
-   "roles": [
-    "Backend Engineer",
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Java",
-    "Ruby"
-   ],
-   "years": 10,
-   "visa": 20,
-   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/6897762",
-   "posted": "2025-08-05",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14"
-  },
-  {
    "id": "50e70e69909c",
    "title": "Staff Engineer - Financial Products",
    "company": "Adyen",
@@ -772,6 +749,29 @@
    "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
    "url": "https://job-boards.greenhouse.io/adyen/jobs/7585595",
    "posted": "2026-02-03",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-14"
+  },
+  {
+   "id": "375add026d7b",
+   "title": "Staff Engineer - Financial Products",
+   "company": "Adyen",
+   "location": "Chicago",
+   "region": "US",
+   "roles": [
+    "Backend Engineer",
+    "Software Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Java",
+    "Ruby"
+   ],
+   "years": 10,
+   "visa": 20,
+   "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/6897762",
+   "posted": "2025-08-05",
    "source": "Greenhouse",
    "first_seen": "2026-10-14"
   },
@@ -1130,32 +1130,6 @@
    "first_seen": "2026-10-14"
   },
   {
-   "id": "f85505901da4",
-   "title": "AI Architect",
-   "company": "Capco",
-   "location": "Germany - Berlin; Germany - Frankfurt am Main",
-   "region": "Europe",
-   "roles": [
-    "AI / GenAI Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "REST APIs",
-    "RAG",
-    "Vector Databases",
-    "AI Agents",
-    "LangGraph"
-   ],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/7682127",
-   "posted": "2026-03-05",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14"
-  },
-  {
    "id": "b8065b7b571b",
    "title": "AI Architect",
    "company": "Capco",
@@ -1176,6 +1150,31 @@
    "visa": 60,
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8207152",
+   "posted": "2026-09-16",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-14"
+  },
+  {
+   "id": "6d81b522bbc1",
+   "title": "AI Architect",
+   "company": "Capco",
+   "location": "Slovakia - Bratislava",
+   "region": "Europe",
+   "roles": [
+    "AI / GenAI Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "REST APIs",
+    "Azure",
+    "AI Agents",
+    "Databricks",
+    "Power BI"
+   ],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8207150",
    "posted": "2026-09-16",
    "source": "Greenhouse",
    "first_seen": "2026-10-14"
@@ -1206,27 +1205,28 @@
    "first_seen": "2026-10-14"
   },
   {
-   "id": "6d81b522bbc1",
+   "id": "f85505901da4",
    "title": "AI Architect",
    "company": "Capco",
-   "location": "Slovakia - Bratislava",
+   "location": "Germany - Berlin; Germany - Frankfurt am Main",
    "region": "Europe",
    "roles": [
     "AI / GenAI Engineer"
    ],
    "level": "Senior / Lead",
    "terms": [
+    "Python",
     "REST APIs",
-    "Azure",
+    "RAG",
+    "Vector Databases",
     "AI Agents",
-    "Databricks",
-    "Power BI"
+    "LangGraph"
    ],
    "years": null,
    "visa": 60,
    "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8207150",
-   "posted": "2026-09-16",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/7682127",
+   "posted": "2026-03-05",
    "source": "Greenhouse",
    "first_seen": "2026-10-14"
   },
@@ -1477,23 +1477,6 @@
    "first_seen": "2026-10-14"
   },
   {
-   "id": "9ea1e12140c9",
-   "title": "Business Analyst - Retail Energy",
-   "company": "Capco",
-   "location": "US - Houston",
-   "region": "US",
-   "roles": [],
-   "level": "Mid",
-   "terms": [],
-   "years": null,
-   "visa": 5,
-   "visa_basis": "US: H-1B lottery from India; target EU/UK roles instead",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8185815",
-   "posted": "2026-10-05",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14"
-  },
-  {
    "id": "7d46414bea29",
    "title": "Business Analyst - Retail Energy",
    "company": "Capco",
@@ -1507,6 +1490,23 @@
    "visa_basis": "US: H-1B lottery from India; target EU/UK roles instead",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8198045",
    "posted": "2026-09-11",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-14"
+  },
+  {
+   "id": "9ea1e12140c9",
+   "title": "Business Analyst - Retail Energy",
+   "company": "Capco",
+   "location": "US - Houston",
+   "region": "US",
+   "roles": [],
+   "level": "Mid",
+   "terms": [],
+   "years": null,
+   "visa": 5,
+   "visa_basis": "US: H-1B lottery from India; target EU/UK roles instead",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8185815",
+   "posted": "2026-10-05",
    "source": "Greenhouse",
    "first_seen": "2026-10-14"
   },
@@ -1615,10 +1615,10 @@
    "first_seen": "2026-10-14"
   },
   {
-   "id": "b11075d2b768",
+   "id": "2a359ea34670",
    "title": "Data Analyst with German language",
    "company": "Capco",
-   "location": "Czech Republic - Brno",
+   "location": "Slovakia - Bratislava",
    "region": "Europe",
    "roles": [
     "Data Scientist / Analyst"
@@ -1630,8 +1630,8 @@
    "years": null,
    "visa": 60,
    "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/6299628",
-   "posted": "2024-10-03",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/4646357",
+   "posted": "2022-10-20",
    "source": "Greenhouse",
    "first_seen": "2026-10-14"
   },
@@ -1657,6 +1657,27 @@
    "first_seen": "2026-10-14"
   },
   {
+   "id": "b11075d2b768",
+   "title": "Data Analyst with German language",
+   "company": "Capco",
+   "location": "Czech Republic - Brno",
+   "region": "Europe",
+   "roles": [
+    "Data Scientist / Analyst"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Agile"
+   ],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/6299628",
+   "posted": "2024-10-03",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-14"
+  },
+  {
    "id": "8d021bb23d0b",
    "title": "Data Analyst with German language",
    "company": "Capco",
@@ -1674,53 +1695,6 @@
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/capco/jobs/4646358",
    "posted": "2022-10-20",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14"
-  },
-  {
-   "id": "2a359ea34670",
-   "title": "Data Analyst with German language",
-   "company": "Capco",
-   "location": "Slovakia - Bratislava",
-   "region": "Europe",
-   "roles": [
-    "Data Scientist / Analyst"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Agile"
-   ],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/4646357",
-   "posted": "2022-10-20",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14"
-  },
-  {
-   "id": "dc718e26fcb9",
-   "title": "Data Architect",
-   "company": "Capco",
-   "location": "Slovakia - Bratislava",
-   "region": "Europe",
-   "roles": [
-    "Data Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "REST APIs",
-    "SQL",
-    "ETL",
-    "Azure",
-    "Databricks",
-    "Power BI"
-   ],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8207140",
-   "posted": "2026-09-16",
    "source": "Greenhouse",
    "first_seen": "2026-10-14"
   },
@@ -1746,6 +1720,32 @@
    "visa": 60,
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8207142",
+   "posted": "2026-09-16",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-14"
+  },
+  {
+   "id": "dc718e26fcb9",
+   "title": "Data Architect",
+   "company": "Capco",
+   "location": "Slovakia - Bratislava",
+   "region": "Europe",
+   "roles": [
+    "Data Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "REST APIs",
+    "SQL",
+    "ETL",
+    "Azure",
+    "Databricks",
+    "Power BI"
+   ],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8207140",
    "posted": "2026-09-16",
    "source": "Greenhouse",
    "first_seen": "2026-10-14"
@@ -1826,28 +1826,6 @@
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8256184",
    "posted": "2026-10-05",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14"
-  },
-  {
-   "id": "b3e7ecfc304c",
-   "title": "Engagement Manager – AI Transformation & Delivery",
-   "company": "Capco",
-   "location": "Poland - Warsaw",
-   "region": "Europe",
-   "roles": [
-    "AI / GenAI Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "AI Agents",
-    "Spark"
-   ],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8164234",
-   "posted": "2026-08-28",
    "source": "Greenhouse",
    "first_seen": "2026-10-14"
   },
@@ -1969,35 +1947,6 @@
    "first_seen": "2026-10-14"
   },
   {
-   "id": "8ddb2d1bd254",
-   "title": "GenAI Engineer",
-   "company": "Capco",
-   "location": "Slovakia - Bratislava",
-   "region": "Europe",
-   "roles": [
-    "AI / GenAI Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "React",
-    "Azure",
-    "Docker",
-    "Terraform",
-    "GitHub Actions",
-    "LLMs",
-    "RAG",
-    "Angular"
-   ],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/6896884",
-   "posted": "2025-05-19",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14"
-  },
-  {
    "id": "3c580860d5c5",
    "title": "GenAI Engineer",
    "company": "Capco",
@@ -2051,6 +2000,35 @@
    "visa": 60,
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/capco/jobs/6896885",
+   "posted": "2025-05-19",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-14"
+  },
+  {
+   "id": "8ddb2d1bd254",
+   "title": "GenAI Engineer",
+   "company": "Capco",
+   "location": "Slovakia - Bratislava",
+   "region": "Europe",
+   "roles": [
+    "AI / GenAI Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "React",
+    "Azure",
+    "Docker",
+    "Terraform",
+    "GitHub Actions",
+    "LLMs",
+    "RAG",
+    "Angular"
+   ],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/6896884",
    "posted": "2025-05-19",
    "source": "Greenhouse",
    "first_seen": "2026-10-14"
@@ -2287,35 +2265,6 @@
    "first_seen": "2026-10-14"
   },
   {
-   "id": "efca3d6ff4a1",
-   "title": "Principal Backend Developer (Java)",
-   "company": "Capco",
-   "location": "UK - Glasgow ",
-   "region": "UK",
-   "roles": [
-    "Backend Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Microservices",
-    "Java",
-    "Spring Boot",
-    "SQL",
-    "Kafka",
-    "AWS",
-    "CI/CD",
-    "OAuth2",
-    "CloudFormation"
-   ],
-   "years": null,
-   "visa": 65,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/7681743",
-   "posted": "2026-03-05",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14"
-  },
-  {
    "id": "c04eb0c483f6",
    "title": "Principal Backend Developer (Java)",
    "company": "Capco",
@@ -2340,6 +2289,35 @@
    "visa": 65,
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/capco/jobs/7681742",
+   "posted": "2026-03-05",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-14"
+  },
+  {
+   "id": "efca3d6ff4a1",
+   "title": "Principal Backend Developer (Java)",
+   "company": "Capco",
+   "location": "UK - Glasgow ",
+   "region": "UK",
+   "roles": [
+    "Backend Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Microservices",
+    "Java",
+    "Spring Boot",
+    "SQL",
+    "Kafka",
+    "AWS",
+    "CI/CD",
+    "OAuth2",
+    "CloudFormation"
+   ],
+   "years": null,
+   "visa": 65,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/7681743",
    "posted": "2026-03-05",
    "source": "Greenhouse",
    "first_seen": "2026-10-14"
@@ -2422,23 +2400,6 @@
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8213763",
    "posted": "2026-09-18",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14"
-  },
-  {
-   "id": "0b16c2298d93",
-   "title": "Regulatory Assurance Analyst ",
-   "company": "Capco",
-   "location": "India - Bengaluru",
-   "region": "India",
-   "roles": [],
-   "level": "Mid",
-   "terms": [],
-   "years": 2,
-   "visa": -1,
-   "visa_basis": "India: no visa needed",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8176775",
-   "posted": "2026-10-13",
    "source": "Greenhouse",
    "first_seen": "2026-10-14"
   },
@@ -6663,39 +6624,6 @@
    "first_seen": "2026-10-14"
   },
   {
-   "id": "057c3086aa7d",
-   "title": "Data Engineer",
-   "company": "GoCardless",
-   "location": "Riga, Latvia",
-   "region": "Europe",
-   "roles": [
-    "Data Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "SQL",
-    "ETL",
-    "AWS",
-    "Azure",
-    "GCP",
-    "Terraform",
-    "CI/CD",
-    "Airflow",
-    "Git",
-    "BigQuery",
-    "dbt",
-    "CloudFormation"
-   ],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8230417",
-   "posted": "2026-09-24",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14"
-  },
-  {
    "id": "617cf04e81c4",
    "title": "Data Engineer",
    "company": "GoCardless",
@@ -6729,6 +6657,39 @@
    "first_seen": "2026-10-14"
   },
   {
+   "id": "057c3086aa7d",
+   "title": "Data Engineer",
+   "company": "GoCardless",
+   "location": "Riga, Latvia",
+   "region": "Europe",
+   "roles": [
+    "Data Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "SQL",
+    "ETL",
+    "AWS",
+    "Azure",
+    "GCP",
+    "Terraform",
+    "CI/CD",
+    "Airflow",
+    "Git",
+    "BigQuery",
+    "dbt",
+    "CloudFormation"
+   ],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8230417",
+   "posted": "2026-09-24",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-14"
+  },
+  {
    "id": "0deb0fd2bcf7",
    "title": "Data Science Manager",
    "company": "GoCardless",
@@ -6754,31 +6715,6 @@
    "first_seen": "2026-10-14"
   },
   {
-   "id": "06b624df9327",
-   "title": "Data Science Manager",
-   "company": "GoCardless",
-   "location": "Riga, Latvia",
-   "region": "Europe",
-   "roles": [
-    "Data Scientist / Analyst"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "SQL",
-    "GCP",
-    "BigQuery",
-    "Vertex AI"
-   ],
-   "years": 2,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/gocardless/jobs/7525980",
-   "posted": "2026-01-09",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14"
-  },
-  {
    "id": "04a91c9be16d",
    "title": "Data Science Manager",
    "company": "GoCardless",
@@ -6799,6 +6735,31 @@
    "visa": 60,
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/gocardless/jobs/7525979",
+   "posted": "2026-01-09",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-14"
+  },
+  {
+   "id": "06b624df9327",
+   "title": "Data Science Manager",
+   "company": "GoCardless",
+   "location": "Riga, Latvia",
+   "region": "Europe",
+   "roles": [
+    "Data Scientist / Analyst"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Python",
+    "SQL",
+    "GCP",
+    "BigQuery",
+    "Vertex AI"
+   ],
+   "years": 2,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/gocardless/jobs/7525980",
    "posted": "2026-01-09",
    "source": "Greenhouse",
    "first_seen": "2026-10-14"
@@ -9175,6 +9136,32 @@
    "visa_basis": "Remote role tied to UK residence",
    "url": "https://jobs.ashbyhq.com/paddle/d6e80066-8a33-4716-8979-9c1503bf0934",
    "posted": "2026-07-28",
+   "source": "Ashby",
+   "first_seen": "2026-10-14"
+  },
+  {
+   "id": "a64391eaa605",
+   "title": "Senior AI Engineer (GTM) ",
+   "company": "Paddle",
+   "location": "Remote · UK",
+   "region": "UK",
+   "roles": [
+    "AI / GenAI Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Python",
+    "REST APIs",
+    "SQL",
+    "LLMs",
+    "Observability",
+    "AI Agents"
+   ],
+   "years": null,
+   "visa": 10,
+   "visa_basis": "Remote role tied to UK residence",
+   "url": "https://jobs.ashbyhq.com/paddle/e802f2b7-f0df-4354-a2a1-1c322e2706fd",
+   "posted": "2026-12-16",
    "source": "Ashby",
    "first_seen": "2026-10-14"
   },
@@ -11834,27 +11821,6 @@
    "first_seen": "2026-10-14"
   },
   {
-   "id": "7407bf00e20f",
-   "title": "VP Engineering, Ongoing Monitoring",
-   "company": "Tide",
-   "location": "India, Hyderabad",
-   "region": "India",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "AI Agents"
-   ],
-   "years": null,
-   "visa": -1,
-   "visa_basis": "India: no visa needed",
-   "url": "https://job-boards.greenhouse.io/tide/jobs/7993896003",
-   "posted": "2026-09-14",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-14"
-  },
-  {
    "id": "24a0721f17ee",
    "title": "VP Engineering, Ongoing Monitoring",
    "company": "Tide",
@@ -11892,6 +11858,27 @@
    "visa": 65,
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/tide/jobs/7993879003",
+   "posted": "2026-09-14",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-14"
+  },
+  {
+   "id": "7407bf00e20f",
+   "title": "VP Engineering, Ongoing Monitoring",
+   "company": "Tide",
+   "location": "India, Hyderabad",
+   "region": "India",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "AI Agents"
+   ],
+   "years": null,
+   "visa": -1,
+   "visa_basis": "India: no visa needed",
+   "url": "https://job-boards.greenhouse.io/tide/jobs/7993896003",
    "posted": "2026-09-14",
    "source": "Greenhouse",
    "first_seen": "2026-10-14"
@@ -14856,28 +14843,6 @@
    "first_seen": "2026-10-15"
   },
   {
-   "id": "704fa4f27084",
-   "title": "Senior Java Developer  - Barcelona ",
-   "company": "Adaptive Financial Consulting",
-   "location": "Barcelona",
-   "region": "Europe",
-   "roles": [
-    "Backend Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Java",
-    "Agile"
-   ],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/adaptivefinancialconsulting/jobs/8264100",
-   "posted": "2026-10-08",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-16"
-  },
-  {
    "id": "9f4754a3b4e9",
    "title": "Member of Technical Staff",
    "company": "Adyen",
@@ -15104,33 +15069,6 @@
    "first_seen": "2026-10-16"
   },
   {
-   "id": "ba316a54ec97",
-   "title": "Principal Software Engineer",
-   "company": "Matillion",
-   "location": "Hyderabad",
-   "region": "India",
-   "roles": [
-    "Software Engineer",
-    "Backend Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Java",
-    "Spring Boot",
-    "AWS",
-    "Azure",
-    "GCP",
-    "AI Agents"
-   ],
-   "years": 15,
-   "visa": -1,
-   "visa_basis": "India: no visa needed",
-   "url": "https://jobs.lever.co/matillion/7c5254f3-9d54-4e70-a67d-7ca33bb7fac5",
-   "posted": "2026-10-16",
-   "source": "Lever",
-   "first_seen": "2026-10-16"
-  },
-  {
    "id": "2fcfb8e96894",
    "title": "CDD Analyst",
    "company": "Modulr",
@@ -15173,34 +15111,6 @@
    "visa_basis": "Remote worldwide: work from India, no visa involved",
    "url": "https://jobs.ashbyhq.com/supabase/ed6cedb1-b9bf-4609-ac5c-c75c33b31bf3",
    "posted": "2026-10-15",
-   "source": "Ashby",
-   "first_seen": "2026-10-16"
-  },
-  {
-   "id": "fffaed76b203",
-   "title": "SDK Engineer - Python",
-   "company": "Supabase",
-   "location": "Remote · Remote, Global",
-   "region": "Remote from India",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "REST APIs",
-    "async",
-    "PostgreSQL",
-    "OAuth2",
-    "Vector Databases",
-    "AI Agents",
-    "Lambda"
-   ],
-   "years": null,
-   "visa": -1,
-   "visa_basis": "Remote worldwide: work from India, no visa involved",
-   "url": "https://jobs.ashbyhq.com/supabase/b65287c7-2071-4bc6-8717-58c090e2a372",
-   "posted": "2026-10-16",
    "source": "Ashby",
    "first_seen": "2026-10-16"
   },
@@ -15813,35 +15723,6 @@
    "first_seen": "2026-10-21"
   },
   {
-   "id": "5af8fb5b719b",
-   "title": "Staff Platform Engineer",
-   "company": "Tide",
-   "location": "Bulgaria",
-   "region": "Europe",
-   "roles": [
-    "DevOps / Platform / SRE"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "REST APIs",
-    "Bash",
-    "AWS",
-    "GCP",
-    "Terraform",
-    "CI/CD",
-    "Git",
-    "Jira"
-   ],
-   "years": 7,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/tide/jobs/8036817003",
-   "posted": "2026-10-21",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-21"
-  },
-  {
    "id": "1ef12b9ded1a",
    "title": "Staff Platform Engineer",
    "company": "Tide",
@@ -15866,6 +15747,35 @@
    "visa": 60,
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/tide/jobs/8039814003",
+   "posted": "2026-10-21",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-21"
+  },
+  {
+   "id": "5af8fb5b719b",
+   "title": "Staff Platform Engineer",
+   "company": "Tide",
+   "location": "Bulgaria",
+   "region": "Europe",
+   "roles": [
+    "DevOps / Platform / SRE"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Python",
+    "REST APIs",
+    "Bash",
+    "AWS",
+    "GCP",
+    "Terraform",
+    "CI/CD",
+    "Git",
+    "Jira"
+   ],
+   "years": 7,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/tide/jobs/8036817003",
    "posted": "2026-10-21",
    "source": "Greenhouse",
    "first_seen": "2026-10-21"
@@ -16104,163 +16014,6 @@
    "first_seen": "2026-10-23"
   },
   {
-   "id": "3cd1126e5f27",
-   "title": "Principal Consultant* - Business Analyst Core Banking",
-   "company": "Capco",
-   "location": "Germany - Dusseldorf",
-   "region": "Europe",
-   "roles": [],
-   "level": "Senior / Lead",
-   "terms": [],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8312200",
-   "posted": "2026-10-22",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "3138e971d1ed",
-   "title": "Principal Consultant* - Business Analyst Core Banking",
-   "company": "Capco",
-   "location": "Germany - Frankfurt am Main",
-   "region": "Europe",
-   "roles": [],
-   "level": "Senior / Lead",
-   "terms": [],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/7847012",
-   "posted": "2026-04-23",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "a18d34d654ab",
-   "title": "Principal Consultant* - Business Analyst Core Banking",
-   "company": "Capco",
-   "location": "Germany - Munich",
-   "region": "Europe",
-   "roles": [],
-   "level": "Senior / Lead",
-   "terms": [],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8312203",
-   "posted": "2026-10-22",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "27a5ec3f9fbb",
-   "title": "Principal Consultant* - Business Analyst Credit and Capital Management",
-   "company": "Capco",
-   "location": "Germany - Munich",
-   "region": "Europe",
-   "roles": [],
-   "level": "Senior / Lead",
-   "terms": [],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/7846980",
-   "posted": "2026-10-22",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "c0b57f0ed6f1",
-   "title": "Principal Consultant* - Business Analyst* Credit and Capital Management",
-   "company": "Capco",
-   "location": "Germany - Frankfurt am Main",
-   "region": "Europe",
-   "roles": [],
-   "level": "Senior / Lead",
-   "terms": [],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/7846979",
-   "posted": "2026-04-23",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "f08350a9c179",
-   "title": "Principal Consultant* - Business Analyst / Project Manager Payments",
-   "company": "Capco",
-   "location": "Germany - Munich",
-   "region": "Europe",
-   "roles": [],
-   "level": "Senior / Lead",
-   "terms": [
-    "Agile"
-   ],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/7847101",
-   "posted": "2026-10-22",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "e98e45f07a11",
-   "title": "Principal Consultant* - Business Analyst / Project Manager Payments",
-   "company": "Capco",
-   "location": "Germany - Frankfurt am Main",
-   "region": "Europe",
-   "roles": [],
-   "level": "Senior / Lead",
-   "terms": [
-    "Agile"
-   ],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/7847100",
-   "posted": "2026-04-23",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "2562e488d868",
-   "title": "(Senior) Consultant* - Business Analyst Credit and Capital Management",
-   "company": "Capco",
-   "location": "Germany - Frankfurt am Main",
-   "region": "Europe",
-   "roles": [],
-   "level": "Senior / Lead",
-   "terms": [],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/7846576",
-   "posted": "2026-04-23",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "6f63fa11cda6",
-   "title": "(Senior) Consultant* - Business Analyst Credit and Capital Management",
-   "company": "Capco",
-   "location": "Germany - Munich",
-   "region": "Europe",
-   "roles": [],
-   "level": "Senior / Lead",
-   "terms": [],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/7846577",
-   "posted": "2026-10-22",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-23"
-  },
-  {
    "id": "c08e42da11bb",
    "title": "(Senior) Consultant / Business Analyst – Customer & CRM in Financial Services (m/w/d)",
    "company": "Capco",
@@ -16277,74 +16030,6 @@
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8179761",
    "posted": "2026-09-04",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "def74a465ce5",
-   "title": "(Senior) Consultant* - Business Analyst Payments (Corporate Cards)",
-   "company": "Capco",
-   "location": "Germany - Frankfurt am Main",
-   "region": "Europe",
-   "roles": [],
-   "level": "Senior / Lead",
-   "terms": [],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/7847082",
-   "posted": "2026-04-23",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "1c7a2d00250c",
-   "title": "(Senior) Consultant* - Business Analyst Payments (Corporate Cards)",
-   "company": "Capco",
-   "location": "Germany - Munich",
-   "region": "Europe",
-   "roles": [],
-   "level": "Senior / Lead",
-   "terms": [],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/7847083",
-   "posted": "2026-10-22",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "833db20d5e38",
-   "title": "(Senior) Consultant* - Business Analyst Payments (Pricing and Billing)",
-   "company": "Capco",
-   "location": "Germany - Frankfurt am Main",
-   "region": "Europe",
-   "roles": [],
-   "level": "Senior / Lead",
-   "terms": [],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/7847089",
-   "posted": "2026-04-23",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "edf060dd7605",
-   "title": "(Senior) Consultant* - Business Analyst Payments (Pricing and Billing)",
-   "company": "Capco",
-   "location": "Germany - Munich",
-   "region": "Europe",
-   "roles": [],
-   "level": "Senior / Lead",
-   "terms": [],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/7847090",
-   "posted": "2026-10-22",
    "source": "Greenhouse",
    "first_seen": "2026-10-23"
   },
@@ -16632,6 +16317,23 @@
    "first_seen": "2026-10-24"
   },
   {
+   "id": "ec1f290f655d",
+   "title": "(Senior) Business Analyst – Wealth Management & Advisory Platforms",
+   "company": "Capco",
+   "location": "Slovakia - Bratislava",
+   "region": "Europe",
+   "roles": [],
+   "level": "Senior / Lead",
+   "terms": [],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8317885",
+   "posted": "2026-10-23",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-24"
+  },
+  {
    "id": "bfba4791bf9c",
    "title": "(Senior) Business Analyst – Wealth Management & Advisory Platforms",
    "company": "Capco",
@@ -16644,23 +16346,6 @@
    "visa": 60,
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8317886",
-   "posted": "2026-10-23",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-24"
-  },
-  {
-   "id": "0e7d8d263677",
-   "title": "(Senior) Business Analyst – Wealth Management & Advisory Platforms",
-   "company": "Capco",
-   "location": "Czech Republic",
-   "region": "Europe",
-   "roles": [],
-   "level": "Senior / Lead",
-   "terms": [],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8317884",
    "posted": "2026-10-23",
    "source": "Greenhouse",
    "first_seen": "2026-10-24"
@@ -16700,10 +16385,10 @@
    "first_seen": "2026-10-24"
   },
   {
-   "id": "ec1f290f655d",
+   "id": "0e7d8d263677",
    "title": "(Senior) Business Analyst – Wealth Management & Advisory Platforms",
    "company": "Capco",
-   "location": "Slovakia - Bratislava",
+   "location": "Czech Republic",
    "region": "Europe",
    "roles": [],
    "level": "Senior / Lead",
@@ -16711,36 +16396,7 @@
    "years": null,
    "visa": 60,
    "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8317885",
-   "posted": "2026-10-23",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-24"
-  },
-  {
-   "id": "22f3cf03ca71",
-   "title": "Principal Product Security Engineer",
-   "company": "Chainguard",
-   "location": "United Kingdom - Remote",
-   "region": "UK",
-   "roles": [
-    "Security Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "Go",
-    "Snowflake",
-    "Docker",
-    "Kubernetes",
-    "CI/CD",
-    "OpenAI API",
-    "AI Agents",
-    "Spark"
-   ],
-   "years": 10,
-   "visa": 10,
-   "visa_basis": "Remote role tied to UK residence",
-   "url": "https://job-boards.greenhouse.io/chainguard/jobs/4724290006",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8317884",
    "posted": "2026-10-23",
    "source": "Greenhouse",
    "first_seen": "2026-10-24"
@@ -16770,6 +16426,35 @@
    "visa": 10,
    "visa_basis": "Remote role tied to US residence",
    "url": "https://job-boards.greenhouse.io/chainguard/jobs/4719783006",
+   "posted": "2026-10-23",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-24"
+  },
+  {
+   "id": "22f3cf03ca71",
+   "title": "Principal Product Security Engineer",
+   "company": "Chainguard",
+   "location": "United Kingdom - Remote",
+   "region": "UK",
+   "roles": [
+    "Security Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Python",
+    "Go",
+    "Snowflake",
+    "Docker",
+    "Kubernetes",
+    "CI/CD",
+    "OpenAI API",
+    "AI Agents",
+    "Spark"
+   ],
+   "years": 10,
+   "visa": 10,
+   "visa_basis": "Remote role tied to UK residence",
+   "url": "https://job-boards.greenhouse.io/chainguard/jobs/4724290006",
    "posted": "2026-10-23",
    "source": "Greenhouse",
    "first_seen": "2026-10-24"
@@ -16983,33 +16668,6 @@
    "first_seen": "2026-10-27"
   },
   {
-   "id": "8516af1fa6f7",
-   "title": "Site Reliability Engineering Manager",
-   "company": "Tide",
-   "location": "Lithuania",
-   "region": "Europe",
-   "roles": [
-    "DevOps / Platform / SRE"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "Java",
-    "AWS",
-    "Kubernetes",
-    "Terraform",
-    "OpenTelemetry",
-    "Observability"
-   ],
-   "years": 10,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/tide/jobs/8044352003",
-   "posted": "2026-10-26",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-27"
-  },
-  {
    "id": "1c5b8b4021ed",
    "title": "Site Reliability Engineering Manager",
    "company": "Tide",
@@ -17032,6 +16690,33 @@
    "visa": 60,
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/tide/jobs/8044286003",
+   "posted": "2026-10-26",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-27"
+  },
+  {
+   "id": "8516af1fa6f7",
+   "title": "Site Reliability Engineering Manager",
+   "company": "Tide",
+   "location": "Lithuania",
+   "region": "Europe",
+   "roles": [
+    "DevOps / Platform / SRE"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Python",
+    "Java",
+    "AWS",
+    "Kubernetes",
+    "Terraform",
+    "OpenTelemetry",
+    "Observability"
+   ],
+   "years": 10,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/tide/jobs/8044352003",
    "posted": "2026-10-26",
    "source": "Greenhouse",
    "first_seen": "2026-10-27"
@@ -17284,45 +16969,6 @@
    "first_seen": "2026-10-28"
   },
   {
-   "id": "e1b5321eeb0b",
-   "title": "Head of Engineering, Tide Credit Services",
-   "company": "Tide",
-   "location": "Bulgaria",
-   "region": "Europe",
-   "roles": [
-    "Backend Engineer",
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "REST APIs",
-    "Microservices",
-    "Java",
-    "Spring Boot",
-    "Kafka",
-    "PostgreSQL",
-    "MySQL",
-    "AWS",
-    "Docker",
-    "Kubernetes",
-    "Terraform",
-    "GitHub Actions",
-    "CI/CD",
-    "LLMs",
-    "ELK",
-    "Datadog",
-    "SQS",
-    "Elasticsearch"
-   ],
-   "years": 10,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/tide/jobs/8046423003",
-   "posted": "2026-10-27",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-28"
-  },
-  {
    "id": "f32ec953e99e",
    "title": "Head of Engineering, Tide Credit Services",
    "company": "Tide",
@@ -17357,6 +17003,45 @@
    "visa": 60,
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/tide/jobs/8040114003",
+   "posted": "2026-10-27",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-28"
+  },
+  {
+   "id": "e1b5321eeb0b",
+   "title": "Head of Engineering, Tide Credit Services",
+   "company": "Tide",
+   "location": "Bulgaria",
+   "region": "Europe",
+   "roles": [
+    "Backend Engineer",
+    "Software Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "REST APIs",
+    "Microservices",
+    "Java",
+    "Spring Boot",
+    "Kafka",
+    "PostgreSQL",
+    "MySQL",
+    "AWS",
+    "Docker",
+    "Kubernetes",
+    "Terraform",
+    "GitHub Actions",
+    "CI/CD",
+    "LLMs",
+    "ELK",
+    "Datadog",
+    "SQS",
+    "Elasticsearch"
+   ],
+   "years": 10,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/tide/jobs/8046423003",
    "posted": "2026-10-27",
    "source": "Greenhouse",
    "first_seen": "2026-10-28"
@@ -17689,36 +17374,6 @@
    "first_seen": "2026-10-30"
   },
   {
-   "id": "f935409bda88",
-   "title": "AI Technical Architect",
-   "company": "Capco",
-   "location": "US - Orlando",
-   "region": "US",
-   "roles": [
-    "AI / GenAI Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "AWS",
-    "Azure",
-    "GCP",
-    "Docker",
-    "Kubernetes",
-    "RAG",
-    "Vector Databases",
-    "AI Agents",
-    "Prompt Engineering"
-   ],
-   "years": 10,
-   "visa": 5,
-   "visa_basis": "US: H-1B lottery from India; target EU/UK roles instead",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8334701",
-   "posted": "2026-10-29",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-30"
-  },
-  {
    "id": "63c0c2662a94",
    "title": "AI Technical Architect",
    "company": "Capco",
@@ -17749,6 +17404,36 @@
    "first_seen": "2026-10-30"
   },
   {
+   "id": "f935409bda88",
+   "title": "AI Technical Architect",
+   "company": "Capco",
+   "location": "US - Orlando",
+   "region": "US",
+   "roles": [
+    "AI / GenAI Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Python",
+    "AWS",
+    "Azure",
+    "GCP",
+    "Docker",
+    "Kubernetes",
+    "RAG",
+    "Vector Databases",
+    "AI Agents",
+    "Prompt Engineering"
+   ],
+   "years": 10,
+   "visa": 5,
+   "visa_basis": "US: H-1B lottery from India; target EU/UK roles instead",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8334701",
+   "posted": "2026-10-29",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-30"
+  },
+  {
    "id": "2b37b24c4deb",
    "title": "Business System Analyst - Core Banking",
    "company": "Capco",
@@ -17773,28 +17458,6 @@
    "first_seen": "2026-10-30"
   },
   {
-   "id": "1116591616b2",
-   "title": "Product Manager* – Artificial Intelligence",
-   "company": "Capco",
-   "location": "Germany - Frankfurt am Main",
-   "region": "Europe",
-   "roles": [
-    "AI / GenAI Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "LLMs",
-    "AI Agents"
-   ],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8333417",
-   "posted": "2026-10-29",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-30"
-  },
-  {
    "id": "be2aa064fc19",
    "title": "Product Manager* – Artificial Intelligence",
    "company": "Capco",
@@ -17812,28 +17475,6 @@
    "visa": 60,
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8333441",
-   "posted": "2026-10-29",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-30"
-  },
-  {
-   "id": "e66c28d2907c",
-   "title": "Product Manager* – Artificial Intelligence",
-   "company": "Capco",
-   "location": "Germany - Berlin",
-   "region": "Europe",
-   "roles": [
-    "AI / GenAI Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "LLMs",
-    "AI Agents"
-   ],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8333442",
    "posted": "2026-10-29",
    "source": "Greenhouse",
    "first_seen": "2026-10-30"
@@ -17861,19 +17502,46 @@
    "first_seen": "2026-10-30"
   },
   {
-   "id": "39046fc510f4",
-   "title": "Senior Business Analyst* – Wealth Management & Advisory Platforms",
+   "id": "e66c28d2907c",
+   "title": "Product Manager* – Artificial Intelligence",
    "company": "Capco",
-   "location": "Germany - Munich",
+   "location": "Germany - Berlin",
    "region": "Europe",
-   "roles": [],
+   "roles": [
+    "AI / GenAI Engineer"
+   ],
    "level": "Senior / Lead",
-   "terms": [],
+   "terms": [
+    "LLMs",
+    "AI Agents"
+   ],
    "years": null,
    "visa": 60,
    "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8052983",
-   "posted": "2026-07-09",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8333442",
+   "posted": "2026-10-29",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-30"
+  },
+  {
+   "id": "1116591616b2",
+   "title": "Product Manager* – Artificial Intelligence",
+   "company": "Capco",
+   "location": "Germany - Frankfurt am Main",
+   "region": "Europe",
+   "roles": [
+    "AI / GenAI Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "LLMs",
+    "AI Agents"
+   ],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8333417",
+   "posted": "2026-10-29",
    "source": "Greenhouse",
    "first_seen": "2026-10-30"
   },
@@ -17908,6 +17576,23 @@
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8081168",
    "posted": "2026-07-23",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-30"
+  },
+  {
+   "id": "39046fc510f4",
+   "title": "Senior Business Analyst* – Wealth Management & Advisory Platforms",
+   "company": "Capco",
+   "location": "Germany - Munich",
+   "region": "Europe",
+   "roles": [],
+   "level": "Senior / Lead",
+   "terms": [],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8052983",
+   "posted": "2026-07-09",
    "source": "Greenhouse",
    "first_seen": "2026-10-30"
   },
@@ -18269,29 +17954,6 @@
    "visa": 10,
    "visa_basis": "Remote role tied to US residence",
    "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6239644004",
-   "posted": "2026-10-30",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-31"
-  },
-  {
-   "id": "781a0e8e9e59",
-   "title": "Senior Solutions Engineer, Acquisition | East Coast | Remote",
-   "company": "Grafana Labs",
-   "location": "United States (Remote)",
-   "region": "US",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Grafana",
-    "Observability",
-    "Salesforce"
-   ],
-   "years": 5,
-   "visa": 10,
-   "visa_basis": "Remote role tied to US residence",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6239632004",
    "posted": "2026-10-30",
    "source": "Greenhouse",
    "first_seen": "2026-10-31"
@@ -19690,57 +19352,6 @@
    "first_seen": "2026-11-06"
   },
   {
-   "id": "0071d5e38bc2",
-   "title": "Full Stack Developer",
-   "company": "Capco",
-   "location": "India - Pune",
-   "region": "India",
-   "roles": [
-    "Full Stack Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "REST APIs",
-    "Microservices",
-    "Java",
-    "React",
-    "LLMs",
-    "RAG",
-    "Prompt Engineering",
-    "Angular"
-   ],
-   "years": null,
-   "visa": -1,
-   "visa_basis": "India: no visa needed",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8336309",
-   "posted": "2026-11-05",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-06"
-  },
-  {
-   "id": "bf90b8cb73bc",
-   "title": "Salesforce Developer",
-   "company": "Capco",
-   "location": "India - Bengaluru",
-   "region": "India",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "REST APIs",
-    "Salesforce"
-   ],
-   "years": 4,
-   "visa": -1,
-   "visa_basis": "India: no visa needed",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8348693",
-   "posted": "2026-11-06",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-06"
-  },
-  {
    "id": "447321a3996d",
    "title": "Staff Software Engineer, Chainguard Harness",
    "company": "Chainguard",
@@ -20704,10 +20315,10 @@
    "first_seen": "2026-11-07"
   },
   {
-   "id": "15b212cf1164",
+   "id": "5463eea89efa",
    "title": "Engineering Manager, Payment Services",
    "company": "Tide",
-   "location": "India, Hyderabad",
+   "location": "India, Delhi NCR",
    "region": "India",
    "roles": [
     "Data Engineer",
@@ -20746,7 +20357,7 @@
    "years": null,
    "visa": -1,
    "visa_basis": "India: no visa needed",
-   "url": "https://job-boards.greenhouse.io/tide/jobs/8197482003",
+   "url": "https://job-boards.greenhouse.io/tide/jobs/8197483003",
    "posted": "2026-11-06",
    "source": "Greenhouse",
    "first_seen": "2026-11-07"
@@ -20800,10 +20411,10 @@
    "first_seen": "2026-11-07"
   },
   {
-   "id": "5463eea89efa",
+   "id": "15b212cf1164",
    "title": "Engineering Manager, Payment Services",
    "company": "Tide",
-   "location": "India, Delhi NCR",
+   "location": "India, Hyderabad",
    "region": "India",
    "roles": [
     "Data Engineer",
@@ -20842,7 +20453,7 @@
    "years": null,
    "visa": -1,
    "visa_basis": "India: no visa needed",
-   "url": "https://job-boards.greenhouse.io/tide/jobs/8197483003",
+   "url": "https://job-boards.greenhouse.io/tide/jobs/8197482003",
    "posted": "2026-11-06",
    "source": "Greenhouse",
    "first_seen": "2026-11-07"
@@ -20897,28 +20508,21 @@
    "first_seen": "2026-11-07"
   },
   {
-   "id": "fdcc9c58fdbd",
-   "title": "Retention Data Analyst | Mid",
-   "company": "Nord Security",
-   "location": "Remote · Vilnius",
+   "id": "466575a42e51",
+   "title": "Business Analyst - Avaloq ",
+   "company": "Capco",
+   "location": "Poland - Warsaw",
    "region": "Europe",
-   "roles": [
-    "Data Scientist / Analyst"
-   ],
+   "roles": [],
    "level": "Mid",
-   "terms": [
-    "SQL",
-    "BigQuery",
-    "Power BI",
-    "Tableau"
-   ],
-   "years": 2,
-   "visa": 10,
-   "visa_basis": "Remote role tied to Europe residence",
-   "url": "https://jobs.ashbyhq.com/nord-security/e8b56850-66ea-47c9-a25b-66223318b132",
-   "posted": "2026-11-09",
-   "source": "Ashby",
-   "first_seen": "2026-11-09"
+   "terms": [],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8230679",
+   "posted": "2026-09-24",
+   "source": "Greenhouse",
+   "first_seen": "2026-11-10"
   },
   {
    "id": "0aec845b163c",
@@ -20933,23 +20537,6 @@
    "visa": 60,
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8230678",
-   "posted": "2026-09-24",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-10"
-  },
-  {
-   "id": "466575a42e51",
-   "title": "Business Analyst - Avaloq ",
-   "company": "Capco",
-   "location": "Poland - Warsaw",
-   "region": "Europe",
-   "roles": [],
-   "level": "Mid",
-   "terms": [],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8230679",
    "posted": "2026-09-24",
    "source": "Greenhouse",
    "first_seen": "2026-11-10"
@@ -21288,38 +20875,6 @@
    "first_seen": "2026-11-11"
   },
   {
-   "id": "9ede6fbae3fc",
-   "title": "Senior Azure Data Engineer (Databricks)",
-   "company": "Capco",
-   "location": "UK - Edinburgh",
-   "region": "UK",
-   "roles": [
-    "Data Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "Java",
-    "SQL",
-    "Kafka",
-    "Azure",
-    "Jenkins",
-    "GitHub Actions",
-    "CI/CD",
-    "Spark",
-    "Databricks",
-    "Scala",
-    "Hadoop"
-   ],
-   "years": null,
-   "visa": 65,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8371439",
-   "posted": "2026-11-10",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-11"
-  },
-  {
    "id": "b0eea41d7556",
    "title": "Senior Azure Data Engineer (Databricks)",
    "company": "Capco",
@@ -21347,6 +20902,38 @@
    "visa": 65,
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8371900",
+   "posted": "2026-11-10",
+   "source": "Greenhouse",
+   "first_seen": "2026-11-11"
+  },
+  {
+   "id": "9ede6fbae3fc",
+   "title": "Senior Azure Data Engineer (Databricks)",
+   "company": "Capco",
+   "location": "UK - Edinburgh",
+   "region": "UK",
+   "roles": [
+    "Data Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Python",
+    "Java",
+    "SQL",
+    "Kafka",
+    "Azure",
+    "Jenkins",
+    "GitHub Actions",
+    "CI/CD",
+    "Spark",
+    "Databricks",
+    "Scala",
+    "Hadoop"
+   ],
+   "years": null,
+   "visa": 65,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8371439",
    "posted": "2026-11-10",
    "source": "Greenhouse",
    "first_seen": "2026-11-11"
@@ -22063,47 +21650,6 @@
    "first_seen": "2026-11-12"
   },
   {
-   "id": "0e94adf1f2f0",
-   "title": "ML Ops Engineer II (Experiences)",
-   "company": "Tripadvisor",
-   "location": "UK",
-   "region": "UK",
-   "roles": [
-    "MLOps / ML Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "Java",
-    "Snowflake",
-    "PostgreSQL",
-    "AWS",
-    "GCP",
-    "Docker",
-    "Kubernetes",
-    "Terraform",
-    "CI/CD",
-    "MLflow",
-    "Spark",
-    "Kubeflow",
-    "SageMaker",
-    "ArgoCD",
-    "Seldon",
-    "Ray",
-    "pandas",
-    "BigQuery",
-    "KServe",
-    "CloudFormation"
-   ],
-   "years": 2,
-   "visa": 45,
-   "visa_basis": "Sponsor status unconfirmed",
-   "url": "https://job-boards.greenhouse.io/tripadvisor/jobs/8222892",
-   "posted": "2026-09-22",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-12"
-  },
-  {
    "id": "688ff46ea2b3",
    "title": "IAM Engineer",
    "company": "Zilch",
@@ -22605,7 +22151,7 @@
    "visa": 10,
    "visa_basis": "Remote role tied to UK residence",
    "url": "https://jobs.ashbyhq.com/zilch/926c7c77-07e7-445d-ad97-6f554235e523",
-   "posted": "2026-11-12",
+   "posted": "2026-12-16",
    "source": "Ashby",
    "first_seen": "2026-11-13"
   },
@@ -22943,29 +22489,6 @@
    "first_seen": "2026-11-14"
   },
   {
-   "id": "6ab605dc0cf9",
-   "title": "Developer Relations Engineer",
-   "company": "Tailscale",
-   "location": "Remote (United States)",
-   "region": "US",
-   "roles": [
-    "Backend Engineer",
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "REST APIs",
-    "Go"
-   ],
-   "years": null,
-   "visa": 10,
-   "visa_basis": "Remote role tied to US residence",
-   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4754084005",
-   "posted": "2026-11-13",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-14"
-  },
-  {
    "id": "daaea4ac6cd6",
    "title": "Developer Relations Engineer",
    "company": "Tailscale",
@@ -22984,6 +22507,29 @@
    "visa": 10,
    "visa_basis": "Remote role tied to UK residence",
    "url": "https://job-boards.greenhouse.io/tailscale/jobs/4754085005",
+   "posted": "2026-11-13",
+   "source": "Greenhouse",
+   "first_seen": "2026-11-14"
+  },
+  {
+   "id": "6ab605dc0cf9",
+   "title": "Developer Relations Engineer",
+   "company": "Tailscale",
+   "location": "Remote (United States)",
+   "region": "US",
+   "roles": [
+    "Backend Engineer",
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "REST APIs",
+    "Go"
+   ],
+   "years": null,
+   "visa": 10,
+   "visa_basis": "Remote role tied to US residence",
+   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4754084005",
    "posted": "2026-11-13",
    "source": "Greenhouse",
    "first_seen": "2026-11-14"
@@ -23342,44 +22888,6 @@
    "first_seen": "2026-11-17"
   },
   {
-   "id": "cb99bb44a248",
-   "title": "Senior Software Engineer - Runtime Team ",
-   "company": "PolyAI",
-   "location": "London, United Kingdom",
-   "region": "UK",
-   "roles": [
-    "Software Engineer",
-    "AI / GenAI Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "REST APIs",
-    "async",
-    "Kafka",
-    "Redis",
-    "AWS",
-    "Azure",
-    "Docker",
-    "Kubernetes",
-    "LLMs",
-    "Datadog",
-    "Observability",
-    "AI Agents",
-    "ClickHouse",
-    "DynamoDB",
-    "Lambda",
-    "Maven"
-   ],
-   "years": 5,
-   "visa": 45,
-   "visa_basis": "Sponsor status unconfirmed",
-   "url": "https://job-boards.eu.greenhouse.io/polyai/jobs/5036991101",
-   "posted": "2026-11-16",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-17"
-  },
-  {
    "id": "d82af05ba042",
    "title": "Quality Assurance Engineer",
    "company": "Trading 212",
@@ -23403,47 +22911,6 @@
    "url": "https://jobs.ashbyhq.com/trading212/2bf6dd74-43b8-4547-84f3-7d8890759197",
    "posted": "2026-11-17",
    "source": "Ashby",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "5a89342651bd",
-   "title": "Senior ML Ops Engineer (Experiences)",
-   "company": "Tripadvisor",
-   "location": "UK",
-   "region": "UK",
-   "roles": [
-    "MLOps / ML Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "Java",
-    "Snowflake",
-    "PostgreSQL",
-    "AWS",
-    "GCP",
-    "Docker",
-    "Kubernetes",
-    "Terraform",
-    "CI/CD",
-    "MLflow",
-    "Spark",
-    "Kubeflow",
-    "SageMaker",
-    "ArgoCD",
-    "Seldon",
-    "Ray",
-    "pandas",
-    "BigQuery",
-    "KServe",
-    "CloudFormation"
-   ],
-   "years": 4,
-   "visa": 45,
-   "visa_basis": "Sponsor status unconfirmed",
-   "url": "https://job-boards.greenhouse.io/tripadvisor/jobs/8220096",
-   "posted": "2026-09-21",
-   "source": "Greenhouse",
    "first_seen": "2026-11-17"
   },
   {
@@ -23613,27 +23080,6 @@
    "visa": 55,
    "visa_basis": "Employer-led permit country; no wording in posting",
    "url": "https://arbetsformedlingen.se/platsbanken/annonser/31740683",
-   "posted": "2026-11-17",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "id": "e6556f933240",
-   "title": "Diagnostics Engineer",
-   "company": "Integro Consulting AB",
-   "location": "Göteborg, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Agile"
-   ],
-   "years": 4,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31740674",
    "posted": "2026-11-17",
    "source": "Platsbanken (Sweden)",
    "first_seen": "2026-11-17"
@@ -23943,29 +23389,6 @@
    "first_seen": "2026-11-18"
   },
   {
-   "id": "f6df9824edb0",
-   "title": "Manager, Solutions Engineering | NorBen | Remote",
-   "company": "Grafana Labs",
-   "location": "Sweden (Remote)",
-   "region": "Sweden",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Grafana",
-    "Observability",
-    "Salesforce"
-   ],
-   "years": 5,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6122353004",
-   "posted": "2026-07-22",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-18"
-  },
-  {
    "id": "db0ef0565df0",
    "title": "Manager, Solutions Engineering | NorBen | Remote",
    "company": "Grafana Labs",
@@ -23984,6 +23407,29 @@
    "visa": 10,
    "visa_basis": "Remote role tied to Europe residence",
    "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6121600004",
+   "posted": "2026-07-22",
+   "source": "Greenhouse",
+   "first_seen": "2026-11-18"
+  },
+  {
+   "id": "f6df9824edb0",
+   "title": "Manager, Solutions Engineering | NorBen | Remote",
+   "company": "Grafana Labs",
+   "location": "Sweden (Remote)",
+   "region": "Sweden",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Grafana",
+    "Observability",
+    "Salesforce"
+   ],
+   "years": 5,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6122353004",
    "posted": "2026-07-22",
    "source": "Greenhouse",
    "first_seen": "2026-11-18"
@@ -24866,23 +24312,6 @@
    "first_seen": "2026-11-19"
   },
   {
-   "id": "d56bb842baf7",
-   "title": "Merchant Risk Analyst",
-   "company": "Mollie",
-   "location": "Remote · Amsterdam",
-   "region": "Europe",
-   "roles": [],
-   "level": "Mid",
-   "terms": [],
-   "years": null,
-   "visa": 10,
-   "visa_basis": "Remote role tied to Europe residence",
-   "url": "https://jobs.ashbyhq.com/mollie/15979103-234f-4017-874e-a4b5c141f063",
-   "posted": "2026-11-11",
-   "source": "Ashby",
-   "first_seen": "2026-11-19"
-  },
-  {
    "id": "6b7297fb6095",
    "title": "Senior Treasury Product Control Analyst ",
    "company": "Monzo Bank",
@@ -25149,31 +24578,6 @@
    "first_seen": "2026-11-20"
   },
   {
-   "id": "363e9e8b710a",
-   "title": "Infrastructure Manager (m/w/d) for AI Ops Implementation",
-   "company": "Capco",
-   "location": "Germany - Munich",
-   "region": "Europe",
-   "roles": [
-    "DevOps / Platform / SRE",
-    "MLOps / ML Engineer",
-    "AI / GenAI Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Docker",
-    "CI/CD",
-    "Agile"
-   ],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8405374",
-   "posted": "2026-11-20",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-20"
-  },
-  {
    "id": "e1af33024970",
    "title": "Infrastructure Manager (m/w/d) for AI Ops Implementation",
    "company": "Capco",
@@ -25219,6 +24623,31 @@
    "visa": 60,
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8405375",
+   "posted": "2026-11-20",
+   "source": "Greenhouse",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "363e9e8b710a",
+   "title": "Infrastructure Manager (m/w/d) for AI Ops Implementation",
+   "company": "Capco",
+   "location": "Germany - Munich",
+   "region": "Europe",
+   "roles": [
+    "DevOps / Platform / SRE",
+    "MLOps / ML Engineer",
+    "AI / GenAI Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Docker",
+    "CI/CD",
+    "Agile"
+   ],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8405374",
    "posted": "2026-11-20",
    "source": "Greenhouse",
    "first_seen": "2026-11-20"
@@ -25831,27 +25260,6 @@
    "first_seen": "2026-11-20"
   },
   {
-   "id": "28be0e58ead8",
-   "title": "Manager, Support Engineering",
-   "company": "Tailscale",
-   "location": "Remote (United States)",
-   "region": "US",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Linux"
-   ],
-   "years": 7,
-   "visa": 10,
-   "visa_basis": "Remote role tied to US residence",
-   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4757135005",
-   "posted": "2026-11-19",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-20"
-  },
-  {
    "id": "e012709dc84e",
    "title": "Manager, Support Engineering",
    "company": "Tailscale",
@@ -25868,6 +25276,27 @@
    "visa": 10,
    "visa_basis": "Remote role tied to US residence",
    "url": "https://job-boards.greenhouse.io/tailscale/jobs/4757134005",
+   "posted": "2026-11-19",
+   "source": "Greenhouse",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "id": "28be0e58ead8",
+   "title": "Manager, Support Engineering",
+   "company": "Tailscale",
+   "location": "Remote (United States)",
+   "region": "US",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Linux"
+   ],
+   "years": 7,
+   "visa": 10,
+   "visa_basis": "Remote role tied to US residence",
+   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4757135005",
    "posted": "2026-11-19",
    "source": "Greenhouse",
    "first_seen": "2026-11-20"
@@ -26162,34 +25591,6 @@
    "posted": "2026-11-19",
    "source": "Platsbanken (Sweden)",
    "first_seen": "2026-11-20"
-  },
-  {
-   "id": "9417aebdfc9c",
-   "title": "Software Engineer - Engineering Operations",
-   "company": "Camunda",
-   "location": "Remote · Remote",
-   "region": "Europe",
-   "roles": [
-    "Software Engineer",
-    "Backend Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "Java",
-    "Docker",
-    "GitHub Actions",
-    "CI/CD",
-    "AI Agents",
-    "Maven"
-   ],
-   "years": null,
-   "visa": 10,
-   "visa_basis": "Remote role tied to Europe residence",
-   "url": "https://jobs.ashbyhq.com/camunda/327f13d9-6054-46e5-96cd-bd757554f478",
-   "posted": "2026-10-05",
-   "source": "Ashby",
-   "first_seen": "2026-11-21"
   },
   {
    "id": "ccc7ac65a4a8",
@@ -26620,32 +26021,6 @@
    "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
    "url": "https://job-boards.greenhouse.io/adyen/jobs/7989148",
    "posted": "2026-07-29",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "id": "cb573793f7b2",
-   "title": "Staff Machine Learning Platform Engineer ",
-   "company": "Adyen",
-   "location": "Amsterdam",
-   "region": "Europe",
-   "roles": [
-    "DevOps / Platform / SRE",
-    "MLOps / ML Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "Java",
-    "Kubernetes",
-    "CI/CD",
-    "Observability"
-   ],
-   "years": 10,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8288601",
-   "posted": "2026-11-23",
    "source": "Greenhouse",
    "first_seen": "2026-11-24"
   },
@@ -27117,41 +26492,6 @@
    "first_seen": "2026-11-24"
   },
   {
-   "id": "046c9cf23efc",
-   "title": "Director of Engineering, Commercial Services",
-   "company": "Tide",
-   "location": "India, Hyderabad",
-   "region": "India",
-   "roles": [
-    "Mobile Engineer",
-    "Backend Engineer",
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Microservices",
-    "Java",
-    "Spring Boot",
-    "PostgreSQL",
-    "AWS",
-    "GCP",
-    "OpenTelemetry",
-    "Observability",
-    "AI Agents",
-    "BigQuery",
-    "Angular",
-    "Flutter",
-    "SQS"
-   ],
-   "years": null,
-   "visa": -1,
-   "visa_basis": "India: no visa needed",
-   "url": "https://job-boards.greenhouse.io/tide/jobs/8215174003",
-   "posted": "2026-11-24",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-24"
-  },
-  {
    "id": "5d64ab09c340",
    "title": "Director of Engineering, Commercial Services",
    "company": "Tide",
@@ -27182,6 +26522,41 @@
    "visa": -1,
    "visa_basis": "India: no visa needed",
    "url": "https://job-boards.greenhouse.io/tide/jobs/8213969003",
+   "posted": "2026-11-24",
+   "source": "Greenhouse",
+   "first_seen": "2026-11-24"
+  },
+  {
+   "id": "046c9cf23efc",
+   "title": "Director of Engineering, Commercial Services",
+   "company": "Tide",
+   "location": "India, Hyderabad",
+   "region": "India",
+   "roles": [
+    "Mobile Engineer",
+    "Backend Engineer",
+    "Software Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Microservices",
+    "Java",
+    "Spring Boot",
+    "PostgreSQL",
+    "AWS",
+    "GCP",
+    "OpenTelemetry",
+    "Observability",
+    "AI Agents",
+    "BigQuery",
+    "Angular",
+    "Flutter",
+    "SQS"
+   ],
+   "years": null,
+   "visa": -1,
+   "visa_basis": "India: no visa needed",
+   "url": "https://job-boards.greenhouse.io/tide/jobs/8215174003",
    "posted": "2026-11-24",
    "source": "Greenhouse",
    "first_seen": "2026-11-24"
@@ -27241,35 +26616,6 @@
    "first_seen": "2026-11-24"
   },
   {
-   "id": "a247744358a8",
-   "title": "Staff Workplace Engineer",
-   "company": "Tide",
-   "location": "Bulgaria",
-   "region": "Europe",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "REST APIs",
-    "Bash",
-    "AWS",
-    "GCP",
-    "Terraform",
-    "CI/CD",
-    "Git",
-    "Jira"
-   ],
-   "years": 7,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/tide/jobs/8215096003",
-   "posted": "2026-11-24",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-24"
-  },
-  {
    "id": "8ab95f38a09e",
    "title": "Staff Workplace Engineer",
    "company": "Tide",
@@ -27294,6 +26640,35 @@
    "visa": 60,
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/tide/jobs/8215098003",
+   "posted": "2026-11-24",
+   "source": "Greenhouse",
+   "first_seen": "2026-11-24"
+  },
+  {
+   "id": "a247744358a8",
+   "title": "Staff Workplace Engineer",
+   "company": "Tide",
+   "location": "Bulgaria",
+   "region": "Europe",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Python",
+    "REST APIs",
+    "Bash",
+    "AWS",
+    "GCP",
+    "Terraform",
+    "CI/CD",
+    "Git",
+    "Jira"
+   ],
+   "years": 7,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/tide/jobs/8215096003",
    "posted": "2026-11-24",
    "source": "Greenhouse",
    "first_seen": "2026-11-24"
@@ -27599,26 +26974,6 @@
    "first_seen": "2026-11-25"
   },
   {
-   "id": "d969967583e1",
-   "title": "Trade & Transaction Reporting Business Analyst / Project Manager",
-   "company": "Capco",
-   "location": "UK - Glasgow ",
-   "region": "UK",
-   "roles": [],
-   "level": "Senior / Lead",
-   "terms": [
-    "Agile",
-    "Jira"
-   ],
-   "years": null,
-   "visa": 65,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8416720",
-   "posted": "2026-11-25",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-25"
-  },
-  {
    "id": "cc4dbc0d5df8",
    "title": "Trade & Transaction Reporting Business Analyst / Project Manager",
    "company": "Capco",
@@ -27634,6 +26989,26 @@
    "visa": 65,
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8416719",
+   "posted": "2026-11-25",
+   "source": "Greenhouse",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "d969967583e1",
+   "title": "Trade & Transaction Reporting Business Analyst / Project Manager",
+   "company": "Capco",
+   "location": "UK - Glasgow ",
+   "region": "UK",
+   "roles": [],
+   "level": "Senior / Lead",
+   "terms": [
+    "Agile",
+    "Jira"
+   ],
+   "years": null,
+   "visa": 65,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8416720",
    "posted": "2026-11-25",
    "source": "Greenhouse",
    "first_seen": "2026-11-25"
@@ -28005,30 +27380,6 @@
    "visa": 60,
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/gocardless/jobs/7699254",
-   "posted": "2026-03-16",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "48ded90a6603",
-   "title": "Analytics Engineer",
-   "company": "GoCardless",
-   "location": "Riga, Latvia",
-   "region": "Europe",
-   "roles": [
-    "Data Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "SQL",
-    "ETL",
-    "CI/CD",
-    "dbt"
-   ],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/gocardless/jobs/7699256",
    "posted": "2026-03-16",
    "source": "Greenhouse",
    "first_seen": "2026-11-25"
@@ -30438,29 +29789,6 @@
    "first_seen": "2026-11-30"
   },
   {
-   "id": "29e0528adab1",
-   "title": "Product  Analyst",
-   "company": "Capco",
-   "location": "India",
-   "region": "India",
-   "roles": [
-    "Frontend Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "HTML",
-    "CSS",
-    "Figma"
-   ],
-   "years": null,
-   "visa": -1,
-   "visa_basis": "India: no visa needed",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8377532",
-   "posted": "2026-11-30",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-30"
-  },
-  {
    "id": "bbb91af10934",
    "title": "Senior Data Architect",
    "company": "Capco",
@@ -30974,25 +30302,6 @@
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8430359",
    "posted": "2026-09-18",
-   "source": "Greenhouse",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "83d2225c6293",
-   "title": "Senior Rewards Analyst",
-   "company": "Dunnhumby",
-   "location": "Medellin",
-   "region": "UK",
-   "roles": [],
-   "level": "Senior / Lead",
-   "terms": [
-    "Agile"
-   ],
-   "years": null,
-   "visa": 65,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.greenhouse.io/dunnhumby/jobs/8216881003",
-   "posted": "2026-11-25",
    "source": "Greenhouse",
    "first_seen": "2026-12-01"
   },
@@ -31726,36 +31035,6 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "a7c84c9d76f5",
-   "title": "AI Engineer",
-   "company": "Sambla Group AB",
-   "location": "Stockholm, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "AI / GenAI Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "REST APIs",
-    "Microservices",
-    "TypeScript",
-    "AWS",
-    "Docker",
-    "CI/CD",
-    "LLMs",
-    "RAG",
-    "Lambda"
-   ],
-   "years": 5,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31798150",
-   "posted": "2026-12-01",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-12-01"
-  },
-  {
    "id": "14a5fd79e5e5",
    "title": "Senior Research Engineer in Robotics & AI",
    "company": "Luleå Tekniska Universitet",
@@ -31867,45 +31146,6 @@
    "visa": 55,
    "visa_basis": "Employer-led permit country; no wording in posting",
    "url": "https://arbetsformedlingen.se/platsbanken/annonser/31794437",
-   "posted": "2026-11-30",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "81e2a32fa70e",
-   "title": "Software Engineer III",
-   "company": "Sinch Sweden AB",
-   "location": "Malmö, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Software Engineer",
-    "DevOps / Platform / SRE",
-    "Mobile Engineer",
-    "Backend Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "REST APIs",
-    "Java",
-    "Spring Boot",
-    "TypeScript",
-    "React",
-    "Kafka",
-    "PostgreSQL",
-    "Redis",
-    "AWS",
-    "Docker",
-    "Kubernetes",
-    "Grafana",
-    "Datadog",
-    "Observability",
-    "OAuth2",
-    "Kotlin"
-   ],
-   "years": 4,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31796733",
    "posted": "2026-11-30",
    "source": "Platsbanken (Sweden)",
    "first_seen": "2026-12-01"
@@ -34376,33 +33616,6 @@
    "first_seen": "2026-12-05"
   },
   {
-   "id": "ef41ef9ae173",
-   "title": "Software Engineer",
-   "company": "GlobalLogic Sweden AB",
-   "location": "Göteborg, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "Jenkins",
-    "CI/CD",
-    "Pytest",
-    "Git",
-    "C++",
-    "C"
-   ],
-   "years": null,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31816648",
-   "posted": "2026-12-04",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-12-05"
-  },
-  {
    "id": "ef7d80c28281",
    "title": "Electrical Engineer",
    "company": "KGE (Sweden) AB",
@@ -35722,7 +34935,7 @@
    "first_seen": "2026-12-08"
   },
   {
-   "id": "027ca6abdbbf",
+   "id": "cae71d8e2368",
    "title": "Machine Learning Engineer",
    "company": "AFRY AB",
    "location": "Malmö, Sweden",
@@ -35746,7 +34959,7 @@
    "years": null,
    "visa": 55,
    "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31824116",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31824117",
    "posted": "2026-12-07",
    "source": "Platsbanken (Sweden)",
    "first_seen": "2026-12-08"
@@ -35782,7 +34995,7 @@
    "first_seen": "2026-12-08"
   },
   {
-   "id": "cae71d8e2368",
+   "id": "027ca6abdbbf",
    "title": "Machine Learning Engineer",
    "company": "AFRY AB",
    "location": "Malmö, Sweden",
@@ -35806,7 +35019,7 @@
    "years": null,
    "visa": 55,
    "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31824117",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31824116",
    "posted": "2026-12-07",
    "source": "Platsbanken (Sweden)",
    "first_seen": "2026-12-08"
@@ -35984,37 +35197,6 @@
    "posted": "2026-12-08",
    "source": "Platsbanken (Sweden)",
    "first_seen": "2026-12-08"
-  },
-  {
-   "id": "e1720f862409",
-   "title": "Customer Reliability Engineer - Infrastructure - Ireland",
-   "company": "Astronomer",
-   "location": "Remote · Ireland",
-   "region": "Europe",
-   "roles": [
-    "DevOps / Platform / SRE"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "AWS",
-    "Azure",
-    "GCP",
-    "Kubernetes",
-    "CI/CD",
-    "Linux",
-    "Airflow",
-    "Datadog",
-    "Observability",
-    "Express"
-   ],
-   "years": 3,
-   "visa": 10,
-   "visa_basis": "Remote role tied to Europe residence",
-   "url": "https://jobs.ashbyhq.com/astronomer/4dd6ab4d-fa70-4dd1-8e0f-3a53c2c245f6",
-   "posted": "2026-12-08",
-   "source": "Ashby",
-   "first_seen": "2026-12-09"
   },
   {
    "id": "e466fa5ba3b4",
@@ -37225,32 +36407,6 @@
    "first_seen": "2026-12-10"
   },
   {
-   "id": "ad00fd3853ac",
-   "title": "Forward Deployed Engineer, Agentic AI (Must be located in EST)",
-   "company": "PolyAI",
-   "location": "United States",
-   "region": "US",
-   "roles": [
-    "AI / GenAI Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "REST APIs",
-    "LLMs",
-    "AI Agents",
-    "Maven",
-    "C++"
-   ],
-   "years": 5,
-   "visa": 5,
-   "visa_basis": "US: H-1B lottery from India; target EU/UK roles instead",
-   "url": "https://job-boards.eu.greenhouse.io/polyai/jobs/5073821101",
-   "posted": "2026-12-09",
-   "source": "Greenhouse",
-   "first_seen": "2026-12-10"
-  },
-  {
    "id": "478a04e9571f",
    "title": "Forward Deployed Engineer, Agentic AI (Must be located in PST/CST/MST)",
    "company": "PolyAI",
@@ -37590,37 +36746,6 @@
    "visa_basis": "Posting mentions visa sponsorship or relocation help",
    "url": "https://arbetsformedlingen.se/platsbanken/annonser/31834481",
    "posted": "2026-12-09",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "b4656a9ca51f",
-   "title": "Platform Engineer – Databricks & Power BI",
-   "company": "Veritaz AB",
-   "location": "Stockholm, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "DevOps / Platform / SRE"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "React",
-    "SQL",
-    "Kafka",
-    "Azure",
-    "Kubernetes",
-    "Terraform",
-    "CI/CD",
-    "Databricks",
-    ".NET",
-    "Power BI"
-   ],
-   "years": 4,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31837142",
-   "posted": "2026-12-10",
    "source": "Platsbanken (Sweden)",
    "first_seen": "2026-12-10"
   },
@@ -38091,41 +37216,6 @@
    "visa": 10,
    "visa_basis": "Remote role tied to US residence",
    "url": "https://jobs.ashbyhq.com/Clera/a94113b9-281d-4fb3-a8ed-e9f7d4504a9f",
-   "posted": "2026-12-10",
-   "source": "Ashby",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "id": "cd1fa8a98fea",
-   "title": "Senior Platform Engineer",
-   "company": "Clera",
-   "location": "Berlin",
-   "region": "Europe",
-   "roles": [
-    "DevOps / Platform / SRE"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "AWS",
-    "Azure",
-    "GCP",
-    "Docker",
-    "Kubernetes",
-    "Terraform",
-    "Jenkins",
-    "GitHub Actions",
-    "CI/CD",
-    "Prometheus",
-    "Grafana",
-    "ELK",
-    "Datadog",
-    "Observability",
-    "CloudFormation"
-   ],
-   "years": 5,
-   "visa": 85,
-   "visa_basis": "Company states visa sponsorship",
-   "url": "https://jobs.ashbyhq.com/Clera/5ae567db-4b38-4dff-b831-d8675d351fa1",
    "posted": "2026-12-10",
    "source": "Ashby",
    "first_seen": "2026-12-11"
@@ -38656,10 +37746,12 @@
    ],
    "level": "Mid",
    "terms": [
+    "Python",
     "REST APIs",
     "Microservices",
     "Java",
     "Spring Boot",
+    "Bash",
     "Kafka",
     "PostgreSQL",
     "Docker",
@@ -39183,29 +38275,6 @@
    "first_seen": "2026-12-11"
   },
   {
-   "id": "b77b1b3f3c79",
-   "title": "Software Security Engineer",
-   "company": "Swedbank AB",
-   "location": "Sundbyberg, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Security Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Docker",
-    "Kubernetes",
-    "CI/CD"
-   ],
-   "years": null,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31839527",
-   "posted": "2026-12-11",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-12-11"
-  },
-  {
    "id": "f0a2ba10ca47",
    "title": "WebAssembly Platform Engineer",
    "company": "Nordic Investin Group Aktiebolag",
@@ -39407,6 +38476,29 @@
    "visa_basis": "Employer-led permit country; no wording in posting",
    "url": "https://arbetsformedlingen.se/platsbanken/annonser/31839017",
    "posted": "2026-12-10",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "b77b1b3f3c79",
+   "title": "Software Security Engineer",
+   "company": "Swedbank AB",
+   "location": "Sundbyberg, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "Security Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Docker",
+    "Kubernetes",
+    "CI/CD"
+   ],
+   "years": null,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31839527",
+   "posted": "2026-12-11",
    "source": "Platsbanken (Sweden)",
    "first_seen": "2026-12-11"
   },
@@ -39751,36 +38843,6 @@
    "visa": 10,
    "visa_basis": "Remote role tied to US residence",
    "url": "https://jobs.ashbyhq.com/Clera/143aaffa-0baa-4c35-a0c7-1daf9c2ebfb6",
-   "posted": "2026-12-12",
-   "source": "Ashby",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "549b6a24e011",
-   "title": "Senior Software Engineer",
-   "company": "Clera",
-   "location": "Munich",
-   "region": "Europe",
-   "roles": [
-    "Software Engineer",
-    "Backend Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "TypeScript",
-    "PostgreSQL",
-    "AWS",
-    "Docker",
-    "CI/CD",
-    "Observability",
-    "Node.js",
-    "Next.js",
-    "NestJS"
-   ],
-   "years": null,
-   "visa": 85,
-   "visa_basis": "Company states visa sponsorship",
-   "url": "https://jobs.ashbyhq.com/Clera/8146042b-9c8b-4d14-8977-c7d38ed419f2",
    "posted": "2026-12-12",
    "source": "Ashby",
    "first_seen": "2026-12-12"
@@ -40977,23 +40039,6 @@
    "first_seen": "2026-12-14"
   },
   {
-   "id": "1c586074999c",
-   "title": "Credit Risk Analyst",
-   "company": "Ebury",
-   "location": "Frankfurt",
-   "region": "Europe",
-   "roles": [],
-   "level": "Mid",
-   "terms": [],
-   "years": null,
-   "visa": 60,
-   "visa_basis": "Known sponsor; no wording in this posting",
-   "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5078425101",
-   "posted": "2026-12-14",
-   "source": "Greenhouse",
-   "first_seen": "2026-12-14"
-  },
-  {
    "id": "022809d73453",
    "title": "Credit Risk Analyst",
    "company": "Ebury",
@@ -41006,6 +40051,23 @@
    "visa": 60,
    "visa_basis": "Known sponsor; no wording in this posting",
    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5078424101",
+   "posted": "2026-12-14",
+   "source": "Greenhouse",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "1c586074999c",
+   "title": "Credit Risk Analyst",
+   "company": "Ebury",
+   "location": "Frankfurt",
+   "region": "Europe",
+   "roles": [],
+   "level": "Mid",
+   "terms": [],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5078425101",
    "posted": "2026-12-14",
    "source": "Greenhouse",
    "first_seen": "2026-12-14"
@@ -41339,59 +40401,6 @@
    "first_seen": "2026-12-14"
   },
   {
-   "id": "2cdea9a03164",
-   "title": "Software Engineer - Checkout",
-   "company": "Qliro AB",
-   "location": "Stockholm, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Software Engineer",
-    "DevOps / Platform / SRE",
-    "Frontend Engineer",
-    "Backend Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "React",
-    "SQL",
-    "AWS",
-    "Terraform",
-    "Grafana",
-    "ELK",
-    "Observability",
-    "Redux",
-    ".NET",
-    "DynamoDB",
-    "C#"
-   ],
-   "years": null,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31848555",
-   "posted": "2026-12-14",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "id": "eb084a4bdd80",
-   "title": "Process Engineer - Lithography",
-   "company": "II-VI Järfälla AB",
-   "location": "Järfälla, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Software Engineer"
-   ],
-   "level": "Mid",
-   "terms": [],
-   "years": null,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31847272",
-   "posted": "2026-12-14",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-12-14"
-  },
-  {
    "id": "7cfdcbb10e7c",
    "title": " Linux Platform Engineer",
    "company": "Kambi Sweden AB",
@@ -41445,6 +40454,59 @@
    "visa": 55,
    "visa_basis": "Employer-led permit country; no wording in posting",
    "url": "https://arbetsformedlingen.se/platsbanken/annonser/31850736",
+   "posted": "2026-12-14",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "2cdea9a03164",
+   "title": "Software Engineer - Checkout",
+   "company": "Qliro AB",
+   "location": "Stockholm, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "Software Engineer",
+    "DevOps / Platform / SRE",
+    "Frontend Engineer",
+    "Backend Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "React",
+    "SQL",
+    "AWS",
+    "Terraform",
+    "Grafana",
+    "ELK",
+    "Observability",
+    "Redux",
+    ".NET",
+    "DynamoDB",
+    "C#"
+   ],
+   "years": null,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31848555",
+   "posted": "2026-12-14",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "eb084a4bdd80",
+   "title": "Process Engineer - Lithography",
+   "company": "II-VI Järfälla AB",
+   "location": "Järfälla, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [],
+   "years": null,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31847272",
    "posted": "2026-12-14",
    "source": "Platsbanken (Sweden)",
    "first_seen": "2026-12-14"
@@ -41827,43 +40889,6 @@
    "visa_basis": "India: no visa needed",
    "url": "https://job-boards.greenhouse.io/capco/jobs/8487143",
    "posted": "2026-12-15",
-   "source": "Greenhouse",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "03743a4a52f9",
-   "title": "Sr. Full Stack Developer with JavaScript -Mastercard-Pune/Vadodara",
-   "company": "Capco",
-   "location": "India - Pune",
-   "region": "India",
-   "roles": [
-    "Full Stack Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "REST APIs",
-    "Microservices",
-    "Java",
-    "Spring Boot",
-    "TypeScript",
-    "JavaScript",
-    "React",
-    "SQL",
-    "AWS",
-    "Azure",
-    "Docker",
-    "Kubernetes",
-    "CI/CD",
-    "Git",
-    "Node.js",
-    "Angular",
-    "Agile"
-   ],
-   "years": 5,
-   "visa": -1,
-   "visa_basis": "India: no visa needed",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8484728",
-   "posted": "2026-12-14",
    "source": "Greenhouse",
    "first_seen": "2026-12-15"
   },
@@ -42366,29 +41391,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "id": "d73ee3b4d087",
-   "title": "Principal AI Architect",
-   "company": "Clera",
-   "location": "Remote · New York",
-   "region": "US",
-   "roles": [
-    "AI / GenAI Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "TensorFlow",
-    "AI Agents",
-    "PyTorch"
-   ],
-   "years": 10,
-   "visa": 10,
-   "visa_basis": "Remote role tied to US residence",
-   "url": "https://jobs.ashbyhq.com/Clera/4f2ec939-bddd-406a-a1a5-2410b377eb1f",
-   "posted": "2026-12-15",
-   "source": "Ashby",
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": "ea342a8c9e20",
    "title": "Member of Technical Staff, Robotics",
    "company": "Clera",
@@ -42437,29 +41439,6 @@
    "visa": 20,
    "visa_basis": "US posting mentions sponsorship, but H-1B is a lottery from India",
    "url": "https://jobs.ashbyhq.com/Clera/7fd72e6e-1c0d-45f5-ba63-fb9320d34981",
-   "posted": "2026-12-15",
-   "source": "Ashby",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "2769d900c99c",
-   "title": "AI Engineer, Core Product",
-   "company": "Clera",
-   "location": "San Francisco",
-   "region": "US",
-   "roles": [
-    "AI / GenAI Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "LLMs",
-    "RAG"
-   ],
-   "years": null,
-   "visa": 5,
-   "visa_basis": "US: H-1B lottery from India; target EU/UK roles instead",
-   "url": "https://jobs.ashbyhq.com/Clera/7f9b5b4f-c78f-4309-a9b7-1fef97abab3a",
    "posted": "2026-12-15",
    "source": "Ashby",
    "first_seen": "2026-12-15"
@@ -43531,6 +42510,894 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "8c9f5c0c3b40",
+   "title": "Senior AI Engineer (Forward Deployed Engineering) ",
+   "company": "Adyen",
+   "location": "Amsterdam",
+   "region": "Europe",
+   "roles": [
+    "AI / GenAI Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "PostgreSQL",
+    "Redis",
+    "GCP",
+    "Kubernetes",
+    "LLMs",
+    "LangChain",
+    "AI Agents",
+    "Prompt Engineering",
+    "Vertex AI"
+   ],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8414492",
+   "posted": "2026-11-24",
+   "source": "Greenhouse",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "9ff57e2fa684",
+   "title": "Senior Forward Deployed Engineer",
+   "company": "Adyen",
+   "location": "Amsterdam",
+   "region": "Europe",
+   "roles": [
+    "AI / GenAI Engineer",
+    "Software Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "PostgreSQL",
+    "Redis",
+    "GCP",
+    "Kubernetes",
+    "LLMs",
+    "LangChain",
+    "AI Agents",
+    "Prompt Engineering",
+    "Vertex AI"
+   ],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8002425",
+   "posted": "2026-06-19",
+   "source": "Greenhouse",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "31086a2a3761",
+   "title": "Consultant Data Scientist (Banking)",
+   "company": "Capco",
+   "location": "Poland - Cracow",
+   "region": "Europe",
+   "roles": [
+    "Data Scientist / Analyst"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "SQL",
+    "CI/CD",
+    "Git",
+    "Power BI",
+    "Tableau"
+   ],
+   "years": 4,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8493917",
+   "posted": "2026-12-16",
+   "source": "Greenhouse",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "a4f9cac801ba",
+   "title": "Java Full Stack Developer ",
+   "company": "Capco",
+   "location": "India - Mumbai",
+   "region": "India",
+   "roles": [
+    "Full Stack Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "REST APIs",
+    "Microservices",
+    "Java",
+    "PostgreSQL",
+    "Kubernetes",
+    "Git",
+    "Angular",
+    "Swift",
+    "Hibernate",
+    "Maven",
+    "Agile"
+   ],
+   "years": 5,
+   "visa": -1,
+   "visa_basis": "India: no visa needed",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/7621599",
+   "posted": "2026-02-18",
+   "source": "Greenhouse",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "bdeef779055d",
+   "title": "Mid Full Stack Developer with JavaScript -Pune/Vadodara",
+   "company": "Capco",
+   "location": "India - Pune",
+   "region": "India",
+   "roles": [
+    "Full Stack Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "REST APIs",
+    "Microservices",
+    "Java",
+    "Spring Boot",
+    "TypeScript",
+    "JavaScript",
+    "React",
+    "SQL",
+    "AWS",
+    "Azure",
+    "Docker",
+    "Kubernetes",
+    "CI/CD",
+    "Git",
+    "Node.js",
+    "Angular",
+    "Agile"
+   ],
+   "years": 3,
+   "visa": -1,
+   "visa_basis": "India: no visa needed",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8491673",
+   "posted": "2026-12-15",
+   "source": "Greenhouse",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "56ddd1421729",
+   "title": "Senior Java Backend - Pune",
+   "company": "Capco",
+   "location": "India - Pune",
+   "region": "India",
+   "roles": [
+    "Backend Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "REST APIs",
+    "Microservices",
+    "Java",
+    "Spring Boot",
+    "Kafka",
+    "Kubernetes",
+    "CI/CD",
+    "Oracle"
+   ],
+   "years": 8,
+   "visa": -1,
+   "visa_basis": "India: no visa needed",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8492859",
+   "posted": "2026-12-16",
+   "source": "Greenhouse",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "29ef01383285",
+   "title": "Sr. Full Stack Developer with JavaScript -Pune/Vadodara",
+   "company": "Capco",
+   "location": "India - Pune",
+   "region": "India",
+   "roles": [
+    "Full Stack Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "REST APIs",
+    "Microservices",
+    "Java",
+    "Spring Boot",
+    "TypeScript",
+    "JavaScript",
+    "React",
+    "SQL",
+    "AWS",
+    "Azure",
+    "Docker",
+    "Kubernetes",
+    "CI/CD",
+    "Git",
+    "Node.js",
+    "Angular",
+    "Agile"
+   ],
+   "years": 5,
+   "visa": -1,
+   "visa_basis": "India: no visa needed",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8484728",
+   "posted": "2026-12-14",
+   "source": "Greenhouse",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "1f8476f0be74",
+   "title": "Platform Engineer",
+   "company": "Clera",
+   "location": "Berlin",
+   "region": "Europe",
+   "roles": [
+    "DevOps / Platform / SRE"
+   ],
+   "level": "Mid",
+   "terms": [
+    "AWS",
+    "Azure",
+    "GCP",
+    "Docker",
+    "Kubernetes",
+    "Terraform",
+    "Jenkins",
+    "GitHub Actions",
+    "CI/CD",
+    "Prometheus",
+    "Grafana",
+    "ELK",
+    "Datadog",
+    "Observability",
+    "CloudFormation"
+   ],
+   "years": 5,
+   "visa": 85,
+   "visa_basis": "Company states visa sponsorship",
+   "url": "https://jobs.ashbyhq.com/Clera/042c41f8-662a-4f77-871f-0d2f6c72cc6d",
+   "posted": "2026-12-16",
+   "source": "Ashby",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "8b0afef45ccf",
+   "title": "AI Engineer, Core Product",
+   "company": "Clera",
+   "location": "San Francisco",
+   "region": "US",
+   "roles": [
+    "AI / GenAI Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "LLMs",
+    "RAG"
+   ],
+   "years": null,
+   "visa": 5,
+   "visa_basis": "US: H-1B lottery from India; target EU/UK roles instead",
+   "url": "https://jobs.ashbyhq.com/Clera/155eb329-9ebb-4044-a2cd-41af762eb954",
+   "posted": "2026-12-16",
+   "source": "Ashby",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "eb23c41f1519",
+   "title": "Senior Analytics Engineer",
+   "company": "Deliveroo",
+   "location": "Hyderabad, India",
+   "region": "India",
+   "roles": [
+    "Data Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Python",
+    "REST APIs",
+    "SQL",
+    "ETL",
+    "Snowflake",
+    "BigQuery"
+   ],
+   "years": 5,
+   "visa": -1,
+   "visa_basis": "India: no visa needed",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8202502",
+   "posted": "2026-10-01",
+   "source": "Greenhouse",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "87e31684584c",
+   "title": "Security Analyst",
+   "company": "Ebury",
+   "location": "Málaga",
+   "region": "UK",
+   "roles": [
+    "Security Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "AWS",
+    "GCP",
+    "Agile"
+   ],
+   "years": 1,
+   "visa": 65,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5078359101",
+   "posted": "2026-12-16",
+   "source": "Greenhouse",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "752c0fc3e1cb",
+   "title": "Senior Security Engineering Manager (Relocation Supported)",
+   "company": "Ebury",
+   "location": "Madrid",
+   "region": "Europe",
+   "roles": [
+    "Security Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Microservices",
+    "AWS",
+    "GCP",
+    "Docker",
+    "Kubernetes",
+    "CI/CD",
+    "LLMs",
+    "OAuth2",
+    "AI Agents"
+   ],
+   "years": 8,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5080980101",
+   "posted": "2026-12-16",
+   "source": "Greenhouse",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "ecc9505b0401",
+   "title": "Observability Architect | France | Remote",
+   "company": "Grafana Labs",
+   "location": "France (Remote)",
+   "region": "Europe",
+   "roles": [
+    "DevOps / Platform / SRE"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Kubernetes",
+    "Prometheus",
+    "Grafana",
+    "Observability",
+    "Salesforce"
+   ],
+   "years": 5,
+   "visa": 10,
+   "visa_basis": "Remote role tied to Europe residence",
+   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6295332004",
+   "posted": "2026-12-16",
+   "source": "Greenhouse",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "f2246aa5dabe",
+   "title": "Associate Lead Fincrime Analyst",
+   "company": "Monzo Bank",
+   "location": "Cardiff, London or Remote (UK)",
+   "region": "UK",
+   "roles": [],
+   "level": "Junior",
+   "terms": [],
+   "years": 10,
+   "visa": 10,
+   "visa_basis": "Remote role tied to UK residence",
+   "url": "https://job-boards.greenhouse.io/monzo/jobs/8476088",
+   "posted": "2026-12-16",
+   "source": "Greenhouse",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "441e4706b1b8",
+   "title": "DevOps Engineer | Mid",
+   "company": "Nord Security",
+   "location": "Remote · Vilnius",
+   "region": "Europe",
+   "roles": [
+    "DevOps / Platform / SRE"
+   ],
+   "level": "Mid",
+   "terms": [
+    "AWS",
+    "GCP",
+    "Docker",
+    "Kubernetes",
+    "Terraform",
+    "CI/CD",
+    "Linux",
+    "Prometheus",
+    "Grafana",
+    "ArgoCD"
+   ],
+   "years": null,
+   "visa": 10,
+   "visa_basis": "Remote role tied to Europe residence",
+   "url": "https://jobs.ashbyhq.com/nord-security/4c68d99b-2ff0-4e82-a800-62ec22f53032",
+   "posted": "2026-12-16",
+   "source": "Ashby",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "99b7cc7176c9",
+   "title": "Fraud Analyst | Payments",
+   "company": "Nord Security",
+   "location": "Remote · Vilnius",
+   "region": "Europe",
+   "roles": [],
+   "level": "Mid",
+   "terms": [
+    "SQL"
+   ],
+   "years": null,
+   "visa": 10,
+   "visa_basis": "Remote role tied to Europe residence",
+   "url": "https://jobs.ashbyhq.com/nord-security/efb0c572-4029-454d-a88a-78ad711253b2",
+   "posted": "2026-12-16",
+   "source": "Ashby",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "f46ef9aa1f8b",
+   "title": "Fraud Investigation Analyst UK/Europe (6 months contract)",
+   "company": "Tide",
+   "location": "India, Hyderabad",
+   "region": "India",
+   "roles": [],
+   "level": "Mid",
+   "terms": [],
+   "years": null,
+   "visa": -1,
+   "visa_basis": "India: no visa needed",
+   "url": "https://job-boards.greenhouse.io/tide/jobs/8032824003",
+   "posted": "2026-10-14",
+   "source": "Greenhouse",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "3a7c7a9cd66c",
+   "title": "ML Ops Engineer II (Viator)",
+   "company": "Tripadvisor",
+   "location": "UK",
+   "region": "UK",
+   "roles": [
+    "MLOps / ML Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "Java",
+    "Snowflake",
+    "PostgreSQL",
+    "AWS",
+    "GCP",
+    "Docker",
+    "Kubernetes",
+    "Terraform",
+    "CI/CD",
+    "MLflow",
+    "Spark",
+    "Kubeflow",
+    "SageMaker",
+    "ArgoCD",
+    "Seldon",
+    "Ray",
+    "pandas",
+    "BigQuery",
+    "KServe",
+    "CloudFormation"
+   ],
+   "years": 2,
+   "visa": 45,
+   "visa_basis": "Sponsor status unconfirmed",
+   "url": "https://job-boards.greenhouse.io/tripadvisor/jobs/8222892",
+   "posted": "2026-09-22",
+   "source": "Greenhouse",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "680c75f5996f",
+   "title": "Senior Director of Machine Learning (Viator)",
+   "company": "Tripadvisor",
+   "location": "Krakow",
+   "region": "Europe",
+   "roles": [
+    "MLOps / ML Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "LLMs",
+    "RAG",
+    "AI Agents",
+    "Agile"
+   ],
+   "years": null,
+   "visa": 50,
+   "visa_basis": "EU employer-led permit; no wording in posting",
+   "url": "https://job-boards.greenhouse.io/tripadvisor/jobs/8473232",
+   "posted": "2026-12-16",
+   "source": "Greenhouse",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "f34423810be6",
+   "title": "Senior ML Ops Engineer (Viator)",
+   "company": "Tripadvisor",
+   "location": "UK",
+   "region": "UK",
+   "roles": [
+    "MLOps / ML Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Python",
+    "Java",
+    "Snowflake",
+    "PostgreSQL",
+    "AWS",
+    "GCP",
+    "Docker",
+    "Kubernetes",
+    "Terraform",
+    "CI/CD",
+    "MLflow",
+    "Spark",
+    "Kubeflow",
+    "SageMaker",
+    "ArgoCD",
+    "Seldon",
+    "Ray",
+    "pandas",
+    "BigQuery",
+    "KServe",
+    "CloudFormation"
+   ],
+   "years": 4,
+   "visa": 45,
+   "visa_basis": "Sponsor status unconfirmed",
+   "url": "https://job-boards.greenhouse.io/tripadvisor/jobs/8220096",
+   "posted": "2026-09-21",
+   "source": "Greenhouse",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "c659ada40580",
+   "title": "Python Developer – Digital Twins & Process Analytics",
+   "company": "Veritaz AB",
+   "location": "Sundsvall, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "Backend Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python"
+   ],
+   "years": null,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31857473",
+   "posted": "2026-12-16",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "06a72fdba2a1",
+   "title": "AI & Digital Solutions Engineer to ABB Motors & Generators",
+   "company": "ABB AB",
+   "location": "Västerås, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "AI / GenAI Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "REST APIs",
+    "Snowflake",
+    "Azure",
+    "LLMs",
+    "RAG",
+    "AI Agents",
+    "Databricks"
+   ],
+   "years": null,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31858829",
+   "posted": "2026-12-16",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "b6d50aafe43e",
+   "title": "Support Engineer",
+   "company": "IDSS, Information Delivery Systems Sweden AB",
+   "location": "Stockholm, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "SQL",
+    "Jira"
+   ],
+   "years": null,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31859259",
+   "posted": "2026-12-16",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "426ccbb05dd9",
+   "title": "Cloud Engineer",
+   "company": "Geely Europe Innovation and Collaboration AB",
+   "location": "Göteborg, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "DevOps / Platform / SRE"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "Bash",
+    "AWS",
+    "Azure",
+    "GCP",
+    "Docker",
+    "Kubernetes",
+    "Terraform",
+    "Jenkins",
+    "GitHub Actions",
+    "CI/CD",
+    "Observability",
+    "CloudFormation",
+    "Agile"
+   ],
+   "years": 3,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31857341",
+   "posted": "2026-12-16",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "b2a87dec30da",
+   "title": "Senior Software Engineer",
+   "company": "Tele2 Sverige Aktiebolag",
+   "location": "Stockholm, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "Software Engineer",
+    "DevOps / Platform / SRE",
+    "Backend Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Java",
+    "Kafka",
+    "Docker",
+    "Kubernetes",
+    "CI/CD",
+    "Linux",
+    "Prometheus",
+    "Grafana",
+    "ELK",
+    "Observability",
+    "Git"
+   ],
+   "years": null,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31859917",
+   "posted": "2026-12-16",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "fcca01db9195",
+   "title": "Environmental Engineer",
+   "company": "Barona Teknik & Installation AB",
+   "location": "Luleå, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [],
+   "years": null,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31858096",
+   "posted": "2026-12-16",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "02a1537c2b2a",
+   "title": "Engineer Research",
+   "company": "Swedish Match Sales Sweden Aktiebolag",
+   "location": "Göteborg, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [],
+   "years": 3,
+   "visa": 85,
+   "visa_basis": "Posting mentions visa sponsorship or relocation help",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31857871",
+   "posted": "2026-12-16",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "333b2f6ddf4d",
+   "title": "Project Engineer",
+   "company": "Hitachi Energy Sweden AB",
+   "location": "Ludvika, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [],
+   "years": null,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31857351",
+   "posted": "2026-12-16",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "8e6f72ea05d1",
+   "title": "Software Engineer (Springboot, Kubernetes, REST API) - Wcar",
+   "company": "markley Konsult AB",
+   "location": "Göteborg, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "Software Engineer",
+    "DevOps / Platform / SRE",
+    "Backend Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "REST APIs",
+    "Java",
+    "Spring Boot",
+    "SQL",
+    "PostgreSQL",
+    "AWS",
+    "Docker",
+    "Kubernetes",
+    "Helm",
+    "CI/CD",
+    "Grafana",
+    "OpenTelemetry",
+    "Observability",
+    "CloudFormation",
+    "DynamoDB",
+    "Lambda"
+   ],
+   "years": null,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31858146",
+   "posted": "2026-12-16",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "4770558fed24",
+   "title": "Senior Java Developer GBAD C2",
+   "company": "SAAB Aktiebolag",
+   "location": "Göteborg, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "Backend Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Java",
+    "CI/CD",
+    "Agile"
+   ],
+   "years": null,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31857371",
+   "posted": "2026-12-16",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "5f7790fff68a",
+   "title": "Engineer Material Development",
+   "company": "Lyten Labs AB",
+   "location": "Västerås, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python"
+   ],
+   "years": null,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31858182",
+   "posted": "2026-12-16",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "b3e7ecfc304c",
+   "title": "Engagement Manager – AI Transformation & Delivery",
+   "company": "Capco",
+   "location": "Poland - Warsaw",
+   "region": "Europe",
+   "roles": [
+    "AI / GenAI Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "AI Agents",
+    "Spark"
+   ],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8164234",
+   "posted": "2026-08-28",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-14",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "0b16c2298d93",
+   "title": "Regulatory Assurance Analyst ",
+   "company": "Capco",
+   "location": "India - Bengaluru",
+   "region": "India",
+   "roles": [],
+   "level": "Mid",
+   "terms": [],
+   "years": 2,
+   "visa": -1,
+   "visa_basis": "India: no visa needed",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8176775",
+   "posted": "2026-10-13",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-14",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
    "id": "7d60dd29b052",
    "title": "Business Analyst - OpenLink - Houston",
    "company": "Capco",
@@ -43686,34 +43553,6 @@
    "visa": 10,
    "visa_basis": "Remote role tied to UK residence",
    "url": "https://jobs.ashbyhq.com/paddle/1f3ae2ca-b855-4451-9ed2-018f330baa14",
-   "posted": "2026-09-17",
-   "source": "Ashby",
-   "first_seen": "2026-10-14",
-   "closed_on": "2026-12-15",
-   "closed": true
-  },
-  {
-   "id": "a64391eaa605",
-   "title": "Senior AI Engineer (GTM) ",
-   "company": "Paddle",
-   "location": "Remote · UK",
-   "region": "UK",
-   "roles": [
-    "AI / GenAI Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "REST APIs",
-    "SQL",
-    "LLMs",
-    "Observability",
-    "AI Agents"
-   ],
-   "years": null,
-   "visa": 10,
-   "visa_basis": "Remote role tied to UK residence",
-   "url": "https://jobs.ashbyhq.com/paddle/e802f2b7-f0df-4354-a2a1-1c322e2706fd",
    "posted": "2026-09-17",
    "source": "Ashby",
    "first_seen": "2026-10-14",
@@ -44101,6 +43940,340 @@
    "closed": true
   },
   {
+   "id": "704fa4f27084",
+   "title": "Senior Java Developer  - Barcelona ",
+   "company": "Adaptive Financial Consulting",
+   "location": "Barcelona",
+   "region": "Europe",
+   "roles": [
+    "Backend Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Java",
+    "Agile"
+   ],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/adaptivefinancialconsulting/jobs/8264100",
+   "posted": "2026-10-08",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-16",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "ba316a54ec97",
+   "title": "Principal Software Engineer",
+   "company": "Matillion",
+   "location": "Hyderabad",
+   "region": "India",
+   "roles": [
+    "Software Engineer",
+    "Backend Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Java",
+    "Spring Boot",
+    "AWS",
+    "Azure",
+    "GCP",
+    "AI Agents"
+   ],
+   "years": 15,
+   "visa": -1,
+   "visa_basis": "India: no visa needed",
+   "url": "https://jobs.lever.co/matillion/7c5254f3-9d54-4e70-a67d-7ca33bb7fac5",
+   "posted": "2026-10-16",
+   "source": "Lever",
+   "first_seen": "2026-10-16",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "fffaed76b203",
+   "title": "SDK Engineer - Python",
+   "company": "Supabase",
+   "location": "Remote · Remote, Global",
+   "region": "Remote from India",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "REST APIs",
+    "async",
+    "PostgreSQL",
+    "OAuth2",
+    "Vector Databases",
+    "AI Agents",
+    "Lambda"
+   ],
+   "years": null,
+   "visa": -1,
+   "visa_basis": "Remote worldwide: work from India, no visa involved",
+   "url": "https://jobs.ashbyhq.com/supabase/b65287c7-2071-4bc6-8717-58c090e2a372",
+   "posted": "2026-10-16",
+   "source": "Ashby",
+   "first_seen": "2026-10-16",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "3cd1126e5f27",
+   "title": "Principal Consultant* - Business Analyst Core Banking",
+   "company": "Capco",
+   "location": "Germany - Dusseldorf",
+   "region": "Europe",
+   "roles": [],
+   "level": "Senior / Lead",
+   "terms": [],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8312200",
+   "posted": "2026-10-22",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-23",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "3138e971d1ed",
+   "title": "Principal Consultant* - Business Analyst Core Banking",
+   "company": "Capco",
+   "location": "Germany - Frankfurt am Main",
+   "region": "Europe",
+   "roles": [],
+   "level": "Senior / Lead",
+   "terms": [],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/7847012",
+   "posted": "2026-04-23",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-23",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "a18d34d654ab",
+   "title": "Principal Consultant* - Business Analyst Core Banking",
+   "company": "Capco",
+   "location": "Germany - Munich",
+   "region": "Europe",
+   "roles": [],
+   "level": "Senior / Lead",
+   "terms": [],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8312203",
+   "posted": "2026-10-22",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-23",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "27a5ec3f9fbb",
+   "title": "Principal Consultant* - Business Analyst Credit and Capital Management",
+   "company": "Capco",
+   "location": "Germany - Munich",
+   "region": "Europe",
+   "roles": [],
+   "level": "Senior / Lead",
+   "terms": [],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/7846980",
+   "posted": "2026-10-22",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-23",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "c0b57f0ed6f1",
+   "title": "Principal Consultant* - Business Analyst* Credit and Capital Management",
+   "company": "Capco",
+   "location": "Germany - Frankfurt am Main",
+   "region": "Europe",
+   "roles": [],
+   "level": "Senior / Lead",
+   "terms": [],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/7846979",
+   "posted": "2026-04-23",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-23",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "f08350a9c179",
+   "title": "Principal Consultant* - Business Analyst / Project Manager Payments",
+   "company": "Capco",
+   "location": "Germany - Munich",
+   "region": "Europe",
+   "roles": [],
+   "level": "Senior / Lead",
+   "terms": [
+    "Agile"
+   ],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/7847101",
+   "posted": "2026-10-22",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-23",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "e98e45f07a11",
+   "title": "Principal Consultant* - Business Analyst / Project Manager Payments",
+   "company": "Capco",
+   "location": "Germany - Frankfurt am Main",
+   "region": "Europe",
+   "roles": [],
+   "level": "Senior / Lead",
+   "terms": [
+    "Agile"
+   ],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/7847100",
+   "posted": "2026-04-23",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-23",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "2562e488d868",
+   "title": "(Senior) Consultant* - Business Analyst Credit and Capital Management",
+   "company": "Capco",
+   "location": "Germany - Frankfurt am Main",
+   "region": "Europe",
+   "roles": [],
+   "level": "Senior / Lead",
+   "terms": [],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/7846576",
+   "posted": "2026-04-23",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-23",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "6f63fa11cda6",
+   "title": "(Senior) Consultant* - Business Analyst Credit and Capital Management",
+   "company": "Capco",
+   "location": "Germany - Munich",
+   "region": "Europe",
+   "roles": [],
+   "level": "Senior / Lead",
+   "terms": [],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/7846577",
+   "posted": "2026-10-22",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-23",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "def74a465ce5",
+   "title": "(Senior) Consultant* - Business Analyst Payments (Corporate Cards)",
+   "company": "Capco",
+   "location": "Germany - Frankfurt am Main",
+   "region": "Europe",
+   "roles": [],
+   "level": "Senior / Lead",
+   "terms": [],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/7847082",
+   "posted": "2026-04-23",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-23",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "1c7a2d00250c",
+   "title": "(Senior) Consultant* - Business Analyst Payments (Corporate Cards)",
+   "company": "Capco",
+   "location": "Germany - Munich",
+   "region": "Europe",
+   "roles": [],
+   "level": "Senior / Lead",
+   "terms": [],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/7847083",
+   "posted": "2026-10-22",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-23",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "833db20d5e38",
+   "title": "(Senior) Consultant* - Business Analyst Payments (Pricing and Billing)",
+   "company": "Capco",
+   "location": "Germany - Frankfurt am Main",
+   "region": "Europe",
+   "roles": [],
+   "level": "Senior / Lead",
+   "terms": [],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/7847089",
+   "posted": "2026-04-23",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-23",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "edf060dd7605",
+   "title": "(Senior) Consultant* - Business Analyst Payments (Pricing and Billing)",
+   "company": "Capco",
+   "location": "Germany - Munich",
+   "region": "Europe",
+   "roles": [],
+   "level": "Senior / Lead",
+   "terms": [],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/7847090",
+   "posted": "2026-10-22",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-23",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
    "id": "a32bd44b15ee",
    "title": "Engineering Manager - Android",
    "company": "Adyen",
@@ -44124,50 +44297,6 @@
    "closed": true
   },
   {
-   "id": "4dd41cac4786",
-   "title": "Staff Software Engineer - Application Core Services | US | Remote",
-   "company": "Grafana Labs",
-   "location": "United States (Remote)",
-   "region": "US",
-   "roles": [
-    "Software Engineer",
-    "DevOps / Platform / SRE",
-    "Backend Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "REST APIs",
-    "Go",
-    "TypeScript",
-    "React",
-    "MySQL",
-    "AWS",
-    "Azure",
-    "GCP",
-    "Docker",
-    "Kubernetes",
-    "Terraform",
-    "CI/CD",
-    "Prometheus",
-    "Grafana",
-    "OpenTelemetry",
-    "Observability",
-    "ArgoCD",
-    "BigQuery",
-    "Node.js",
-    "Salesforce"
-   ],
-   "years": null,
-   "visa": 10,
-   "visa_basis": "Remote role tied to US residence",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6227875004",
-   "posted": "2026-10-19",
-   "source": "Greenhouse",
-   "first_seen": "2026-10-27",
-   "closed_on": "2026-12-13",
-   "closed": true
-  },
-  {
    "id": "d72b2e14221d",
    "title": "Engineering Manager - Cx App Foundations",
    "company": "Deliveroo",
@@ -44186,6 +44315,31 @@
    "source": "Greenhouse",
    "first_seen": "2026-10-30",
    "closed_on": "2026-12-14",
+   "closed": true
+  },
+  {
+   "id": "781a0e8e9e59",
+   "title": "Senior Solutions Engineer, Acquisition | East Coast | Remote",
+   "company": "Grafana Labs",
+   "location": "United States (Remote)",
+   "region": "US",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Grafana",
+    "Observability",
+    "Salesforce"
+   ],
+   "years": 5,
+   "visa": 10,
+   "visa_basis": "Remote role tied to US residence",
+   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6239632004",
+   "posted": "2026-10-30",
+   "source": "Greenhouse",
+   "first_seen": "2026-10-31",
+   "closed_on": "2026-12-16",
    "closed": true
   },
   {
@@ -44237,6 +44391,61 @@
    "source": "Greenhouse",
    "first_seen": "2026-11-04",
    "closed_on": "2026-12-14",
+   "closed": true
+  },
+  {
+   "id": "0071d5e38bc2",
+   "title": "Full Stack Developer",
+   "company": "Capco",
+   "location": "India - Pune",
+   "region": "India",
+   "roles": [
+    "Full Stack Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "REST APIs",
+    "Microservices",
+    "Java",
+    "React",
+    "LLMs",
+    "RAG",
+    "Prompt Engineering",
+    "Angular"
+   ],
+   "years": null,
+   "visa": -1,
+   "visa_basis": "India: no visa needed",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8336309",
+   "posted": "2026-11-05",
+   "source": "Greenhouse",
+   "first_seen": "2026-11-06",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "bf90b8cb73bc",
+   "title": "Salesforce Developer",
+   "company": "Capco",
+   "location": "India - Bengaluru",
+   "region": "India",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "REST APIs",
+    "Salesforce"
+   ],
+   "years": 4,
+   "visa": -1,
+   "visa_basis": "India: no visa needed",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8348693",
+   "posted": "2026-11-06",
+   "source": "Greenhouse",
+   "first_seen": "2026-11-06",
+   "closed_on": "2026-12-16",
    "closed": true
   },
   {
@@ -44407,6 +44616,32 @@
    "closed": true
   },
   {
+   "id": "fdcc9c58fdbd",
+   "title": "Retention Data Analyst | Mid",
+   "company": "Nord Security",
+   "location": "Remote · Vilnius",
+   "region": "Europe",
+   "roles": [
+    "Data Scientist / Analyst"
+   ],
+   "level": "Mid",
+   "terms": [
+    "SQL",
+    "BigQuery",
+    "Power BI",
+    "Tableau"
+   ],
+   "years": 2,
+   "visa": 10,
+   "visa_basis": "Remote role tied to Europe residence",
+   "url": "https://jobs.ashbyhq.com/nord-security/e8b56850-66ea-47c9-a25b-66223318b132",
+   "posted": "2026-11-09",
+   "source": "Ashby",
+   "first_seen": "2026-11-09",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
    "id": "8ddaeca05b66",
    "title": "Solution Engineer - Benelux",
    "company": "Quantexa",
@@ -44434,69 +44669,46 @@
    "closed": true
   },
   {
-   "id": "b60f84f21f86",
-   "title": "Staff Product Security Engineer",
-   "company": "Chainguard",
-   "location": "United Kingdom - Remote",
+   "id": "0e94adf1f2f0",
+   "title": "ML Ops Engineer II (Experiences)",
+   "company": "Tripadvisor",
+   "location": "UK",
    "region": "UK",
    "roles": [
-    "Security Engineer"
+    "MLOps / ML Engineer"
    ],
-   "level": "Senior / Lead",
+   "level": "Mid",
    "terms": [
     "Python",
+    "Java",
     "Snowflake",
+    "PostgreSQL",
     "AWS",
     "GCP",
     "Docker",
     "Kubernetes",
-    "GitHub Actions",
+    "Terraform",
     "CI/CD",
-    "OpenAI API",
-    "AI Agents",
-    "Spark"
+    "MLflow",
+    "Spark",
+    "Kubeflow",
+    "SageMaker",
+    "ArgoCD",
+    "Seldon",
+    "Ray",
+    "pandas",
+    "BigQuery",
+    "KServe",
+    "CloudFormation"
    ],
-   "years": 10,
-   "visa": 10,
-   "visa_basis": "Remote role tied to UK residence",
-   "url": "https://job-boards.greenhouse.io/chainguard/jobs/4726688006",
-   "posted": "2026-11-10",
+   "years": 2,
+   "visa": 45,
+   "visa_basis": "Sponsor status unconfirmed",
+   "url": "https://job-boards.greenhouse.io/tripadvisor/jobs/8222892",
+   "posted": "2026-09-22",
    "source": "Greenhouse",
-   "first_seen": "2026-11-11",
-   "closed_on": "2026-12-13",
-   "closed": true
-  },
-  {
-   "id": "807d44adef0d",
-   "title": "Staff Product Security Engineer",
-   "company": "Chainguard",
-   "location": "United States - Remote",
-   "region": "US",
-   "roles": [
-    "Security Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "Snowflake",
-    "AWS",
-    "GCP",
-    "Docker",
-    "Kubernetes",
-    "GitHub Actions",
-    "CI/CD",
-    "OpenAI API",
-    "AI Agents",
-    "Spark"
-   ],
-   "years": 10,
-   "visa": 10,
-   "visa_basis": "Remote role tied to US residence",
-   "url": "https://job-boards.greenhouse.io/chainguard/jobs/4726687006",
-   "posted": "2026-11-10",
-   "source": "Greenhouse",
-   "first_seen": "2026-11-11",
-   "closed_on": "2026-12-13",
+   "first_seen": "2026-11-12",
+   "closed_on": "2026-12-16",
    "closed": true
   },
   {
@@ -44529,134 +44741,6 @@
    "source": "Platsbanken (Sweden)",
    "first_seen": "2026-11-13",
    "closed_on": "2026-12-14",
-   "closed": true
-  },
-  {
-   "id": "a3f00fd522ff",
-   "title": "AI Engineer  Automotive Wiring Harness Engineering - 20746 - 1",
-   "company": "Veritaz AB",
-   "location": "Södertälje, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "AI / GenAI Engineer"
-   ],
-   "level": "Mid",
-   "terms": [],
-   "years": null,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31722520",
-   "posted": "2026-11-12",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-11-13",
-   "closed_on": "2026-12-13",
-   "closed": true
-  },
-  {
-   "id": "f03c4492b857",
-   "title": "Senior Software Developer  Go | Python | Backend & Microservices",
-   "company": "Hykmann Global Business Solutions AB",
-   "location": "Göteborg, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Software Engineer",
-    "Backend Engineer"
-   ],
-   "level": "Senior / Lead",
-   "terms": [
-    "Python",
-    "REST APIs",
-    "Microservices",
-    "Go",
-    "TypeScript"
-   ],
-   "years": 7,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31724218",
-   "posted": "2026-11-12",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-11-13",
-   "closed_on": "2026-12-13",
-   "closed": true
-  },
-  {
-   "id": "aefc7b899743",
-   "title": "AI Engineer  Generative AI & Backend Development - 20793",
-   "company": "Veritaz AB",
-   "location": "Stockholm, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Backend Engineer",
-    "AI / GenAI Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "FastAPI",
-    "REST APIs",
-    "TypeScript",
-    "JavaScript",
-    "React",
-    "PostgreSQL",
-    "MongoDB",
-    "Redis",
-    "Azure",
-    "Docker",
-    "Kubernetes",
-    "CI/CD",
-    "LLMs",
-    "RAG",
-    "Observability",
-    "Vector Databases",
-    "AI Agents",
-    "Prompt Engineering",
-    "Celery"
-   ],
-   "years": null,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31721775",
-   "posted": "2026-11-12",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-11-13",
-   "closed_on": "2026-12-13",
-   "closed": true
-  },
-  {
-   "id": "87658ffc242b",
-   "title": "Software Engineer at Bosch Thermotechnology AB",
-   "company": "Bosch Thermoteknik AB",
-   "location": "Tranås, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Software Engineer",
-    "Backend Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "Python",
-    "Go",
-    "Bash",
-    "MongoDB",
-    "Terraform",
-    "Jenkins",
-    "CI/CD",
-    "Linux",
-    "Grafana",
-    "Git",
-    "Maven",
-    "Agile",
-    "Jira"
-   ],
-   "years": null,
-   "visa": 55,
-   "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31723951",
-   "posted": "2026-11-12",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-11-13",
-   "closed_on": "2026-12-13",
    "closed": true
   },
   {
@@ -44834,30 +44918,109 @@
    "closed": true
   },
   {
-   "id": "7d6e7ac17a49",
-   "title": "Machine Learning Engineer - CERN",
-   "company": "CERN",
-   "location": "Sweden",
-   "region": "Sweden",
+   "id": "cb99bb44a248",
+   "title": "Senior Software Engineer - Runtime Team ",
+   "company": "PolyAI",
+   "location": "London, United Kingdom",
+   "region": "UK",
+   "roles": [
+    "Software Engineer",
+    "AI / GenAI Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Python",
+    "REST APIs",
+    "async",
+    "Kafka",
+    "Redis",
+    "AWS",
+    "Azure",
+    "Docker",
+    "Kubernetes",
+    "LLMs",
+    "Datadog",
+    "Observability",
+    "AI Agents",
+    "ClickHouse",
+    "DynamoDB",
+    "Lambda",
+    "Maven"
+   ],
+   "years": 5,
+   "visa": 45,
+   "visa_basis": "Sponsor status unconfirmed",
+   "url": "https://job-boards.eu.greenhouse.io/polyai/jobs/5036991101",
+   "posted": "2026-11-16",
+   "source": "Greenhouse",
+   "first_seen": "2026-11-17",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "5a89342651bd",
+   "title": "Senior ML Ops Engineer (Experiences)",
+   "company": "Tripadvisor",
+   "location": "UK",
+   "region": "UK",
    "roles": [
     "MLOps / ML Engineer"
    ],
-   "level": "Mid",
+   "level": "Senior / Lead",
    "terms": [
     "Python",
-    "TensorFlow",
-    "Git",
-    "PyTorch",
-    "scikit-learn"
+    "Java",
+    "Snowflake",
+    "PostgreSQL",
+    "AWS",
+    "GCP",
+    "Docker",
+    "Kubernetes",
+    "Terraform",
+    "CI/CD",
+    "MLflow",
+    "Spark",
+    "Kubeflow",
+    "SageMaker",
+    "ArgoCD",
+    "Seldon",
+    "Ray",
+    "pandas",
+    "BigQuery",
+    "KServe",
+    "CloudFormation"
    ],
-   "years": null,
+   "years": 4,
+   "visa": 45,
+   "visa_basis": "Sponsor status unconfirmed",
+   "url": "https://job-boards.greenhouse.io/tripadvisor/jobs/8220096",
+   "posted": "2026-09-21",
+   "source": "Greenhouse",
+   "first_seen": "2026-11-17",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "e6556f933240",
+   "title": "Diagnostics Engineer",
+   "company": "Integro Consulting AB",
+   "location": "Göteborg, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Agile"
+   ],
+   "years": 4,
    "visa": 55,
    "visa_basis": "Employer-led permit country; no wording in posting",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31734540",
-   "posted": "2026-11-16",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31740674",
+   "posted": "2026-11-17",
    "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-11-16",
-   "closed_on": "2026-12-13",
+   "first_seen": "2026-11-17",
+   "closed_on": "2026-12-16",
    "closed": true
   },
   {
@@ -44923,6 +45086,25 @@
    "source": "Ashby",
    "first_seen": "2026-11-18",
    "closed_on": "2026-12-15",
+   "closed": true
+  },
+  {
+   "id": "d56bb842baf7",
+   "title": "Merchant Risk Analyst",
+   "company": "Mollie",
+   "location": "Remote · Amsterdam",
+   "region": "Europe",
+   "roles": [],
+   "level": "Mid",
+   "terms": [],
+   "years": null,
+   "visa": 10,
+   "visa_basis": "Remote role tied to Europe residence",
+   "url": "https://jobs.ashbyhq.com/mollie/15979103-234f-4017-874e-a4b5c141f063",
+   "posted": "2026-11-11",
+   "source": "Ashby",
+   "first_seen": "2026-11-19",
+   "closed_on": "2026-12-16",
    "closed": true
   },
   {
@@ -45114,6 +45296,36 @@
    "closed": true
   },
   {
+   "id": "9417aebdfc9c",
+   "title": "Software Engineer - Engineering Operations",
+   "company": "Camunda",
+   "location": "Remote · Remote",
+   "region": "Europe",
+   "roles": [
+    "Software Engineer",
+    "Backend Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "Java",
+    "Docker",
+    "GitHub Actions",
+    "CI/CD",
+    "AI Agents",
+    "Maven"
+   ],
+   "years": null,
+   "visa": 10,
+   "visa_basis": "Remote role tied to Europe residence",
+   "url": "https://jobs.ashbyhq.com/camunda/327f13d9-6054-46e5-96cd-bd757554f478",
+   "posted": "2026-10-05",
+   "source": "Ashby",
+   "first_seen": "2026-11-21",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
    "id": "a6550b98d044",
    "title": "Senior Oracle PL/SQL Engineer – Global Asset Servicing Platform",
    "company": "Capco",
@@ -45142,6 +45354,34 @@
    "source": "Greenhouse",
    "first_seen": "2026-11-21",
    "closed_on": "2026-12-15",
+   "closed": true
+  },
+  {
+   "id": "cb573793f7b2",
+   "title": "Staff Machine Learning Platform Engineer ",
+   "company": "Adyen",
+   "location": "Amsterdam",
+   "region": "Europe",
+   "roles": [
+    "DevOps / Platform / SRE",
+    "MLOps / ML Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "Python",
+    "Java",
+    "Kubernetes",
+    "CI/CD",
+    "Observability"
+   ],
+   "years": 10,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8288601",
+   "posted": "2026-11-23",
+   "source": "Greenhouse",
+   "first_seen": "2026-11-24",
+   "closed_on": "2026-12-16",
    "closed": true
   },
   {
@@ -45201,6 +45441,32 @@
    "source": "Platsbanken (Sweden)",
    "first_seen": "2026-11-24",
    "closed_on": "2026-12-14",
+   "closed": true
+  },
+  {
+   "id": "48ded90a6603",
+   "title": "Analytics Engineer",
+   "company": "GoCardless",
+   "location": "Riga, Latvia",
+   "region": "Europe",
+   "roles": [
+    "Data Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "SQL",
+    "ETL",
+    "CI/CD",
+    "dbt"
+   ],
+   "years": null,
+   "visa": 60,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/gocardless/jobs/7699256",
+   "posted": "2026-03-16",
+   "source": "Greenhouse",
+   "first_seen": "2026-11-25",
+   "closed_on": "2026-12-16",
    "closed": true
   },
   {
@@ -45295,6 +45561,125 @@
    "source": "Platsbanken (Sweden)",
    "first_seen": "2026-11-27",
    "closed_on": "2026-12-14",
+   "closed": true
+  },
+  {
+   "id": "29e0528adab1",
+   "title": "Product  Analyst",
+   "company": "Capco",
+   "location": "India",
+   "region": "India",
+   "roles": [
+    "Frontend Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "HTML",
+    "CSS",
+    "Figma"
+   ],
+   "years": null,
+   "visa": -1,
+   "visa_basis": "India: no visa needed",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8377532",
+   "posted": "2026-11-30",
+   "source": "Greenhouse",
+   "first_seen": "2026-11-30",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "83d2225c6293",
+   "title": "Senior Rewards Analyst",
+   "company": "Dunnhumby",
+   "location": "Medellin",
+   "region": "UK",
+   "roles": [],
+   "level": "Senior / Lead",
+   "terms": [
+    "Agile"
+   ],
+   "years": null,
+   "visa": 65,
+   "visa_basis": "Known sponsor; no wording in this posting",
+   "url": "https://job-boards.greenhouse.io/dunnhumby/jobs/8216881003",
+   "posted": "2026-11-25",
+   "source": "Greenhouse",
+   "first_seen": "2026-12-01",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "a7c84c9d76f5",
+   "title": "AI Engineer",
+   "company": "Sambla Group AB",
+   "location": "Stockholm, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "AI / GenAI Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "REST APIs",
+    "Microservices",
+    "TypeScript",
+    "AWS",
+    "Docker",
+    "CI/CD",
+    "LLMs",
+    "RAG",
+    "Lambda"
+   ],
+   "years": 5,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31798150",
+   "posted": "2026-12-01",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-12-01",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "81e2a32fa70e",
+   "title": "Software Engineer III",
+   "company": "Sinch Sweden AB",
+   "location": "Malmö, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "Software Engineer",
+    "DevOps / Platform / SRE",
+    "Mobile Engineer",
+    "Backend Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "REST APIs",
+    "Java",
+    "Spring Boot",
+    "TypeScript",
+    "React",
+    "Kafka",
+    "PostgreSQL",
+    "Redis",
+    "AWS",
+    "Docker",
+    "Kubernetes",
+    "Grafana",
+    "Datadog",
+    "Observability",
+    "OAuth2",
+    "Kotlin"
+   ],
+   "years": 4,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31796733",
+   "posted": "2026-11-30",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-12-01",
+   "closed_on": "2026-12-16",
    "closed": true
   },
   {
@@ -45519,37 +45904,6 @@
    "closed": true
   },
   {
-   "id": "60530ae76136",
-   "title": "Software Engineer",
-   "company": "IKEA IT Aktiebolag",
-   "location": "Malmö, Sweden",
-   "region": "Sweden",
-   "roles": [
-    "Software Engineer",
-    "Frontend Engineer"
-   ],
-   "level": "Mid",
-   "terms": [
-    "TypeScript",
-    "JavaScript",
-    "React",
-    "GCP",
-    "CI/CD",
-    "HTML",
-    "CSS",
-    "Agile"
-   ],
-   "years": null,
-   "visa": 85,
-   "visa_basis": "Posting mentions visa sponsorship or relocation help",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31801731",
-   "posted": "2026-12-01",
-   "source": "Platsbanken (Sweden)",
-   "first_seen": "2026-12-01",
-   "closed_on": "2026-12-13",
-   "closed": true
-  },
-  {
    "id": "da8b18fb9522",
    "title": "Senior Security Engineering Manager",
    "company": "Ebury",
@@ -45656,6 +46010,35 @@
    "source": "Greenhouse",
    "first_seen": "2026-12-04",
    "closed_on": "2026-12-14",
+   "closed": true
+  },
+  {
+   "id": "ef41ef9ae173",
+   "title": "Software Engineer",
+   "company": "GlobalLogic Sweden AB",
+   "location": "Göteborg, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "Software Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "Jenkins",
+    "CI/CD",
+    "Pytest",
+    "Git",
+    "C++",
+    "C"
+   ],
+   "years": null,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31816648",
+   "posted": "2026-12-04",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-12-05",
+   "closed_on": "2026-12-16",
    "closed": true
   },
   {
@@ -46111,6 +46494,39 @@
    "source": "Ashby",
    "first_seen": "2026-12-08",
    "closed_on": "2026-12-14",
+   "closed": true
+  },
+  {
+   "id": "e1720f862409",
+   "title": "Customer Reliability Engineer - Infrastructure - Ireland",
+   "company": "Astronomer",
+   "location": "Remote · Ireland",
+   "region": "Europe",
+   "roles": [
+    "DevOps / Platform / SRE"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "AWS",
+    "Azure",
+    "GCP",
+    "Kubernetes",
+    "CI/CD",
+    "Linux",
+    "Airflow",
+    "Datadog",
+    "Observability",
+    "Express"
+   ],
+   "years": 3,
+   "visa": 10,
+   "visa_basis": "Remote role tied to Europe residence",
+   "url": "https://jobs.ashbyhq.com/astronomer/4dd6ab4d-fa70-4dd1-8e0f-3a53c2c245f6",
+   "posted": "2026-12-08",
+   "source": "Ashby",
+   "first_seen": "2026-12-09",
+   "closed_on": "2026-12-16",
    "closed": true
   },
   {
@@ -46779,6 +47195,67 @@
    "closed": true
   },
   {
+   "id": "ad00fd3853ac",
+   "title": "Forward Deployed Engineer, Agentic AI (Must be located in EST)",
+   "company": "PolyAI",
+   "location": "United States",
+   "region": "US",
+   "roles": [
+    "AI / GenAI Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "REST APIs",
+    "LLMs",
+    "AI Agents",
+    "Maven",
+    "C++"
+   ],
+   "years": 5,
+   "visa": 5,
+   "visa_basis": "US: H-1B lottery from India; target EU/UK roles instead",
+   "url": "https://job-boards.eu.greenhouse.io/polyai/jobs/5073821101",
+   "posted": "2026-12-09",
+   "source": "Greenhouse",
+   "first_seen": "2026-12-10",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "b4656a9ca51f",
+   "title": "Platform Engineer – Databricks & Power BI",
+   "company": "Veritaz AB",
+   "location": "Stockholm, Sweden",
+   "region": "Sweden",
+   "roles": [
+    "DevOps / Platform / SRE"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "React",
+    "SQL",
+    "Kafka",
+    "Azure",
+    "Kubernetes",
+    "Terraform",
+    "CI/CD",
+    "Databricks",
+    ".NET",
+    "Power BI"
+   ],
+   "years": 4,
+   "visa": 55,
+   "visa_basis": "Employer-led permit country; no wording in posting",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31837142",
+   "posted": "2026-12-10",
+   "source": "Platsbanken (Sweden)",
+   "first_seen": "2026-12-10",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
    "id": "7cce4158799b",
    "title": "QA Engineer",
    "company": "Clera",
@@ -47103,30 +47580,40 @@
    "closed": true
   },
   {
-   "id": "9e739b29baad",
-   "title": "Lead AI Engineer",
+   "id": "cd1fa8a98fea",
+   "title": "Senior Platform Engineer",
    "company": "Clera",
-   "location": "Düsseldorf",
+   "location": "Berlin",
    "region": "Europe",
    "roles": [
-    "AI / GenAI Engineer"
+    "DevOps / Platform / SRE"
    ],
    "level": "Senior / Lead",
    "terms": [
-    "REST APIs",
-    "TypeScript",
+    "AWS",
+    "Azure",
+    "GCP",
+    "Docker",
+    "Kubernetes",
+    "Terraform",
+    "Jenkins",
+    "GitHub Actions",
     "CI/CD",
-    "LLMs",
-    "AI Agents"
+    "Prometheus",
+    "Grafana",
+    "ELK",
+    "Datadog",
+    "Observability",
+    "CloudFormation"
    ],
-   "years": 3,
+   "years": 5,
    "visa": 85,
-   "visa_basis": "Posting mentions visa sponsorship or relocation help",
-   "url": "https://jobs.ashbyhq.com/Clera/90a8d5c7-c1b6-427e-bd6a-e4d847e4f9eb",
-   "posted": "2026-12-09",
+   "visa_basis": "Company states visa sponsorship",
+   "url": "https://jobs.ashbyhq.com/Clera/5ae567db-4b38-4dff-b831-d8675d351fa1",
+   "posted": "2026-12-10",
    "source": "Ashby",
-   "first_seen": "2026-12-10",
-   "closed_on": "2026-12-13",
+   "first_seen": "2026-12-11",
+   "closed_on": "2026-12-16",
    "closed": true
   },
   {
@@ -47230,28 +47717,35 @@
    "closed": true
   },
   {
-   "id": "0b49c4b05694",
-   "title": "AI Engineer, Core Product",
+   "id": "549b6a24e011",
+   "title": "Senior Software Engineer",
    "company": "Clera",
-   "location": "remote",
+   "location": "Munich",
    "region": "Europe",
    "roles": [
-    "AI / GenAI Engineer"
+    "Software Engineer",
+    "Backend Engineer"
    ],
-   "level": "Mid",
+   "level": "Senior / Lead",
    "terms": [
-    "Python",
-    "LLMs",
-    "RAG"
+    "TypeScript",
+    "PostgreSQL",
+    "AWS",
+    "Docker",
+    "CI/CD",
+    "Observability",
+    "Node.js",
+    "Next.js",
+    "NestJS"
    ],
    "years": null,
-   "visa": 10,
-   "visa_basis": "Remote role tied to Europe residence",
-   "url": "https://jobs.ashbyhq.com/Clera/03286169-2a35-41db-b096-0044c13cfe44",
+   "visa": 85,
+   "visa_basis": "Company states visa sponsorship",
+   "url": "https://jobs.ashbyhq.com/Clera/8146042b-9c8b-4d14-8977-c7d38ed419f2",
    "posted": "2026-12-12",
    "source": "Ashby",
    "first_seen": "2026-12-12",
-   "closed_on": "2026-12-13",
+   "closed_on": "2026-12-16",
    "closed": true
   },
   {
@@ -47422,6 +47916,95 @@
    "source": "Ashby",
    "first_seen": "2026-12-14",
    "closed_on": "2026-12-15",
+   "closed": true
+  },
+  {
+   "id": "03743a4a52f9",
+   "title": "Sr. Full Stack Developer with JavaScript -Mastercard-Pune/Vadodara",
+   "company": "Capco",
+   "location": "India - Pune",
+   "region": "India",
+   "roles": [
+    "Full Stack Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "REST APIs",
+    "Microservices",
+    "Java",
+    "Spring Boot",
+    "TypeScript",
+    "JavaScript",
+    "React",
+    "SQL",
+    "AWS",
+    "Azure",
+    "Docker",
+    "Kubernetes",
+    "CI/CD",
+    "Git",
+    "Node.js",
+    "Angular",
+    "Agile"
+   ],
+   "years": 5,
+   "visa": -1,
+   "visa_basis": "India: no visa needed",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/8484728",
+   "posted": "2026-12-14",
+   "source": "Greenhouse",
+   "first_seen": "2026-12-15",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "d73ee3b4d087",
+   "title": "Principal AI Architect",
+   "company": "Clera",
+   "location": "Remote · New York",
+   "region": "US",
+   "roles": [
+    "AI / GenAI Engineer"
+   ],
+   "level": "Senior / Lead",
+   "terms": [
+    "TensorFlow",
+    "AI Agents",
+    "PyTorch"
+   ],
+   "years": 10,
+   "visa": 10,
+   "visa_basis": "Remote role tied to US residence",
+   "url": "https://jobs.ashbyhq.com/Clera/4f2ec939-bddd-406a-a1a5-2410b377eb1f",
+   "posted": "2026-12-15",
+   "source": "Ashby",
+   "first_seen": "2026-12-15",
+   "closed_on": "2026-12-16",
+   "closed": true
+  },
+  {
+   "id": "2769d900c99c",
+   "title": "AI Engineer, Core Product",
+   "company": "Clera",
+   "location": "San Francisco",
+   "region": "US",
+   "roles": [
+    "AI / GenAI Engineer"
+   ],
+   "level": "Mid",
+   "terms": [
+    "Python",
+    "LLMs",
+    "RAG"
+   ],
+   "years": null,
+   "visa": 5,
+   "visa_basis": "US: H-1B lottery from India; target EU/UK roles instead",
+   "url": "https://jobs.ashbyhq.com/Clera/7f9b5b4f-c78f-4309-a9b7-1fef97abab3a",
+   "posted": "2026-12-15",
+   "source": "Ashby",
+   "first_seen": "2026-12-15",
+   "closed_on": "2026-12-16",
    "closed": true
   }
  ]
